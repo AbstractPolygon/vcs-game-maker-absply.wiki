@@ -57,9 +57,9 @@ Missile-only:
 
 Shared across all five:
 
-- **Seek [Player 0/1 / Missile 0/1 / Ball] to X [x] Y [y] at speed [n]** — moves the chosen object automatically, up to "speed" pixels per axis per frame, toward the given X/Y, arriving diagonally when both axes have similar distances left and stopping exactly on arrival. Its own Height/visibility is never touched. Every run immediately updates the target/speed, even mid-move - place behind a rate limiter if the target shouldn't reset every frame. The optional "throttle movement" checkbox, when checked AND this block sits directly inside an "every X frames" block, slows the movement itself to that same rate instead of always stepping every frame.
+- **Seek [Player 0/1 / Missile 0/1 / Ball] to X [x] Y [y] at speed [n]** — moves the chosen object automatically, up to "speed" pixels per axis per frame, toward the given X/Y, arriving when both axes have similar distances left and stopping exactly on arrival. Every run immediately updates the target/speed, even mid-move. The optional "throttle movement" checkbox, when checked AND this block sits directly inside an "every X frames" block, slows the movement itself to that same rate instead of always stepping every frame.
 - **[object] arrived at its seek target** — true from the moment a matching Seek block reaches its own target X/Y, until that object is given a new Seek target. Always false if no matching Seek block ever runs.
-- **Sprite priority [Sprites above playfield / Playfield above sprites]** — chooses whether the playfield and ball are drawn in front of, or behind, all players and missiles. One switch for the whole screen (can't be set per-sprite), changeable at any time during the game.
+- **Sprite priority [Sprites above playfield / Playfield above sprites]** — chooses whether the playfield and ball are drawn in front of, or behind, all players and missiles. Changeable at any time during the game.
 
 ## Input
 <img alt="Desktop 2026-08-28 12-16-17 AM-275" src="https://github.com/user-attachments/assets/8ab2c058-5156-4f26-88f8-2ff8278fc111" />
