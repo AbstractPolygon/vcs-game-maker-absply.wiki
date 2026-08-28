@@ -40,7 +40,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **Missile 0/1 / Ball [X / Y / Height]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes the missile/ball's X/Y position or height.
 - **Ball set Width to [n]** — sets the ball's width. Write-only.
 
-Player 0/1-only blocks:
+**Player 0/1-only blocks:**
 
 - **Player 0/1 Animation [name]** — selects one of that player's animations (defined on the Player 0/1 tab) by name, and reports its number - plug this into the "...Animation set to" block above, or store it in a variable to switch animations at runtime.
 - **Player 0/1 animation [Play/Pause]** — pauses or resumes the current animation's own frame advancement.
@@ -50,12 +50,12 @@ Player 0/1-only blocks:
 - **Player 0/1 rainbow colors, offset [n]** — gives the player a different color on every row, reading real ROM bytes the same way ROM noise does - works with either a normal frame or ROM noise as the graphic. Leave offset unplugged for an automatically shimmering pattern. Turns on a real batari Basic kernel feature that repurposes that player's own missile (Missile 0 for Player 0, Missile 1 for Player 1) hardware circuitry, so that missile can no longer be used as a sprite anywhere in the project while this is active - and for Player 0 specifically, paddle input becomes unavailable too.
 - **Player 0/1 stop rainbow colors** — stops the override from continuing every frame. With the Options tab's "Enable per-row sprite colors" setting on, the player goes back to each animation frame's own declared colors (or the default color if none set); without it, the color just stays wherever rainbow colors last left it, since batari Basic has no way to fully return to a flat color once this kernel feature is active.
 
-Missile-only:
+**Missile-only:**
 
 - **Missile 0/1 set width to [1/2/4/8] pixels** — sets the missile's width.
 - **Fire Missile 0/1 from X [x] Y [y] at angle [angle] default [dir] speed [n]** — launches the missile from a starting position (e.g. a paired player's own X/Y, for a traditional "fire from the player" missile), moving it automatically (a few pixels every frame) until it goes off-screen, where it simply stops - the missile's own Height/visibility is never touched by this block, so it never changes size or disappears on its own. Angle is 0-7 (0=Up, clockwise to 7=Up-Left) - plug in a "Joystick direction (8-way)" block to fire toward wherever the joystick is pushed, a plain number for a fixed direction, or a variable. 255 (or anything outside 0-7) means "no clear direction," which falls back to the chosen default direction instead. Every run (re)launches the missile immediately, even if a previous shot is still in flight - place this behind a rate limiter (e.g. "every X frames") rather than a condition that's true every frame, or it'll keep resetting the shot instead of letting it fly. The optional "throttle movement" checkbox, when checked AND this block sits directly inside an "every X frames" block, slows the in-flight movement itself down to that same rate instead of always stepping every frame.
 
-Shared across all five:
+**Shared across all five:**
 
 - **Seek [Player 0/1 / Missile 0/1 / Ball] to X [x] Y [y] at speed [n]** — moves the chosen object automatically, up to "speed" pixels per axis per frame, toward the given X/Y, arriving when both axes have similar distances left and stopping exactly on arrival. Every run immediately updates the target/speed, even mid-move. The optional "throttle movement" checkbox, when checked AND this block sits directly inside an "every X frames" block, slows the movement itself to that same rate instead of always stepping every frame.
 - **[object] arrived at its seek target** — true from the moment a matching Seek block reaches its own target X/Y, until that object is given a new Seek target. Always false if no matching Seek block ever runs.
