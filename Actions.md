@@ -99,7 +99,7 @@ Shared across all five:
 - **Background playfield height (rows)** — reads the playfield's vertical resolution in rows - the Superchip RAM pfres setting (Options tab) if that's turned on, otherwise the standard 11-row default.
 - **Background clear all pixels** — turns off every playfield pixel at once, the same as batari Basic's own "pfclear".
 - **Background scroll [direction]** — scrolls the background left, right, up, down, or up/down by 2 pixels at once.
-- **Draw screen** — batari Basic's own "drawscreen." Renders the current frame - every project needs one of these in its main loop.
+- **Draw screen** — batari Basic's own "drawscreen."
 
 ## Score
 <img alt="Desktop 2026-08-28 12-16-23 AM-355" src="https://github.com/user-attachments/assets/7c9bdcc2-33de-49e0-9ad5-b40bb22408c5" />
