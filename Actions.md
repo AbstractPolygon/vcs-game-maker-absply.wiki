@@ -176,4 +176,4 @@ Shared across all five:
 ## Examples
 <img alt="Desktop 2026-08-27 11-40-22 PM-160" src="https://github.com/user-attachments/assets/db43dc35-4f76-4a55-aae0-3efda31c4e6d" />
 
-Pre-built drag-in example blocks (player movement, ball movement, background setup, and a sample event) meant as starting points to learn from or build on.
+Pre-built drag-in example blocks meant as starting points to learn from or build on.
