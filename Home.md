@@ -20,8 +20,6 @@ This wiki documents what each tab in the app does.
 - **[Options](Options)** — project-wide settings: ROM size, kernel features, compiler tuning, and app preferences.
 - **[Project](Project)** — saving, loading, and starting projects, plus the project's own title/version/description metadata.
 
-More tabs will be documented here as pages are added.
-
 ## Other pages
 
 - **[Emulator](Emulator)** — the collapsible emulator preview pane: playback controls and ROM capacity info.
