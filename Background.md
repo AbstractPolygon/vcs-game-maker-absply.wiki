@@ -1,4 +1,4 @@
-The Background tab holds **background graphics** — playfield images your game displays with the "Background set to" block. Each is drawn as a pixel grid using the Atari's playfield hardware (the same pixels on the left/right halves of the screen mirror or repeat each other, per batari Basic's usual playfield rules).
+The Background tab holds **background graphics** — playfield images your game displays with the "Background set to" block.
 
 Click the **+** button in the bottom-right corner to add a new background.
 
