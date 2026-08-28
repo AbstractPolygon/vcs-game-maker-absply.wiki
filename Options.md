@@ -61,6 +61,6 @@ These are standing preferences for the app itself — unlike everything above, t
 
 **Soft Blockly colors** — Mutes every block's color to half its normal saturation, for a calmer, less colorful look.
 
-**Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app (including this tab), for a more compact layout once you already know what everything does.
+**Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does.
 
 **Stella installation location** *(desktop app only)* — Points the app at your local install of the [Stella](https://stella-emu.github.io/) emulator, so the emulator preview's own "Test in Stella" button can launch it directly with your compiled ROM. You need to install Stella yourself first; this setting only tells the app where to find it. Click **Browse...** to pick the executable. Not available in the browser version.
