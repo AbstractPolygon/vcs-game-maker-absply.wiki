@@ -1,0 +1,31 @@
+The Project tab is where you save, load, and start projects, and where you fill in your game's own title, version, and description.
+
+<img width="960" height="480" alt="Desktop 2026-08-27 8-38-38 PM-698" src="https://github.com/user-attachments/assets/15d99965-0d52-4f8b-bfe6-d6a29b4a2ce5" />
+
+## Actions
+
+Four icon buttons sit at the top of the tab:
+
+**Save** (floppy disk icon) — Writes your project back to whatever file it was last saved to or opened from, with no prompt. The very first time you click Save in a session (or if the browser you're using can't remember a file at all — see below), there's nothing to write back to yet, so it falls through to the same picker **Save As...** uses. Every save after that goes straight back to the same file silently.
+
+**Save As...** (floppy disk with pencil icon) — Always prompts you for a location, even if Save already has a file to write to. Whatever you pick here becomes the new file Save writes back to afterward.
+
+**Open Project** (folder icon) — Opens an existing `.vcsgm` project file, replacing everything currently loaded: the Actions tab's blocks, Player 0/Player 1 graphics and animations, backgrounds, and all Options tab settings.
+
+**Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog. This clears the Actions tab's blocks, Player 0/Player 1 graphics and animations, backgrounds, and resets every Options tab setting back to its default. Your Project Title/Developer/Version/Description fields below stay visible afterward so you can fill them in for the new project right away.
+
+> **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to a real file on your computer. In Firefox, Safari, every save downloads a new file instead — the Save button simply won't offer the "write back silently" behavior there, since those browsers have no way to do that.
+
+## Project Settings
+
+Fill in the details about you and your game. These are saved as part of the project file, and are meant purely as your own game's metadata, and any fields you fill in also get written as a comment at the top of the generated batari Basic source code.
+
+<img alt="image" src="https://github.com/user-attachments/assets/a84a5d17-d365-41d4-8690-fe377383c477" />
+
+
+- **Project Title** — Your game's name. Also used to build the suggested filename when you save (e.g. `My_Cool_Game_2026-08-27.vcsgm`).
+- **Developer** — Your name or studio name.
+- **Version** — Your game's own version number (e.g. `1.0.0`). If "Auto-increment version on save" is turned on (Options tab, VCSGM Options), the last segment bumps automatically every time you save (`1.2.3` → `1.2.4`).
+- **Website** — A link for your game, if you have one.
+- **Email** — A contact address for your game, if you'd like one attached.
+- **Project Description** — Free-form notes about your game.

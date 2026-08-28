@@ -1,0 +1,57 @@
+The Player 0 and Player 1 tabs each define one player sprite's own set of **animations** — named sequences of drawn frames your game switches between at runtime.
+
+## Toolbar
+
+- **Zoom** — resizes every frame's pixel editor.
+- **Grid toggle** — shows/hides the pixel grid overlay.
+- **Quick color palette** — only shown when this player's per-row sprite colors option is enabled (Options tab); pick a color here to paint with it directly in a frame's row-color strip.
+
+## Animations
+
+Click the **+** button in the bottom-right corner to add a new animation. Each card has:
+
+- **Animation name** — shown in the "Animation" dropdown wherever you select it in your blocks.
+- **ID** — a permanent number, separate from the name or list position.
+- **Preview scale (1x/2x/4x)** — stretches how wide the frame previews *render* on this tab only, to sanity-check what a NUSIZ-doubled/quadrupled player (the "set width/quantity" block, see below) would actually look like on real hardware. Doesn't touch the sprite's own stored pixel data or change anything about the compiled game - purely a display aid.
+- **Delete this animation** — asks for confirmation. Only shown when there's more than one animation.
+
+Click the chevron in the top-left corner to collapse an animation down to just its name row. Drag the strip at the top of a card to reorder animations in the list.
+
+## Frames
+
+Each animation holds one or more frames, each 8 pixels wide:
+
+- **Duration** — how many game frames this pose is shown before advancing to the next one in the animation.
+- The pixel grid itself, resizable in height via the pixel editor's own "Set height" tool.
+- **Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data and, if per-row sprite colors are on, the row colors too.
+- **Copy this frame's row colors only** / **Paste copied row colors only** — (only shown with per-row sprite colors enabled) copies just the color strip, leaving the pixel image alone.
+- **Delete this frame** — only shown when the animation has more than one frame.
+
+Click **Add animation frame** (the **+** at the end of the frame list) to append a new frame, prefilled with a copy of the previous frame's graphic.
+
+### Resizing a frame's height
+
+Changing one frame's height via the pixel editor's "Set height" tool can optionally apply that same resize to every other frame in the same animation at once, keeping every pose in an animation the same height without resizing each one by hand.
+
+## Per-row sprite colors
+
+If the Options tab's "Enable per-row Player 0/1 sprite colors" setting is turned on for this player, each frame gets its own color strip alongside the pixel grid - one color per row, instead of a single flat sprite color. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it. Turning the option off doesn't delete any colors already picked - they're kept in case it's turned back on later.
+
+## Using a player from your blocks
+
+On the Actions tab, each player has its own color-coded category (red for Player 0, blue for Player 1) with:
+
+- **Player [0/1] [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — read, set, or change the player's position, color, current animation (by number - see "Animation [name]" below), or horizontal flip state.
+- **Player [0/1] set Visibility to [n]** — show or hide the player (write-only - there's no matching getter).
+- **Player [0/1] Frame** — reads which frame of the current animation is showing right now (read-only).
+- **Animation [name]** — selects one of this player's animations by name and reports its number, for plugging into the "set Animation to" block above (or a variable, to switch animations at runtime based on game logic).
+- **Player [0/1] animation [Play/Pause]** — pauses or resumes the current animation's own frame advancement.
+- **Player [0/1] set width/quantity to [option]** — sets the standard batari Basic NUSIZ options: normal, 2-3 copies at various spacings, double-sized, or quad-sized.
+- **Player [0/1] display ROM noise, offset [n] height [n] rows** — makes the player display raw ROM bytes as its own graphic instead of a drawn frame (the classic Yars' Revenge "neutral zone" effect). Leave offset unplugged for an automatically shimmering pattern. Keeps overriding the graphic every frame, even over a normal animation, until "stop ROM noise" is used. Doesn't affect width/quantity.
+- **Player [0/1] stop ROM noise** — switches back to showing normal animation frames.
+- **Player [0/1] rainbow colors, offset [n]** — gives the player a different color on every row, using the same "read raw ROM bytes" trick as ROM noise (works with either a normal frame or ROM noise as the graphic). This repurposes Missile 0/1's own hardware circuitry, so that missile can no longer be used as a sprite while this is active - and for Player 0 specifically, paddle input becomes unavailable too.
+- **Player [0/1] stop rainbow colors** — stops the override. With the Options tab's per-row sprite colors setting on, the player goes back to each animation frame's own declared colors; without it, the color just stays wherever rainbow colors last left it (batari Basic has no way to fully undo this once triggered).
+
+Player 0 and Player 1 can also **Seek** toward a target X/Y automatically (shared with Missile 0/1 and the Ball) and use collision detection blocks - see their own categories on the Actions tab for details.
+
+See the [Actions tab's Sprites category](Actions#sprites) for every Player 0/1 block: position/color/animation/visibility, width/quantity, ROM noise, rainbow colors, plus the Seek and collision blocks shared with Missile 0/1 and the Ball.
