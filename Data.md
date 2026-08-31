@@ -24,7 +24,7 @@ Each table can hold up to 256 values, shown 0-255 each. Two buttons below the gr
 - **Add value** — appends a new value (0) to the end of the table.
 - **Subtract value** — removes whichever value cell you last clicked into, or the table's last value if you haven't clicked into one yet.
 
-Drag a value's own index label to reorder it within its table.
+Drag a value's index label to reorder it within its table.
 
 ### Value entry formats
 
@@ -34,7 +34,7 @@ Click the icon button next to a value to cycle through how that one cell is ente
 2. **Binary** — an 8-digit 0/1 field.
 3. **Hex** — a 2-digit field.
 4. **Color** — a color swatch picker, for a value that's meant to be a TIA color byte.
-5. **Background** — a dropdown of every background in your project, storing whichever one you pick's own ID.
+5. **Background** — a dropdown of every background in your project, storing whichever one you pick's ID.
 6. **Player 0 animation** — a dropdown of Player 0's animations.
 7. **Player 1 animation** — a dropdown of Player 1's animations.
 8. **Sound effect** — a dropdown of your Sound tab entries.
@@ -47,7 +47,7 @@ These dropdown formats are a convenience for building tables that reference othe
 
 Each table card has its own row of icon buttons:
 
-- **Undo** / **Redo** — steps back and forward through this table's own edit history (name, columns, values, and value formats). Each table keeps its own separate undo/redo history from every other table.
+- **Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, values, and value formats). Each table keeps its own separate undo/redo history from every other table.
 - **Duplicate this table** — creates a brand new table with a copy of this one's values/columns.
 - **Copy this table's contents** — copies this table's values, columns, and value formats.
 - **Paste copied contents onto this table** — overwrites *this* table's values/columns/formats with whatever was last copied.
@@ -60,9 +60,9 @@ Each table card has its own row of icon buttons:
 On the Actions tab, the Data category has blocks for reading values back out:
 
 - **Data table [name] at index** — reads one value, picking the table by name from a dropdown.
-- **Data table ID [n] at index** — same, but the table is chosen by typing its own ID number instead of picking a name — useful when you want to compute which table to read from at runtime rather than hardcoding one.
+- **Data table ID [n] at index** — same, but the table is chosen by typing its ID number instead of picking a name — useful when you want to compute which table to read from at runtime rather than hardcoding one.
 - **Data table [name] bit [0-7] at index** — reads a single true/false bit out of a value, letting one byte pack up to 8 flags. Also available with the ID-based table lookup.
 
 All of these are plain read-only lookups: nothing in your game logic can write back into a data table.
 
-See the [Actions tab's Data category](Actions#data) for every Data block: reading a value, or a single bit of a value, out of a table - picked by name or by typing its own ID.
+See the [Actions tab's Data category](Actions#data) for every Data block: reading a value, or a single bit of a value, out of a table - picked by name or by typing its ID.
