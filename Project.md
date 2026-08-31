@@ -1,6 +1,6 @@
 The Project tab is where you save, load, and start projects, and where you fill in your game's own title, version, and description.
 
-<img width="960" height="480" alt="Desktop 2026-08-27 8-38-38 PM-698" src="https://github.com/user-attachments/assets/15d99965-0d52-4f8b-bfe6-d6a29b4a2ce5" />
+<img width="960" height="480" alt="Desktop 2026-08-27 8-38-38 PM-698" src="images/15d99965-0d52-4f8b-bfe6-d6a29b4a2ce5.png" />
 
 ## Actions
 
@@ -20,7 +20,7 @@ Four icon buttons sit at the top of the tab:
 
 Fill in the details about you and your game. These are saved as part of the project file, and any fields you fill in also get written as a comment at the top of the generated batari Basic source code.
 
-<img alt="image" src="https://github.com/user-attachments/assets/a84a5d17-d365-41d4-8690-fe377383c477" />
+<img alt="image" src="images/a84a5d17-d365-41d4-8690-fe377383c477.png" />
 
 
 - **Project Title** — Your game's name. Also used to build the suggested filename when you save (e.g. `My_Cool_Game_2026-08-27.vcsgm`).

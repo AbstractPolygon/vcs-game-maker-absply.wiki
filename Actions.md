@@ -1,9 +1,9 @@
 The Actions tab is where you build your game's logic with [Blockly](https://developers.google.com/blockly) blocks, organized into categories down the left side (the "toolbox"). This page describes every block, grouped the same way.
 
-<img alt="Desktop 2026-08-28 12-16-40 AM-615" src="https://github.com/user-attachments/assets/80afb750-f2e9-4576-8de0-bd0b687e4c20" />
+<img alt="Desktop 2026-08-28 12-16-40 AM-615" src="images/80afb750-f2e9-4576-8de0-bd0b687e4c20.png" />
 
 ## Logic
-<img alt="Desktop 2026-08-28 12-15-57 AM-76" src="https://github.com/user-attachments/assets/3e6f4cd6-85b0-4ccb-a984-d7184e12e70f" />
+<img alt="Desktop 2026-08-28 12-15-57 AM-76" src="images/3e6f4cd6-85b0-4ccb-a984-d7184e12e70f.png" />
 
 - **if / if-else** — standard conditional branching.
 - **[compare]** — compares two numbers (`=`, `≠`, `<`, `≤`, `>`, `≥`).
@@ -12,14 +12,14 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 - **true** / **false** — literal boolean values.
 
 ## Loops
-<img alt="Desktop 2026-08-28 12-16-04 AM-968" src="https://github.com/user-attachments/assets/4b159c56-9eca-4e02-9f62-12ac6039e354" />
+<img alt="Desktop 2026-08-28 12-16-04 AM-968" src="images/4b159c56-9eca-4e02-9f62-12ac6039e354.png" />
 
 - **repeat [n] times** — runs the connected blocks a fixed number of times.
 - **repeat while / repeat until** — runs the connected blocks while (or until) a condition holds.
 - **wait [n] frames** — pauses for the given number of video frames (NTSC runs at about 60 frames per second) before continuing.
 
 ## Math
-<img alt="Desktop 2026-08-28 12-16-09 AM-62" src="https://github.com/user-attachments/assets/94e9b650-0edb-42b8-8b36-c0e8e0bf4df0" />
+<img alt="Desktop 2026-08-28 12-16-09 AM-62" src="images/94e9b650-0edb-42b8-8b36-c0e8e0bf4df0.png" />
 
 - **[number]** — a literal number. Accepts decimal, hex (`$1F` or `0x1F`), or binary (`%1010` or `0b1010`).
 - **[a] [+ − × ÷ ^ & | ⊕ %] [b]** — arithmetic and bitwise operators: add, subtract, multiply, divide, power, AND, OR, XOR, and modulo (remainder).
@@ -30,7 +30,7 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 Standard Blockly variable blocks (get/set/change) for your own named variables, created via the "Create variable" button in this category. Variable count is limited by the compiled ROM's own available RAM - see the Options tab.
 
 ## Sprites
-<img alt="Desktop 2026-08-28 12-16-14 AM-271" src="https://github.com/user-attachments/assets/2fab7ea5-8f51-456d-acf0-cbab2a0faee5" />
+<img alt="Desktop 2026-08-28 12-16-14 AM-271" src="images/2fab7ea5-8f51-456d-acf0-cbab2a0faee5.png" />
 
 Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by" block for their own properties, picked from a dropdown:
 
@@ -62,7 +62,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **Sprite priority [Sprites above playfield / Playfield above sprites]** — chooses whether the playfield and ball are drawn in front of, or behind, all players and missiles. Changeable at any time during the game.
 
 ## Input
-<img alt="Desktop 2026-08-28 12-16-17 AM-275" src="https://github.com/user-attachments/assets/8ab2c058-5156-4f26-88f8-2ff8278fc111" />
+<img alt="Desktop 2026-08-28 12-16-17 AM-275" src="images/8ab2c058-5156-4f26-88f8-2ff8278fc111.png" />
 
 - **Joystick 0/1 [Up/Down/Left/Right/Fire/Difficulty A/Difficulty B]** — reads a joystick direction, the fire button, or that player's own difficulty switch.
 - **Joystick 0/1 direction (8-way)** — the 8-way direction currently pushed (0=Up, 1=Up-Right, 2=Right, 3=Down-Right, 4=Down, 5=Down-Left, 6=Left, 7=Up-Left, clockwise from Up), or 255 if centered or pushed in a contradictory combination. Recomputed every time it's read.
@@ -83,7 +83,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **[built-in variable]** — reads the current value of a built-in batari Basic variable directly: player0size, player1size, player0frame, player1frame, framecounter (frames since power-on), CTRLPF, NUSIZ0, NUSIZ1, SWCHA, or SWCHB.
 
 ## Background
-<img alt="Desktop 2026-08-28 12-16-20 AM-27" src="https://github.com/user-attachments/assets/2dc1dc01-572f-4885-9e2c-6f75dd65dcce" />
+<img alt="Desktop 2026-08-28 12-16-20 AM-27" src="images/2dc1dc01-572f-4885-9e2c-6f75dd65dcce.png" />
 
 - **Background [name]** — selects a background by name and reports its number, for plugging into "Background set to" below.
 - **Background set to [selection]** — updates the currently displayed background.
@@ -102,7 +102,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **Draw screen** — batari Basic's own "drawscreen."
 
 ## Score
-<img alt="Desktop 2026-08-28 12-16-23 AM-355" src="https://github.com/user-attachments/assets/7c9bdcc2-33de-49e0-9ad5-b40bb22408c5" />
+<img alt="Desktop 2026-08-28 12-16-23 AM-355" src="images/7c9bdcc2-33de-49e0-9ad5-b40bb22408c5.png" />
 
 - **Score** / **Score set to [n]** / **Score change by [n]** — reads, sets, or adds to the six-digit score.
 - **Score color** / **Score set color to [color]** / **Score change color by [n]** — reads, sets, or changes the score's color.
@@ -117,7 +117,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **Score Bar [1/2] change lives by [n]** — adds or removes dots from a lives-style score bar (same negative-literal-only-shrinks rule as health above).
 
 ## Data
-<img alt="Desktop 2026-08-28 12-16-26 AM-74" src="https://github.com/user-attachments/assets/ab17c391-e991-493f-adaf-7ec178fbb77d" />
+<img alt="Desktop 2026-08-28 12-16-26 AM-74" src="images/ab17c391-e991-493f-adaf-7ec178fbb77d.png" />
 
 - **Data table [name] at index [n]** — reads a value out of a read-only data table set up on the Data tab. The table can only be read, not written to.
 - **Data table ID [n] at index [n]** — same lookup, but the table is chosen by typing its own ID number (see the ID badge on its card on the Data tab) instead of picking it from a name dropdown - useful when you want to compute which table to read from at runtime rather than hardcoding one.
@@ -125,7 +125,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **Data table ID [n] bit [0-7] at index [n]** — same bit check, table chosen by typing its own ID number instead of picking a name.
 
 ## Text
-<img alt="Desktop 2026-08-28 12-16-28 AM-861" src="https://github.com/user-attachments/assets/9813c40e-4d91-46cc-acdc-6df89e934eb5" />
+<img alt="Desktop 2026-08-28 12-16-28 AM-861" src="images/9813c40e-4d91-46cc-acdc-6df89e934eb5.png" />
 
 - **Show text [name]** — displays a message defined on the Text tab, in place of the score, using the Text Minikernel. Automatically scrolls back and forth if the message is longer than the Text tab's own max display width.
 - **Show text ID [n]** — displays the message at this position on the Text tab (1 = the first message listed there, and so on) - the number can be a variable or computed value, so the message shown can be picked at runtime. Automatically scrolls if needed.
@@ -139,13 +139,13 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **When Text color has finished fading** — runs the connected blocks once, the moment a matching fade reaches its own target color. Does nothing if no matching fade ever runs anywhere in the project.
 
 ## Sound
-<img alt="Desktop 2026-08-28 12-16-31 AM-330" src="https://github.com/user-attachments/assets/63c1bc7e-a29c-4dad-b7be-4172a240bd8f" />
+<img alt="Desktop 2026-08-28 12-16-31 AM-330" src="images/63c1bc7e-a29c-4dad-b7be-4172a240bd8f.png" />
 
 - **Play sound effect [name] on [channel]** — plays a named sound effect preset, set up on the Sound tab, on channel 0 or 1.
 - **Play sound [type] with frequency [n], volume [n] and duration [n] on [channel]** — starts playing a simple, one-off sound directly, without needing an entry on the Sound tab at all. Type is one of the Atari's 11 distinct AUDC waveforms.
 
 ## Music
-<img alt="Desktop 2026-08-28 12-16-34 AM-128" src="https://github.com/user-attachments/assets/bbfaea4b-5232-4f6e-ba44-43ed93d63512" />
+<img alt="Desktop 2026-08-28 12-16-34 AM-128" src="images/bbfaea4b-5232-4f6e-ba44-43ed93d63512.png" />
 
 - **Play song [name]** — starts (or restarts) playback of a song created on the Music tab. When Loop is unchecked, the song plays once and stops instead of repeating.
 - **Play song [id]** — same start/restart behavior, but picks the song by a runtime ID (a variable or computed expression) instead of a fixed dropdown choice - using this anywhere in the project makes every song available to pick from at runtime.
@@ -161,7 +161,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **When a note is played by instrument ID [n]** — same trigger, just chosen by typing its own ID number (see the ID badge on its card on the Sound tab) instead of picking it from a dropdown.
 
 ## Event
-<img alt="Desktop 2026-08-28 12-16-36 AM-729" src="https://github.com/user-attachments/assets/a506b7ef-65d8-4ebf-8077-113da027e04a" />
+<img alt="Desktop 2026-08-28 12-16-36 AM-729" src="images/a506b7ef-65d8-4ebf-8077-113da027e04a.png" />
 
 - **On [System start / Title screen start / Title screen update / Gameplay start / Gameplay update / Gameover start / Gameover update]** — runs the connected blocks when the given event happens.
 - **Change state to [Title screen / Gameplay / Gameover]** — changes the game's current state to the given one.
@@ -174,6 +174,6 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **[Comment text]** (wrapper) — groups the connected blocks under a comment label in the generated bBasic code. Purely organizational - everything inside still runs exactly as it would outside this wrapper.
 
 ## Examples
-<img alt="Desktop 2026-08-27 11-40-22 PM-160" src="https://github.com/user-attachments/assets/db43dc35-4f76-4a55-aae0-3efda31c4e6d" />
+<img alt="Desktop 2026-08-27 11-40-22 PM-160" src="images/db43dc35-4f76-4a55-aae0-3efda31c4e6d.png" />
 
 Pre-built drag-in example blocks meant as starting points to learn from or build on.

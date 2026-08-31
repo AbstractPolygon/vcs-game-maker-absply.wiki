@@ -1,6 +1,6 @@
 The Data tab holds **data tables** — fixed lists of byte values (0-255 each) that your game logic can read from at runtime. A data table is read-only from inside your blocks: you set its values up front here on the Data tab, and your game reads them back by index, but never writes to them.
 
-<img alt="Desktop 2026-08-27 11-03-14 PM-690" src="https://github.com/user-attachments/assets/552f60e2-f66c-4f79-b05e-02a42b3e9f9b" />
+<img alt="Desktop 2026-08-27 11-03-14 PM-690" src="images/552f60e2-f66c-4f79-b05e-02a42b3e9f9b.png" />
 
 Data tables are useful for anything that's really a lookup table: level layouts, dialogue sequences, enemy spawn patterns, animation timing, or packing several true/false flags into a single byte.
 
@@ -17,7 +17,7 @@ Every table has:
 Click the chevron in the top-left corner to collapse a table down to just its name/columns row, useful once you have several tables and want to see more of them at once. Drag the strip at the top of a card to reorder tables in the list.
 
 ## Values
-<img width="892" height="209" alt="image" src="https://github.com/user-attachments/assets/0d6c2d7c-97eb-4a3e-9d2d-93db3960dd5b" />
+<img width="892" height="209" alt="image" src="images/0d6c2d7c-97eb-4a3e-9d2d-93db3960dd5b.png" />
 
 Each table can hold up to 256 values, shown 0-255 each. Two buttons below the grid manage them:
 

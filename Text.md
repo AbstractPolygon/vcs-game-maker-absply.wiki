@@ -1,6 +1,6 @@
 The Text tab defines named **text messages** that your game can display in place of the score, using the [Text minikernel](https://forums.atariage.com/topic/287652-text-minikernel/) — a five-line, 12-character-wide message display drawn with the same hardware area the score digits normally use.
 
-<img alt="Desktop 2026-08-27 11-03-18 PM-630" src="https://github.com/user-attachments/assets/7e217289-cff0-4f81-bb98-ff79ba8ae214" />
+<img alt="Desktop 2026-08-27 11-03-18 PM-630" src="images/7e217289-cff0-4f81-bb98-ff79ba8ae214.png" />
 
 A-Z, 0-9, and basic punctuation only. Unsupported characters and shorter text are padded with spaces.
 
@@ -11,7 +11,7 @@ A-Z, 0-9, and basic punctuation only. Unsupported characters and shorter text ar
 - **Columns** — lays message cards out in multiple columns when there's room, instead of one full-width column.
 
 ## Messages
-<img width="564" height="185" alt="image" src="https://github.com/user-attachments/assets/a1a5730e-f4eb-4866-a758-054fea94795e" />
+<img width="564" height="185" alt="image" src="images/a1a5730e-f4eb-4866-a758-054fea94795e.png" />
 
 Click the **+** button in the bottom-right corner to add a new message. Each card has:
 

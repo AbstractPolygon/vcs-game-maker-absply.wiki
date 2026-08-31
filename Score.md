@@ -1,6 +1,6 @@
 The Score tab controls the standard six-digit score display: which font it uses and its background color. Drawing custom digits also happens here, when a custom font is selected.
 
-<img alt="Desktop 2026-08-27 11-05-04 PM-785" src="https://github.com/user-attachments/assets/ff844b5e-e927-4249-96f1-45f6739b3664" />
+<img alt="Desktop 2026-08-27 11-05-04 PM-785" src="images/ff844b5e-e927-4249-96f1-45f6739b3664.png" />
 
 ## Score font
 
@@ -17,7 +17,7 @@ Only Custom and Squish Custom show the digit-drawing editors - every preset (inc
 
 With Custom or Squish Custom selected:
 
-<img alt="image" src="https://github.com/user-attachments/assets/646384f2-c775-4fbf-93d4-4884b44dd521" />
+<img alt="image" src="images/646384f2-c775-4fbf-93d4-4884b44dd521.png" />
 - **Use extra glyphs (10-15)** — adds 6 more drawable glyph slots beyond the ten decimal digits, for projects that display more than plain 0-9 digits (e.g. letters via "Score digit set to"). Costs 48 extra bytes of ROM space.
 - Each digit has its own pixel editor (8 pixels wide). Use the zoom control to size the bitmap up or down.
 - **Reset to default digits** — replaces all ten (or sixteen, with extra glyphs enabled) digits with the built-in default font's shapes, as a starting point to edit from.
@@ -37,7 +37,7 @@ On the Actions tab, the Score category has blocks for reading and changing the s
 
 Two independent playfield score bars ("1" and "2"), colored using the score's color:
 
-<img alt="image" src="https://github.com/user-attachments/assets/d87e9349-941d-425b-9e0d-c0998fa69082" />
+<img alt="image" src="images/d87e9349-941d-425b-9e0d-c0998fa69082.png" />
 
 - **Score Bar [1/2]** / **Score Bar [1/2] set to [n]** / **Score Bar [1/2] change by [n]** — read, set, or change a bar's raw binary pattern directly (`%00000000` to `%11111111` - each 1 bit lights a pixel of the bar). Setting or changing a bar enables it.
 - **Score Bar [1/2] set health to [0-8]** / **Score Bar [1/2] change health by [n]** — treats the bar as a health bar: a solid block of the given width, growing outward from the score (0 = empty, 8 = full). A literal negative change shrinks it; a variable amount can only grow it, since the bar has no separate stored "current value" to read a sign from.

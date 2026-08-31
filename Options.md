@@ -1,13 +1,13 @@
 The Options tab holds every project-wide setting — things that affect the whole ROM rather than one specific block. Settings are grouped into four collapsible sections: **ROM Options**, **Kernel Options**, **Compiler Options**, and **VCSGM Options**.
 
-<img width="703" height="219" alt="image" src="https://github.com/user-attachments/assets/5f556554-6c22-4b33-b4c1-47e5e8200251" />
+<img width="703" height="219" alt="image" src="images/5f556554-6c22-4b33-b4c1-47e5e8200251.png" />
 
 Most of these settings are saved as part of your project file, so they travel with your `.vcsgm` save. The exceptions are called out below under [VCSGM Options](#vcsgm-options) — those are standing preferences for the app itself, not something that resets when you start a new project.
 
 Click **Reset to Defaults** to put every setting back to its default value in one click. (ROM size and Playfield resolution aren't touched by this)
 
 ## ROM Options
-<img width="545" height="221" alt="image" src="https://github.com/user-attachments/assets/66eec211-d191-4ecc-883f-6cf364e6a9e9" />
+<img width="545" height="221" alt="image" src="images/66eec211-d191-4ecc-883f-6cf364e6a9e9.png" />
 
 **ROM size** — How large the finished cartridge is. Bigger sizes give you more room for code, graphics, and sound. If you turn on Superchip RAM (below), only ROM sizes of 8k and larger are offered, since Superchip requires a bankswitched ROM.
 

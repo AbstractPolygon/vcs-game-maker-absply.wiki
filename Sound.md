@@ -1,20 +1,20 @@
 The Sound tab defines named **sound effect presets** — reusable AUDC/AUDF/AUDV/duration combinations your game can trigger with the "Play sound effect" block, or use as instruments on the Music tab.
 
-<img alt="Desktop 2026-08-27 11-46-16 PM-372" src="https://github.com/user-attachments/assets/49fa1047-75d4-4f9b-8bc6-5045450392e0" />
+<img alt="Desktop 2026-08-27 11-46-16 PM-372" src="images/49fa1047-75d4-4f9b-8bc6-5045450392e0.png" />
 
 ## DIM
-<img width="267" height="80" alt="image" src="https://github.com/user-attachments/assets/4cbdae4c-e568-4659-b547-5ef92e3af2e9" />
+<img width="267" height="80" alt="image" src="images/4cbdae4c-e568-4659-b547-5ef92e3af2e9.png" />
 
 - **DIM** (switch) / **percentage slider** — when on, every sound effect (and every Music tab instrument note) plays at this percentage of its own set volume, instead of its own full volume. This is a device-wide app preference, not saved with the project - it stays as you left it across different projects on the same browser.
 
 ## List controls
-<img width="281" height="135" alt="image" src="https://github.com/user-attachments/assets/3a03b065-f9e0-409a-8fd5-91642bd4a09c" />
+<img width="281" height="135" alt="image" src="images/3a03b065-f9e0-409a-8fd5-91642bd4a09c.png" />
 
 - **Show** — filters the list to All, Instruments only, or plain Sounds only (see the instrument tag below). Purely a display filter for this tab - every preset can already be used both ways regardless of this tag.
 - **Columns** — lays sound effect cards out in multiple columns when there's room, instead of one full-width column.
 
 ## Sound cards
-<img width="299" height="260" alt="image" src="https://github.com/user-attachments/assets/b3a52e29-56e6-4c3a-8512-b7269b0c2754" />
+<img width="299" height="260" alt="image" src="images/b3a52e29-56e6-4c3a-8512-b7269b0c2754.png" />
 
 Click the **+** button in the bottom-right corner to add a new sound. Each card has:
 
@@ -35,7 +35,7 @@ Click the chevron in the top-left corner to collapse a sound effect down to just
 - **Duration** — how many frames the sound plays for.
 
 ### Arpeggio
-<img width="317" height="43" alt="image" src="https://github.com/user-attachments/assets/581239a6-dd25-4579-b147-c2291cfe00e3" />
+<img width="317" height="43" alt="image" src="images/581239a6-dd25-4579-b147-c2291cfe00e3.png" />
 
 Always applies to every note played with this instrument on the Music tab - rapidly flips between the note's own pitch and a second nearby pitch to fake a chord.
 
@@ -44,7 +44,7 @@ Always applies to every note played with this instrument on the Music tab - rapi
 - **Range** — 1 OCT cycles only between the note's pitch and pitch + interval; 2 OCT plays that pattern, then repeats it one octave up before looping back.
 
 ### Envelope
-<img width="854" height="170" alt="image" src="https://github.com/user-attachments/assets/bfdd0d67-7fa4-4003-9920-346d8ffa8e21" />
+<img width="854" height="170" alt="image" src="images/bfdd0d67-7fa4-4003-9920-346d8ffa8e21.png" />
 
 Shapes this sound's own volume over time (Attack/Decay/Sustain/Release) instead of playing at a fixed volume until it ends. Applies both to direct playback here and to Music tab instrument use.
 
