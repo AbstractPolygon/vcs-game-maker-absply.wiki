@@ -55,4 +55,4 @@ These fields only take effect if the message actually needs to scroll (i.e. it's
 
 ## Using text from your blocks
 
-See the [Actions tab's Text category](Actions#text) for every Text block: showing a message by name, ID, or free-typed text, with or without text scroll speed/pause, controlling an in-progress scroll, and setting/fading the Text Minikernel's own color.
+See the [Actions tab's Text category](Actions#text) for every Text block: showing a message by name, ID, or free-typed text, with or without text scroll speed/pause, controlling an in-progress scroll, and setting/fading the Text Minikernel's text color.
