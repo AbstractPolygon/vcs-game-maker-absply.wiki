@@ -6,9 +6,9 @@ A-Z, 0-9, and basic punctuation only. Unsupported characters and shorter text ar
 
 ## Project-wide settings
 
-- **Text background color** — the Text Minikernel's own message background color. This is a single project-wide setting rather than a per-message one.
-- **Max characters to display at once** — how many of the 12 available character slots to actually use, for *static* (non-scrolling) messages only. Only the first this-many slots are ever used; the rest always stay blank, regardless of a message's own length or justify setting. The "Scroll text" blocks ignore this and always scroll through the full message using all 12 slots.
-- **Columns** — lays message cards out in multiple columns when there's room, instead of one full-width column. Purely a display preference for this tab.
+- **Text background color** — the Text Minikernel's background color. This is a single project-wide setting rather than a per-message one.
+- **Max characters to display at once** — how many of the 12 available character slots to actually use, for *static* (non-scrolling) messages only, regardless of a message's own length or justify setting. The "Scroll text" blocks ignore this and always scroll through the full message using all 12 slots.
+- **Columns** — lays message cards out in multiple columns when there's room, instead of one full-width column.
 
 ## Messages
 <img width="564" height="185" alt="image" src="https://github.com/user-attachments/assets/a1a5730e-f4eb-4866-a758-054fea94795e" />
