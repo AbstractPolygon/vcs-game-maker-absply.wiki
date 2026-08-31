@@ -24,4 +24,4 @@ This wiki documents what each tab in the app does.
 
 - **[Emulator](Emulator)** — a collapsible emulator preview pane: playback controls and ROM capacity info.
 - **[Console](Console)** — the compile log/console pane along the bottom: build progress and error messages.
-- **[Contributors](Contributors)** — who developers VCS Game Maker.
+- **[Contributors](Contributors)** — who develops VCS Game Maker.
