@@ -30,7 +30,7 @@ On the Actions tab, the Score category has blocks for reading and changing the s
 - **Score digit [1-6]** / **Score digit [1-6] set to [n]** / **Score digit [1-6] change by [n]** — read, set, or change a single digit directly (counting from the left), without affecting the others. Values 0-9 only - setting/changing a digit doesn't wrap or carry into its neighbor.
 - **Score color** / **Score set color to [color]** / **Score change color by [n]** — read, set, or change the score's color.
 - **Fade Score color to [color] over [n] frames** — starts fading the score's color toward the given color, same hue as the target, brightness automatically climbing or dropping from wherever it currently is. Only needs to be triggered once - the fade keeps running by itself every frame afterward, even from inside an "if" block that only briefly becomes true, until it reaches the target and stops.
-- **When Score color has finished fading** — runs the connected blocks once, the moment a matching fade reaches its own target color. Does nothing if no matching fade ever runs anywhere in the project.
+- **When Score color has finished fading** — runs the connected blocks once, the moment a matching fade reaches its target color. Does nothing if no matching fade ever runs anywhere in the project.
 - **Score set background color to [color]** — updates the score row's background color at runtime. Only takes effect when the Text Minikernel is in use elsewhere in the project - see the Score background color setting above for the same restriction.
 
 ### Score bars
