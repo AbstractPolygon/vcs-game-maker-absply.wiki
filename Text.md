@@ -1,4 +1,4 @@
-The Text tab defines named **text messages** that your game can display in place of the score, using the Text Minikernel — a five-line, 12-character-wide message display drawn with the same hardware area the score digits normally use.
+The Text tab defines named **text messages** that your game can display in place of the score, using the [Text minikernel](https://forums.atariage.com/topic/287652-text-minikernel/) — a five-line, 12-character-wide message display drawn with the same hardware area the score digits normally use.
 
 <img alt="Desktop 2026-08-27 11-03-18 PM-630" src="https://github.com/user-attachments/assets/7e217289-cff0-4f81-bb98-ff79ba8ae214" />
 
