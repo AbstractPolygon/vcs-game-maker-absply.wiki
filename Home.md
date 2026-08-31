@@ -14,14 +14,14 @@ This wiki documents what each tab in the app does.
 - **[Sound](Sound)** — sound effect presets your game can play, or use as Music tab instruments.
 - **[Music](Music)** — songs, patterns, and instrument tracks your game can play.
 - **[Score](Score)** — the six-digit score display's font and background color.
-- **[Text](Text)** — named text messages your game can display in place of the score, using the Text Minikernel.
+- **[Text](Text)** — text messages your game can display in place of the score, using the Text Minikernel.
 - **[Data](Data)** — fixed, read-only lookup tables your game logic can read from at runtime.
-- **[Generated](Generated)** — the actual batari Basic source code the app has built from your project.
+- **[Generated](Generated)** — the batari Basic source code the app has generated from your project.
 - **[Options](Options)** — project-wide settings: ROM size, kernel features, compiler tuning, and app preferences.
 - **[Project](Project)** — saving, loading, and starting projects, plus the project's own title/version/description metadata.
 
 ## Other pages
 
-- **[Emulator](Emulator)** — the collapsible emulator preview pane: playback controls and ROM capacity info.
+- **[Emulator](Emulator)** — a collapsible emulator preview pane: playback controls and ROM capacity info.
 - **[Console](Console)** — the compile log/console pane along the bottom: build progress and error messages.
-- **[Contributors](Contributors)** — who builds VCS Game Maker.
+- **[Contributors](Contributors)** — who developers VCS Game Maker.
