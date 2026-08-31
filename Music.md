@@ -4,7 +4,7 @@ The Music tab builds **songs**: a sequence of reusable **patterns**, each holdin
 
 ## DIM
 
-Same DIM switch/percentage slider as the [Sound](Sound) tab - shared, project-wide setting (changing it here changes it on the Sound tab too). When on, every note plays at this percentage of its own set volume instead of its own full volume.
+Same DIM switch/percentage slider as the [Sound](Sound) tab - shared, project-wide setting (changing it here changes it on the Sound tab too). When on, every note plays at this percentage of its set volume instead of full volume.
 
 ## Songs
 
@@ -12,9 +12,9 @@ Click the **+** button in the bottom-right corner to add a new song. Each card h
 
 - **Song name** / **Tempo (BPM)** — the song's name and default tempo.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
-- **Export to .JSON** / **Import from .JSON** — save or load a whole song as its own file.
+- **Export to .JSON** / **Import from .JSON** — save or load a whole song as its file.
 - **Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern automatically follows playback as the song moves through its sequence.
-- **Loop** — loops this song's own preview playback until stopped.
+- **Loop** — loops this song's preview playback until stopped.
 - **Stop** / **Play the full pattern sequence** — preview this song directly in the browser.
 - **Delete this song** — asks for confirmation. Only shown when there's more than one song.
 
@@ -24,12 +24,12 @@ Click the chevron in the top-left corner to collapse a song down to just its nam
 
 The order patterns play in for this song - a row of chips, each referencing one pattern:
 
-- **Add pattern** — appends a chip for one of this song's own patterns to the sequence.
+- **Add pattern** — appends a chip for one of this song's patterns to the sequence.
 - Click a chip to make it the active pattern shown/edited below.
 - **×N** on a chip / dragging its right-edge handle — repeats that pattern that many times in a row before moving to the next chip, without needing N separate identical chips.
 - The **×** on a chip removes it from the sequence.
-- Each chip's own "ID: N" badge is its position in the sequence (1 = first) - used by the "When sequence chip has finished playing" block on the Actions tab. This is a position, not a permanent identity - it changes if chips are reordered, inserted, or deleted before it.
-- Drag a chip's own body to reorder the sequence.
+- Each chip's "ID: N" badge is its position in the sequence (1 = first) - used by the "When sequence chip has finished playing" block on the Actions tab. This is a position, not a permanent identity - it changes if chips are reordered, inserted, or deleted before it.
+- Drag a chip's body to reorder the sequence.
 
 ## Patterns
 
@@ -38,7 +38,7 @@ The active pattern (picked via the Sequence chips, or the name field below) show
 - **Pattern name** — a combobox: pick an existing pattern from this song, or type a new name to create one.
 - **Add pattern** / **Duplicate this pattern** — create a new empty pattern, or a copy of the current one.
 - **Length (steps)** — how many steps long the pattern is.
-- **Use own tempo** checkbox + **Tempo (BPM)** — override the song's own tempo just for this pattern.
+- **Use pattern tempo** checkbox + **Tempo (BPM)** — override the song's tempo just for this pattern.
 - **Export to .JSON** / **Import from .JSON**, **Loop**, **Stop** / **Play this pattern** — same preview controls as the song card, scoped to just this one pattern.
 - **Delete this pattern** — only shown when the song has more than one pattern.
 
@@ -49,7 +49,7 @@ Click the chevron in the top-left corner to collapse a pattern down to just its 
 Each pattern holds one or more instrument tracks - one row of notes per track, all drawn together in the piano roll below. Click **Add instrument** to add a track. Each track row has:
 
 - A radio button — selects this track as the one currently being edited in the piano roll below.
-- A color dot — this instrument's note color, set on its own Sound tab card.
+- A color dot — this instrument's note color, set on its Sound tab card.
 - **Instrument** — which Sound tab preset this track plays.
 - **Channel** — which of the two sound channels (0 or 1) this track plays on.
 - **Show/Hide in piano roll** (eye icon) — hides this track's notes from the piano roll view without muting or deleting them.
@@ -62,19 +62,19 @@ Click the chevron next to "Instruments" to collapse the whole section down to a 
 
 ## Piano roll
 
-The piano roll is where you actually place notes for a pattern - a grid with pitch running down the rows and time running across the columns (one column per step, per the pattern's own Length setting). Every visible track's notes are drawn on this same shared grid, but only the currently active track (selected in Instruments above) can be edited here.
+The piano roll is where you actually place notes for a pattern - a grid with pitch running down the rows and time running across the columns (one column per step, per the pattern's Length setting). Every visible track's notes are drawn on this same shared grid, but only the currently active track (selected in Instruments above) can be edited here.
 
 - Click a cell to place or remove a note for the active track at that pitch/step.
-- Drag a note's own right-edge handle to change its duration.
-- The **Vol** row below the roll shows a volume bar per note - drag it to change that note's own volume, as a percentage of the instrument's own base volume, for just that note. Notes from other (visible, non-active) tracks show as faint "ghost" bars for reference.
+- Drag a note's right-edge handle to change its duration.
+- The **Vol** row below the roll shows a volume bar per note - drag it to change that note's volume, as a percentage of the instrument's base volume, for just that note. Notes from other (visible, non-active) tracks show as faint "ghost" bars for reference.
 - Click a step number in the header to move the playhead there - seeks immediately if already playing, otherwise playback starts from there next.
 
 ### Toolbar
 
-- **Undo** / **Redo** — steps back and forward through this pattern's own edit history (name, tempo, step count, tracks/notes). Each pattern keeps its own separate history.
+- **Undo** / **Redo** — steps back and forward through this pattern's edit history (name, tempo, step count, tracks/notes). Each pattern keeps its own separate history.
 - **Note duration snap** (magnet icon) — toggles whether placing/resizing notes snaps to the slice count below, or moves freely.
 - **[N] slices** — how many equal slices each step is divided into for snapping.
-- **Zoom** (fit / − / slider / +) — resizes the piano roll's own step width. "Fit" scales it to the pattern's own length.
+- **Zoom** (fit / − / slider / +) — resizes the piano roll's step width. "Fit" scales it to the pattern's length.
 - Export/Import, Loop, Stop, Play — same pattern preview controls as above, duplicated here so they stay reachable while the Instruments section is expanded.
 
 ## Using music from your blocks
