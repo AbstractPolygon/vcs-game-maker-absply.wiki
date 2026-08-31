@@ -14,11 +14,11 @@ Four icon buttons sit at the top of the tab:
 
 **Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog. This clears the Actions tab's blocks, Player 0/Player 1 graphics and animations, backgrounds, and resets every Options tab setting back to its default. Your Project Title/Developer/Version/Description fields below stay visible afterward so you can fill them in for the new project right away.
 
-> **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to a real file on your computer. In Firefox, Safari, every save downloads a new file instead — the Save button simply won't offer the "write back silently" behavior there, since those browsers have no way to do that.
+> **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to file on your computer. In Firefox, Safari, every save downloads a new file instead, a limitations of those browsers.
 
 ## Project Settings
 
-Fill in the details about you and your game. These are saved as part of the project file, and are meant purely as your own game's metadata, and any fields you fill in also get written as a comment at the top of the generated batari Basic source code.
+Fill in the details about you and your game. These are saved as part of the project file, and any fields you fill in also get written as a comment at the top of the generated batari Basic source code.
 
 <img alt="image" src="https://github.com/user-attachments/assets/a84a5d17-d365-41d4-8690-fe377383c477" />
 
