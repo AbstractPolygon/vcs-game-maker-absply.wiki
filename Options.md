@@ -19,7 +19,7 @@ Click **Reset to Defaults** to put every setting back to its default value in on
 - Requires an 8k or larger ROM (the app bumps this automatically if needed).
 - Horizontal playfield scrolling (left/right) isn't supported once this is on.
 - Per-row playfield colors don't render correctly with Superchip yet, so they're left out of the compiled game while this is on — you can still set row colors on the Background tab, ready for whenever that's fixed.
-- It also moves the app's own internal bookkeeping variables off of letters (a–z) and into extra Superchip RAM, which frees up every letter for your own variables.
+- It also moves the app's internal bookkeeping variables off of letters (a–z) and into extra Superchip RAM, which frees up every letter for your own variables.
 
 **Playfield vertical resolution** — How many rows tall your playfield is, up to 32. Values that don't evenly divide 96 (3, 4, 6, 8, 12, 16, 24, 32) may leave a small gap at the bottom of the screen.
 
@@ -27,11 +27,11 @@ Click **Reset to Defaults** to put every setting back to its default value in on
 
 **Use 16-bit random number generator** — Widens how long the random number sequence runs before it starts visibly repeating. Every Random block still reads the same underlying random value either way; this only affects how long it takes before that sequence starts to repeat. Costs one extra variable.
 
-**Show blank lines between background rows** — Normally on. Turning it off packs playfield rows tighter together, but does so by reusing missile0's own graphics circuitry, so missile0 can no longer be used as a sprite anywhere in the project. This gets forced back on automatically (and the toggle disabled) if Player 0 sprite colors is active, since batari Basic doesn't allow that combination.
+**Show blank lines between background rows** — Normally on. Turning it off packs playfield rows tighter together, but does so by reusing missile0's graphics circuitry, so missile0 can no longer be used as a sprite anywhere in the project. This gets forced back on automatically (and the toggle disabled) if Player 0 sprite colors is active, since batari Basic doesn't allow that combination.
 
 **Enable per-row Player 0 sprite colors** — Lets Player 0 show a different color on every row it draws, the same way backgrounds can. Works fine with Superchip RAM on. This costs **missile0** (it can't be used as a sprite anywhere in the project once this is on) and **paddle input**. batari Basic requires per-row Player 1 sprite colors to also be on whenever this is on, so turning this on automatically turns on (and locks on) the Player 1 toggle below too — meaning enabling this one costs both missiles.
 
-**Enable per-row Player 1 sprite colors** — Lets Player 1 show a different color on every row it draws. Works fine with Superchip RAM on. Costs **missile1** only (it can't be used as a sprite anywhere in the project once this is on) — unlike Player 0 sprite colors, this one works fine on its own with no other cost, and doesn't require the Player 0 toggle.
+**Enable per-row Player 1 sprite colors** — Lets Player 1 show a different color on every row it draws. Works fine with Superchip RAM on. Costs **missile1** only (it can't be used as a sprite anywhere in the project once this is on) — unlike Player 0 sprite colors, this one works fine with no other cost, and doesn't require the Player 0 toggle.
 
 **Enable per-row playfield colors** — Lets backgrounds show a different color on every playfield row. You can still set row colors on the Background tab while this is off; they just won't be included in the compiled game until you turn this on. Disabled while Superchip RAM is on (per-row playfield colors don't render correctly together with Superchip yet — see above).
 
@@ -49,7 +49,7 @@ These are standing preferences for the app itself — unlike everything above, t
 
 **Load last open project on startup** — When off, the app always starts from an empty project instead of restoring whatever you had open last.
 
-**Auto-increment version on save** — Bumps the last segment of the Project tab's own Version field (e.g. `1.2.3` → `1.2.4`) automatically every time you save.
+**Auto-increment version on save** — Bumps the last segment of the Project tab's Version field (e.g. `1.2.3` → `1.2.4`) automatically every time you save.
 
 **Mute Blockly sounds** — Silences the click/delete/disconnect sounds you hear while editing blocks on the Actions tab. This doesn't affect your actual game's audio — see "Mute in-game audio" above for that.
 
@@ -63,4 +63,4 @@ These are standing preferences for the app itself — unlike everything above, t
 
 **Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does.
 
-**Stella installation location** *(desktop app only)* — Points the app at your local install of the [Stella](https://stella-emu.github.io/) emulator, so the emulator preview's own "Test in Stella" button can launch it directly with your compiled ROM. You need to install Stella yourself first; this setting only tells the app where to find it. Click **Browse...** to pick the executable. Not available in the browser version.
+**Stella installation location** *(desktop app only)* — Points the app at your local install of the [Stella](https://stella-emu.github.io/) emulator, so the emulator preview's "Test in Stella" button can launch it directly with your compiled ROM. You need to install Stella yourself first; this setting only tells the app where to find it. Click **Browse...** to pick the executable. Not available in the browser version.
