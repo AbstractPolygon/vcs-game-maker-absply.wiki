@@ -38,6 +38,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **Player 0/1 set Visibility to [n]** — shows or hides the player. Write-only - there's no matching getter.
 - **Player 0/1 Frame** — reads which frame of the current animation is showing right now. Read-only.
 - **Missile 0/1 / Ball [X / Y / Height]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes the missile/ball's X/Y position or height.
+- **Missile 0/1 set Width to [n]** — sets the missile's width to 1, 2, 4, or 8 pixels, from a plugged-in Number block (a variable, a data table cell, a computed expression) instead of a fixed choice. Write-only - there's no matching getter. Same 1/2/4/8-pixel convention as the dedicated dropdown block below; any other value falls back to 1 pixel.
 - **Ball set Width to [n]** — sets the ball's width. Write-only.
 
 **Player 0/1-only blocks:**
@@ -52,7 +53,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 **Missile-only:**
 
-- **Missile 0/1 set width to [1/2/4/8] pixels** — sets the missile's width.
+- **Missile 0/1 set width to [1/2/4/8] pixels** — sets the missile's width from a fixed dropdown choice. See also the plugged-Number-block version of this same setting in the shared list above, for a runtime-computed width.
 - **Fire Missile 0/1 from X [x] Y [y] at angle [angle] default [dir] speed [n]** — launches the missile from a starting position (e.g. a paired player's own X/Y, for a traditional "fire from the player" missile), moving it automatically (a few pixels every frame) until it goes off-screen, where it simply stops - the missile's own Height/visibility is never touched by this block, so it never changes size or disappears on its own. Angle is 0-7 (0=Up, clockwise to 7=Up-Left) - plug in a "Joystick direction (8-way)" block to fire toward wherever the joystick is pushed, a plain number for a fixed direction, or a variable. 255 (or anything outside 0-7) means "no clear direction," which falls back to the chosen default direction instead. Every run (re)launches the missile immediately, even if a previous shot is still in flight - place this behind a rate limiter (e.g. "every X frames") rather than a condition that's true every frame, or it'll keep resetting the shot instead of letting it fly. The optional "throttle movement" checkbox, when checked AND this block sits directly inside an "every X frames" block, slows the in-flight movement itself down to that same rate instead of always stepping every frame.
 
 **Shared across all five:**
@@ -121,8 +122,8 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 - **Data table [name] at index [n]** — reads a value out of a read-only data table set up on the Data tab. The table can only be read, not written to.
 - **Data table ID [n] at index [n]** — same lookup, but the table is chosen by typing its own ID number (see the ID badge on its card on the Data tab) instead of picking it from a name dropdown - useful when you want to compute which table to read from at runtime rather than hardcoding one.
-- **Data table [name] bit [0-7] at index [n]** — checks a single bit (0-7) of a value read out of a read-only data table, letting one byte pack up to 8 true/false flags.
-- **Data table ID [n] bit [0-7] at index [n]** — same bit check, table chosen by typing its own ID number instead of picking a name.
+- **Data table [name] bit [0-7] at index [n]** — checks a single bit (0-7) of a value read out of a read-only data table, letting one byte pack up to 8 true/false flags. Bit 0 is the first (leftmost) digit as you'd type a value like `%10010000` into a table cell, bit 7 the last (rightmost) - not the low/high-order bit in the usual programming sense.
+- **Data table ID [n] bit [0-7] at index [n]** — same bit check, table chosen by typing its own ID number instead of picking a name. When the table ID itself is a plugged-in value (a variable or Function argument) rather than typed directly, this can be used directly as an "if" condition or combined with other checks - the plain "Data table ID" number block above cannot, when its own table ID is dynamic like this.
 
 ## Text
 <img alt="Desktop 2026-08-28 12-16-28 AM-861" src="images/9813c40e-4d91-46cc-acdc-6df89e934eb5.png" />
@@ -149,6 +150,8 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 - **Play song [name]** — starts (or restarts) playback of a song created on the Music tab. When Loop is unchecked, the song plays once and stops instead of repeating.
 - **Play song [id]** — same start/restart behavior, but picks the song by a runtime ID (a variable or computed expression) instead of a fixed dropdown choice - using this anywhere in the project makes every song available to pick from at runtime.
+- **Song [name] is playing** — a true/false value, true while that specific song is the one currently playing (including while paused) - plug it into an "if" or anywhere else a true/false value is used. False if it was never started, already stopped, or a different song is playing instead.
+- **Song ID [n] is playing** — same check, but the song is chosen by a runtime ID (a variable or computed expression) instead of a fixed dropdown choice - using this anywhere in the project makes every song count toward the check, the same way "Play song [id]" does.
 - **Stop music** — immediately stops whatever song is currently playing. A subsequent "Play song" restarts it from the beginning - unlike Pause, there's no way to resume from here.
 - **Pause music** — freezes music playback exactly where it is (the currently sounding notes hold, they don't go silent) until "Unpause music" runs.
 - **Unpause music** — resumes music playback frozen by "Pause music," continuing exactly where it left off. Has no effect if music isn't currently paused.
@@ -170,8 +173,8 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **Run once** — runs the connected blocks only the first time this is reached. Every time after, they're skipped, no matter how often the surrounding code runs.
 - **Define subroutine** / **Call subroutine** — defines a reusable, parameterless block of code, and calls it from elsewhere.
 - **Define function** / **function parameter** / **return [value]** / **call function (statement)** / **call function (value)** — defines a reusable block of code that accepts arguments and can return a value, and calls it either as a standalone statement or plugged in anywhere a value is expected.
-- **[Comment text]** — inserts a comment into the generated bBasic code. Does not affect how the game runs in any way - purely a note to yourself.
-- **[Comment text]** (wrapper) — groups the connected blocks under a comment label in the generated bBasic code. Purely organizational - everything inside still runs exactly as it would outside this wrapper.
+- **[Comment text]** — inserts a comment into the generated bBasic code. Does not affect how the game runs in any way - purely a note to yourself. The text field is multi-line - press Enter while typing to start a new line.
+- **[Comment text]** (wrapper) — groups the connected blocks under a comment label in the generated bBasic code. Purely organizational - everything inside still runs exactly as it would outside this wrapper. Same multi-line text field as the plain Comment block above.
 
 ## Examples
 <img alt="Desktop 2026-08-27 11-40-22 PM-160" src="images/db43dc35-4f76-4a55-aae0-3efda31c4e6d.png" />

@@ -2,6 +2,13 @@ The Sound tab defines named **sound effect presets** — reusable AUDC/AUDF/AUDV
 
 <img alt="Desktop 2026-08-27 11-46-16 PM-372" src="images/49fa1047-75d4-4f9b-8bc6-5045450392e0.png" />
 
+## Sound bank
+
+Two icons sit under the "Sound" title, same spot as the Project tab's own Save/Open icons:
+
+- **Export bank** — saves every sound effect/instrument currently on this tab into a single `.json` "sound bank" file, for sharing a whole set of sounds between projects or keeping an external backup.
+- **Import bank** — loads a previously exported sound bank file. A sound effect in the file whose name matches one already on this tab has its parameters replaced (its ID, and anything already referencing it - a "Play sound effect" block, a Music tab track - stay intact); a sound effect with no name match is added as a brand new card.
+
 ## DIM
 <img width="267" height="80" alt="image" src="images/4cbdae4c-e568-4659-b547-5ef92e3af2e9.png" />
 
