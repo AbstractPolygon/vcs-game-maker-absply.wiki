@@ -86,6 +86,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 ## Title
 - **Draw title screen** — draws the chosen [Title](Title) tab page to the TV. Call this repeatedly (e.g. every frame of "Title screen update") for as long as you want it shown - it takes over the whole frame itself, so it should be the only thing drawing in that event.
 - **Set title screen scroll position of [graphic] to [n]** — scrolls a Title tab graphic that has scrolling enabled (a "Window height" smaller than its own full image) - 0 shows the very top/first rows, increasing it scrolls further down/through the image. Only graphics with scrolling enabled appear in the dropdown.
+- **Set title screen player [0/1] sprite frame to [n]** — changes which frame of a "Player sprites" card's chosen Player 0/1 animation shows (0 = the first frame). Position it with the ordinary "Player 0/1 set X/Y" blocks instead - it's the same hardware sprite, just drawn by the title screen kernel while a title screen is showing.
 
 ## Background
 <img alt="Desktop 2026-08-28 12-16-20 AM-27" src="images/2dc1dc01-572f-4885-9e2c-6f75dd65dcce.png" />

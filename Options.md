@@ -41,7 +41,7 @@ Click **Reset to Defaults** to put every setting back to its default value in on
 
 **Optimize for speed** — May increase speed, particularly of multiplication and division, at the cost of a larger compiled size.
 
-**Show remaining CPU cycles as the score** — A debugging aid: displays an estimate (accurate to roughly ±64 cycles) of how many machine cycles are left in the current frame, shown using the score digits. White means positive (cycles to spare); red means negative (over budget). Only measures up to about ±2000 cycles — a bigger deficit may show garbage or crash.
+**Show remaining CPU cycles as the score** — A debugging aid: displays an estimate (accurate to roughly ±64 cycles) of how many machine cycles are left in the current frame, shown using the score digits. White means positive (cycles to spare); red means negative (over budget). Only measures up to about ±2000 cycles — a bigger deficit may show garbage or crash. Has no effect while a [Title](Title) screen is being shown - it only overlays the standard game kernel's own score drawing, which a title screen never calls.
 
 ## VCSGM Options
 
