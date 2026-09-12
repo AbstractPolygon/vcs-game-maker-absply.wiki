@@ -25,7 +25,7 @@ Each page holds one or more stacked graphic cards, drawn top to bottom. Click **
 - **96x2** — 96 pixels wide, 2 scanlines per row, a separate color per row.
 - **Space** — a blank spacer row with no image, for laying out gaps between graphics.
 
-The kernel ships exactly 8 pre-built copies of each bitmap type (48x1/48x2/96x2). That pool of 8 is shared across every page in the project - once all 8 copies of a type are used up across all pages combined, no more graphics of that type can be added anywhere in the project.
+The kernel supports 8 pre-built copies of each bitmap type (48x1/48x2/96x2). That pool of 8 is shared across every page in the project - once all 8 copies of a type are used up across all pages combined, no more graphics of that type can be added anywhere in the project.
 
 Each bitmap graphic has:
 
