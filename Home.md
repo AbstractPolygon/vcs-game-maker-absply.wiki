@@ -9,6 +9,7 @@ This wiki documents what each tab in the app does.
 ## Tabs
 
 - **[Actions](Actions)** — every Blockly block available for building your game's logic, organized by toolbox category.
+- **[Title](Title)** — full-screen bitmap title screen pages, drawn with the Titlescreen Kernel.
 - **[Player](Player)** — Player 0/Player 1 sprite animations.
 - **[Background](Background)** — playfield graphics your game can display.
 - **[Sound](Sound)** — sound effect presets your game can play, or use as Music tab instruments.

@@ -83,6 +83,10 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **set bit [0-7] of [variable] to [value]** — sets a single bit of a variable. Accepts true/false or 1/0.
 - **[built-in variable]** — reads the current value of a built-in batari Basic variable directly: player0size, player1size, player0frame, player1frame, framecounter (frames since power-on), CTRLPF, NUSIZ0, NUSIZ1, SWCHA, or SWCHB.
 
+## Title
+- **Draw title screen** — draws the chosen [Title](Title) tab page to the TV. Call this repeatedly (e.g. every frame of "Title screen update") for as long as you want it shown - it takes over the whole frame itself, so it should be the only thing drawing in that event.
+- **Set title screen scroll position of [graphic] to [n]** — scrolls a Title tab graphic that has scrolling enabled (a "Window height" smaller than its own full image) - 0 shows the very top/first rows, increasing it scrolls further down/through the image. Only graphics with scrolling enabled appear in the dropdown.
+
 ## Background
 <img alt="Desktop 2026-08-28 12-16-20 AM-27" src="images/2dc1dc01-572f-4885-9e2c-6f75dd65dcce.png" />
 
@@ -135,7 +139,11 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **Scroll text [name]** / **Scroll text ID [n]** / **Scroll text [free-typed text]** — same as their "Show" counterparts above, with two extra fields ("every [n] frames," "wait [n] at limits") to tune the scroll speed/pause. Only takes effect if the message is actually longer than the max display width - ignored otherwise.
 - **Text scroll [Start/Pause/Unpause/Stop/Restart]** — controls the currently shown scrolling message. Start/Unpause resume it from wherever it currently is. Pause freezes it in place. Stop resets it back to its own beginning and freezes it there. Restart resets it back to its own beginning too, but keeps it scrolling. Has no visible effect on a message that never needed to scroll.
 - **Is text scroll at [Left/Right]?** — true while the currently shown message is paused at that end of its scroll range (always true for "Left" on a message that never needed to scroll).
-- **Text set color to [color]** — sets the color of Text Minikernel messages.
+- **Scroll text lines up/down [1 line/2 lines]** — moves the currently shown message up or down by one or two lines, revealing an earlier or later line of a message with more than 2 lines (its own "Multiline" text field). Never moves past the first/last line; no effect on a message with 2 or fewer lines.
+- **End of text?** — true whenever the "end of message" icon would currently be showing, i.e. there's nothing left below the currently shown message to scroll down to.
+- **Text scroll cursor [show/hide]** — shows or hides the scroll cursor (up/down arrows and "end of message" icon) at runtime. Only has an effect if the Text tab's "Show a scroll cursor" switch is on.
+- **Text set [row 1/row 2/both] color to [color]** — sets the color of Text Minikernel messages. "Row 2" only matters for a wrapped message's second line, and falls back to row 1's color until explicitly set.
+- **Text set scroll cursor color to [color]** / **Text set end icon color to [color]** — sets the color of the blinking scroll cursor, or the "end of message" icon.
 - **Fade Text color to [color] over [n] frames** — starts fading the message color toward the given color, same hue as the target, brightness automatically climbing or dropping from wherever it currently is. Only needs to be triggered once - the fade keeps running by itself every frame afterward, until it reaches the target and stops.
 - **When Text color has finished fading** — runs the connected blocks once, the moment a matching fade reaches its own target color. Does nothing if no matching fade ever runs anywhere in the project.
 

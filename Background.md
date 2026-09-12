@@ -25,7 +25,7 @@ Click the chevron in the top-left corner to collapse a background card. Drag the
 
 ## Per-row playfield colors
 
-If the Options tab's "per-row playfield colors" (pfcolors) setting is enabled, each background gets its color strip alongside the pixel grid, one color per row. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or paint them directly in the strip. Turning this option off doesn't delete any colors already picked, they're kept in case pfcolors is turned back on later.
+If the Options tab's "per-row playfield colors" (pfcolors) setting is enabled, each background gets its color strip alongside the pixel grid, one color per row. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. Turning this option off doesn't delete any colors already picked, they're kept in case pfcolors is turned back on later. **Clear** on the pixel editor resets both the pixels and the row colors back to their defaults.
 
 ## Using backgrounds from your blocks
 

@@ -14,7 +14,7 @@ Four icon buttons sit at the top of the tab:
 
 **Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog. This clears the Actions tab's blocks, Player 0/Player 1 graphics and animations, backgrounds, and resets every Options tab setting back to its default. Your Project Title/Developer/Version/Description fields below stay visible afterward so you can fill them in for the new project right away.
 
-> **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to file on your computer. In Firefox, Safari, every save downloads a new file instead, a limitations of those browsers.
+> **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to file on your computer. In Firefox, Safari, every save downloads a new file instead, a limitations of those browsers. The same download/file-input fallback also kicks in on a Chromium browser if VCSGM is embedded in a cross-origin iframe (e.g. on a site that embeds the app), since Chrome disallows the file-picker APIs in that context.
 
 ## Project Settings
 

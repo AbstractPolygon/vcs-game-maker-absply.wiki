@@ -35,7 +35,7 @@ Changing one frame's height via the pixel editor's "Set height" tool can optiona
 
 ## Per-row sprite colors
 
-If the Options tab's "Enable per-row Player 0/1 sprite colors" setting is turned on for this player, each frame gets its color strip alongside the pixel grid - one color per row, instead of a single flat sprite color. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it. Turning the option off doesn't delete any colors already picked - they're kept in case it's turned back on later.
+If the Options tab's "Enable per-row Player 0/1 sprite colors" setting is turned on for this player, each frame gets its color strip alongside the pixel grid - one color per row, instead of a single flat sprite color. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. Turning the option off doesn't delete any colors already picked - they're kept in case it's turned back on later. **Clear** on the pixel editor resets both the pixels and the row colors back to their defaults.
 
 ## Using a player from your blocks
 
