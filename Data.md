@@ -35,8 +35,8 @@ Click the icon button next to a value to cycle through how that one cell is ente
 3. **Hex** — a 2-digit field.
 4. **Color** — a color swatch picker, for a value that's meant to be a TIA color byte.
 5. **Background** — a dropdown of every background in your project, storing whichever one you pick's ID.
-6. **Player 0 animation** — a dropdown of Player 0's animations.
-7. **Player 1 animation** — a dropdown of Player 1's animations.
+6. **Player 0 animation** — a dropdown of the Sprites tab's shared animation pool, storing the position Player 0's own "Animation" block would use.
+7. **Player 1 animation** — the same shared animation pool, storing the position Player 1's own "Animation" block would use.
 8. **Sound effect** — a dropdown of your Sound tab entries.
 9. **Music** — a dropdown of your Music tab's songs.
 10. **Text** — a dropdown of your Text tab's entries.

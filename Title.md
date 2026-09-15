@@ -23,7 +23,7 @@ Each page holds one or more stacked graphic cards, drawn top to bottom. Click **
 - **48x1** — 48 pixels wide, 1 scanline per row (half-height pixels), a single color for the whole graphic.
 - **48x2** — 48 pixels wide, 2 scanlines per row (square-ish pixels), a separate color per row.
 - **96x2** — 96 pixels wide, 2 scanlines per row, a separate color per row.
-- **Player sprites** — draws up to 2 real Player 0/1 hardware sprites, reusing animations already drawn on the Player 0/1 tabs. See "Player sprites" below.
+- **Player sprites** — draws up to 2 real Player 0/1 hardware sprites, reusing animations already drawn on the Sprites tab. See "Player sprites" below.
 - **Score** — draws the game's own 6-digit score. See "Score" below.
 - **Space** — a blank spacer row with no image, for laying out gaps between graphics.
 
@@ -40,7 +40,7 @@ Click the chevron in the top-left corner to collapse a graphic card. Drag the st
 
 ## Player sprites
 
-A "Player sprites" card draws up to 2 real hardware sprites - pick a **Player 0 animation** and/or **Player 1 animation** from dropdowns of your already-drawn Player 0/1 tab animations (leave either at "None" to only draw one). Each also has:
+A "Player sprites" card draws up to 2 real hardware sprites - pick a **Player 0 animation** and/or **Player 1 animation** from dropdowns of your already-drawn Sprites tab animations (both dropdowns offer the same shared pool; leave either at "None" to only draw one). Each also has:
 
 - **Fallback color** — used only when the chosen animation doesn't have its own per-row sprite colors turned on (Options tab).
 - **Window height** — how tall the card's own draw region is, in scanlines (independent of either sprite's own height).

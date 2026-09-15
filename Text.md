@@ -31,6 +31,7 @@ On the Actions tab, the Text category has:
 - **Show text [name]** — displays a message defined on this tab, picked by name from a dropdown.
 - **Show text ID [n]** — same, but the message is chosen by a number expression (the message's position on this tab, 1 = the first message by ID, 2 = the second, and so on) instead of a fixed name — useful when the number is a variable or computed value, so the message shown can be picked at runtime.
 - **Show text [text]** — displays free-typed text directly, without needing a text card entry.
+- **Show text row [1/2] [name/ID/text]** — same as the three blocks above, but writes to just one row (1 or 2) instead; the other row is always left blank, since both rows are shown together. Only the message's first line is ever used (no word-wrap or scrolling) - use the plain "Show text" blocks instead for a message that needs more than one row.
 - **Clear text** — clears whatever message is currently shown.
 
 Any of these automatically scrolls back and forth if the message is longer than this tab's own max display width.

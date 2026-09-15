@@ -1,10 +1,10 @@
-The Player 0 and Player 1 tabs each define one player sprite's set of **animations** — named sequences of drawn frames your game switches between at runtime.
+The Sprites tab defines a single, shared pool of **animations** — named sequences of drawn frames your game switches between at runtime. Either hardware player (Player 0 or Player 1) can be set to play any animation in the pool; there's no longer a separate tab per player.
 
 ## Toolbar
 
 - **Zoom** — resizes every frame's pixel editor.
 - **Grid toggle** — shows/hides the pixel grid overlay.
-- **Quick color palette** — only shown when this player's per-row sprite colors option is enabled (Options tab); pick a color here to paint with it directly in a frame's row-color strip.
+- **Quick color palette** — only shown when either player's per-row sprite colors option is enabled (Options tab); pick a color here to paint with it directly in a frame's row-color strip. Shared with the Background tab's own quick colors.
 
 ## Animations
 
@@ -35,23 +35,24 @@ Changing one frame's height via the pixel editor's "Set height" tool can optiona
 
 ## Per-row sprite colors
 
-If the Options tab's "Enable per-row Player 0/1 sprite colors" setting is turned on for this player, each frame gets its color strip alongside the pixel grid - one color per row, instead of a single flat sprite color. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. Turning the option off doesn't delete any colors already picked - they're kept in case it's turned back on later. **Clear** on the pixel editor resets both the pixels and the row colors back to their defaults.
+If the Options tab's "Enable per-row Player 0/1 sprite colors" setting is turned on for *either* player, each frame gets its color strip alongside the pixel grid - one color per row, instead of a single flat sprite color. This is still two independent, per-hardware-player toggles (Player 0's own costs missile0 + paddle input; Player 1's costs missile1) - turning on either one is enough to show the color-strip editing UI here, since the underlying frame data (and its `rowColors`) is shared between whichever player happens to be playing that animation. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. Turning both options off doesn't delete any colors already picked - they're kept in case one is turned back on later. **Clear** on the pixel editor resets both the pixels and the row colors back to their defaults.
 
 ## Using a player from your blocks
 
-On the Actions tab, each player has its own color-coded category (red for Player 0, blue for Player 1) with:
+On the Actions tab, each hardware player still has its own color-coded category (red for Player 0, blue for Player 1) with:
 
 - **Player [0/1] [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — read, set, or change the player's position, color, current animation (by number - see "Animation [name]" below), or horizontal flip state.
 - **Player [0/1] set Visibility to [n]** — show or hide the player (write-only - there's no matching getter).
 - **Player [0/1] Frame** — reads which frame of the current animation is showing right now (read-only).
-- **Animation [name]** — selects one of this player's animations by name and reports its number, for plugging into the "set Animation to" block above (or a variable, to switch animations at runtime based on game logic).
+- **Animation [name]** — selects one of the shared pool's animations by name and reports its number, for plugging into either player's "set Animation to" block above (or a variable, to switch animations at runtime based on game logic). The same dropdown/animation list is offered for both Player 0 and Player 1's own "Animation [name]" blocks, since they now read from the same pool.
 - **Player [0/1] animation [Play/Pause]** — pauses or resumes the current animation's frame advancement.
 - **Player [0/1] set width/quantity to [option]** — sets the standard batari Basic NUSIZ options: normal, 2-3 copies at various spacings, double-sized, or quad-sized.
 - **Player [0/1] display ROM noise, offset [n] height [n] rows** — makes the player display raw ROM bytes as its graphic instead of a drawn frame (the classic Yars' Revenge "neutral zone" effect). Leave offset unplugged for an automatically shimmering pattern. Keeps overriding the graphic every frame, even over a normal animation, until "stop ROM noise" is used. Doesn't affect width/quantity.
 - **Player [0/1] stop ROM noise** — switches back to showing normal animation frames.
 - **Player [0/1] rainbow colors, offset [n]** — gives the player a different color on every row, using the same "read raw ROM bytes" trick as ROM noise (works with either a normal frame or ROM noise as the graphic). This repurposes Missile 0/1's hardware circuitry, so that missile can no longer be used as a sprite while this is active - and for Player 0 specifically, paddle input becomes unavailable too.
 - **Player [0/1] stop rainbow colors** — stops the override. With the Options tab's per-row sprite colors setting on, the player goes back to each animation frame's declared colors; without it, the color just stays wherever rainbow colors last left it (batari Basic has no way to fully undo this once triggered).
+- **Fade Player [0/1] color to [color] over [n] frames** / **When Player [0/1] color has finished fading** / **Is Player [0/1] color fade active?** — fades that player's live color toward a target color over roughly the given number of frames, same hue as the target, brightness automatically climbing or dropping toward it; also fades that player's paired missile for free, since a missile always shares its player's own color register on real hardware.
 
 Player 0 and Player 1 can also **Seek** toward a target X/Y automatically (shared with Missile 0/1 and the Ball) and use collision detection blocks - see their categories on the Actions tab for details.
 
-See the [Actions tab's Sprites category](Actions#sprites) for every Player 0/1 block: position/color/animation/visibility, width/quantity, ROM noise, rainbow colors, plus the Seek and collision blocks shared with Missile 0/1 and the Ball.
+See the [Actions tab's Sprites category](Actions#sprites) for every Player 0/1 block: position/color/animation/visibility, width/quantity, ROM noise, rainbow colors, color fading, plus the Seek and collision blocks shared with Missile 0/1 and the Ball.
