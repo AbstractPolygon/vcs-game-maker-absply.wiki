@@ -19,7 +19,7 @@ Click **Reset to Defaults** to put every setting back to its default value in on
 - Requires an 8k or larger ROM (the app bumps this automatically if needed).
 - Horizontal playfield scrolling (left/right) isn't supported once this is on.
 - Per-row playfield colors don't render correctly with Superchip yet, so they're left out of the compiled game while this is on — you can still set row colors on the Background tab, ready for whenever that's fixed.
-- It also moves the app's internal bookkeeping variables off of letters (a–z) and into extra Superchip RAM, which frees up every letter for your own variables.
+- It also moves the app's internal bookkeeping variables off of letters (a–z) and into extra Superchip RAM, which frees up every letter for your variables.
 
 **Playfield vertical resolution** — How many rows tall your playfield is, up to 32. Values that don't evenly divide 96 (3, 4, 6, 8, 12, 16, 24, 32) may leave a small gap at the bottom of the screen.
 
@@ -41,7 +41,7 @@ Click **Reset to Defaults** to put every setting back to its default value in on
 
 **Optimize for speed** — May increase speed, particularly of multiplication and division, at the cost of a larger compiled size.
 
-**Show remaining CPU cycles as the score** — A debugging aid: displays an estimate (accurate to roughly ±64 cycles) of how many machine cycles are left in the current frame, shown using the score digits. White means positive (cycles to spare); red means negative (over budget). Only measures up to about ±2000 cycles — a bigger deficit may show garbage or crash. Has no effect while a [Title](Title) screen is being shown - it only overlays the standard game kernel's own score drawing, which a title screen never calls.
+**Show remaining CPU cycles as the score** — A debugging aid: displays an estimate (accurate to roughly ±64 cycles) of how many machine cycles are left in the current frame, shown using the score digits. White means positive (cycles to spare); red means negative (over budget). Only measures up to about ±2000 cycles — a bigger deficit may show garbage or crash. Has no effect while a [Title](Title) screen is being shown - it only overlays the standard game kernel's score drawing, which a title screen never calls.
 
 ## VCSGM Options
 

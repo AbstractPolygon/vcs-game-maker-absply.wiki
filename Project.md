@@ -1,4 +1,4 @@
-The Project tab is where you save, load, and start projects, and where you fill in your game's own title, version, and description.
+The Project tab is where you save, load, and start projects, and where you fill in your game's title, version, and description.
 
 <img width="960" height="480" alt="Desktop 2026-08-27 8-38-38 PM-698" src="images/15d99965-0d52-4f8b-bfe6-d6a29b4a2ce5.png" />
 
@@ -25,7 +25,7 @@ Fill in the details about you and your game. These are saved as part of the proj
 
 - **Project Title** — Your game's name. Also used to build the suggested filename when you save (e.g. `My_Cool_Game_2026-08-27.vcsgm`).
 - **Developer** — Your name or studio name.
-- **Version** — Your game's own version number (e.g. `1.0.0`). If "Auto-increment version on save" is turned on (Options tab, VCSGM Options), the last segment bumps automatically every time you save (`1.2.3` → `1.2.4`).
+- **Version** — Your game's version number (e.g. `1.0.0`). If "Auto-increment version on save" is turned on (Options tab, VCSGM Options), the last segment bumps automatically every time you save (`1.2.3` → `1.2.4`).
 - **Website** — A link for your game, if you have one.
 - **Email** — A contact address for your game, if you'd like one attached.
 - **Project Description** — Free-form notes about your game.

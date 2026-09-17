@@ -7,9 +7,9 @@ A-Z, 0-9, and basic punctuation only. Unsupported characters and shorter text ar
 ## Project-wide settings
 
 - **Text background color** — the Text Minikernel's background color. This is a single project-wide setting rather than a per-message one.
-- **Max characters to display at once** — how many of the 12 available character slots to actually use, for *static* (non-scrolling) messages only, regardless of a message's own length or justify setting. The "Scroll text" blocks ignore this and always scroll through the full message using all 12 slots.
+- **Max characters to display at once** — how many of the 12 available character slots to actually use, for *static* (non-scrolling) messages only, regardless of a message's length or justify setting. The "Scroll text" blocks ignore this and always scroll through the full message using all 12 slots.
 - **Columns** — lays message cards out in multiple columns when there's room, instead of one full-width column.
-- **Show a scroll cursor** — draws blinking up/down arrows (and an "end of message" icon once there's nothing left to scroll to) alongside a message with more than 2 lines. When on, sets its own blink speed (a power-of-2 number of frames, or Never for a steady, non-blinking cursor).
+- **Show a scroll cursor** — draws blinking up/down arrows (and an "end of message" icon once there's nothing left to scroll to) alongside a message with more than 2 lines. When on, sets its blink speed (a power-of-2 number of frames, or Never for a steady, non-blinking cursor).
 
 ## Messages
 <img width="564" height="185" alt="image" src="images/a1a5730e-f4eb-4866-a758-054fea94795e.png" />
@@ -34,7 +34,7 @@ On the Actions tab, the Text category has:
 - **Show text row [1/2] [name/ID/text]** — same as the three blocks above, but writes to just one row (1 or 2) instead; the other row is always left blank, since both rows are shown together. Only the message's first line is ever used (no word-wrap or scrolling) - use the plain "Show text" blocks instead for a message that needs more than one row.
 - **Clear text** — clears whatever message is currently shown.
 
-Any of these automatically scrolls back and forth if the message is longer than this tab's own max display width.
+Any of these automatically scrolls back and forth if the message is longer than this tab's max display width.
 
 ### Text scrolling
 
@@ -47,7 +47,7 @@ These fields only take effect if the message actually needs to scroll (i.e. it's
 
 ### Controlling a scrolling text message
 
-- **Text scroll [action]** — Start/Pause/Unpause/Stop/Restart the currently shown scrolling message. Start and Unpause both resume it from wherever it currently is (they're the same action, just worded for whichever reads better at the call site). Pause freezes it in place. Stop resets it back to its own beginning and freezes it there. Restart resets it back to its own beginning too, but keeps it scrolling. Has no visible effect on a message that never needed to scroll.
+- **Text scroll [action]** — Start/Pause/Unpause/Stop/Restart the currently shown scrolling message. Start and Unpause both resume it from wherever it currently is (they're the same action, just worded for whichever reads better at the call site). Pause freezes it in place. Stop resets it back to the beginning and freezes it there. Restart resets it back to the beginning too, but keeps it scrolling. Has no visible effect on a message that never needed to scroll.
 - **Is text scroll at [Left/Right]?** — true while the currently shown message is paused at that end of its scroll range. Always true for "Left" on a message that never needed to scroll.
 
 ### Vertical (multi-line) scrolling
@@ -56,15 +56,15 @@ For a message with more than 2 lines (see "Multiline" above and the 240-characte
 
 - **Scroll text lines up [1 line/2 lines]** / **Scroll text lines down [1 line/2 lines]** — moves the currently shown message up or down by one or two lines, revealing an earlier or later line. Never moves past the first/last line, and has no effect on a message with 2 or fewer lines.
 - **End of text?** — true whenever the "end of message" icon would currently be showing, i.e. there's nothing left below the currently shown message to scroll down to.
-- **Text scroll cursor [show/hide]** — shows or hides the scroll cursor (up/down arrows and "end of message" icon) at runtime. Only has an effect if the Text tab's own "Show a scroll cursor" switch is on.
+- **Text scroll cursor [show/hide]** — shows or hides the scroll cursor (up/down arrows and "end of message" icon) at runtime. Only has an effect if the Text tab's "Show a scroll cursor" switch is on.
 
 ## Color and fading
 
-- **Text set [row 1/row 2/both] color to [color]** — sets the color of Text Minikernel messages. "Row 2" only matters for a wrapped message's second line (a message with "Multiline" on, or one long enough to word-wrap that far on its own); it falls back to row 1's own color until explicitly set.
+- **Text set [row 1/row 2/both] color to [color]** — sets the color of Text Minikernel messages. "Row 2" only matters for a wrapped message's second line (a message with "Multiline" on, or one long enough to word-wrap that far by itself); it falls back to row 1's color until explicitly set.
 - **Text set scroll cursor color to [color]** — sets the color of the blinking scroll cursor.
 - **Text set end icon color to [color]** — sets the color of the "end of message" icon.
 - **Fade Text color to [color] over [n] frames** — starts fading the message color toward the given color. Only needs to be triggered once — the fade keeps running by itself every frame afterward, even from inside an "if" block that only briefly becomes true, until it reaches the target and stops.
-- **When Text color has finished fading** — runs the connected blocks once, the moment a matching fade reaches its own target color. Does nothing if no matching fade ever runs anywhere in the project.
+- **When Text color has finished fading** — runs the connected blocks once, the moment a matching fade reaches its target color. Does nothing if no matching fade ever runs anywhere in the project.
 
 ## Using text from your blocks
 

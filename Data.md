@@ -35,8 +35,8 @@ Click the icon button next to a value to cycle through how that one cell is ente
 3. **Hex** — a 2-digit field.
 4. **Color** — a color swatch picker, for a value that's meant to be a TIA color byte.
 5. **Background** — a dropdown of every background in your project, storing whichever one you pick's ID.
-6. **Player 0 animation** — a dropdown of the Sprites tab's shared animation pool, storing the position Player 0's own "Animation" block would use.
-7. **Player 1 animation** — the same shared animation pool, storing the position Player 1's own "Animation" block would use.
+6. **Player 0 animation** — a dropdown of the Sprites tab's shared animation pool, storing the position Player 0's "Animation" block would use.
+7. **Player 1 animation** — the same shared animation pool, storing the position Player 1's "Animation" block would use.
 8. **Sound effect** — a dropdown of your Sound tab entries.
 9. **Music** — a dropdown of your Music tab's songs.
 10. **Text** — a dropdown of your Text tab's entries.
@@ -45,9 +45,9 @@ These dropdown formats are a convenience for building tables that reference othe
 
 ## Card toolbar
 
-Each table card has its own row of icon buttons:
+Each table card has a row of icon buttons:
 
-- **Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, values, and value formats). Each table keeps its own separate undo/redo history from every other table.
+- **Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, values, and value formats). Each table keeps a separate undo/redo history from every other table.
 - **Duplicate this table** — creates a brand new table with a copy of this one's values/columns.
 - **Copy this table's contents** — copies this table's values, columns, and value formats.
 - **Paste copied contents onto this table** — overwrites *this* table's values/columns/formats with whatever was last copied.

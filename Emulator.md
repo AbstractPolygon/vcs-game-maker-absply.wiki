@@ -3,7 +3,7 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 <img width="317" height="392" alt="image" src="images/3a2529bd-6709-4149-a201-a98eaf66b65e.png" />
 
 - **Show/Hide** (the chevron tab on its edge) — collapses the whole pane to free up more space for the block editor, or brings it back.
-- Drag the pane's own left edge to resize it.
+- Drag the pane's left edge to resize it.
 
 ## Refresh emulator
 
@@ -12,7 +12,7 @@ Reloads the whole app page - a fix for the rare case where the emulator preview 
 ## The game screen
 <img width="436" height="455" alt="image" src="images/48d40639-3b53-4977-8042-f9b1a3b30d28.png" />
 
-The live emulator display itself, scaled to fit the pane's current width. Below the screen, Javatari draws its own built-in console panel graphic - the power, reset, select, and color/black-white switches - matching the physical Atari 2600 console.
+The live emulator display itself, scaled to fit the pane's current width. Below the screen, Javatari draws a built-in console panel graphic - the power, reset, select, and color/black-white switches - matching the physical Atari 2600 console.
 
 ## ROM buttons
 
@@ -28,5 +28,5 @@ A live summary of how much of the compiled ROM's space your project is using, up
 - **Total Variables** — how many of the ROM's limited RAM variable slots are in use.
 - **System reserved** — variable slots reserved by the app itself (e.g. for features like text scrolling or fades), each with the feature that claimed it.
 - **Required by blocks** — variable slots reserved because specific blocks in your project need them.
-- **User defined** — your own named variables (Variables category on the Actions tab).
+- **User defined** — your named variables (Variables category on the Actions tab).
 - A per-bank breakdown (for multi-bank ROMs) showing how much free space each bank has left, and what's using the rest.

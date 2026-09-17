@@ -19,7 +19,7 @@ This wiki documents what each tab in the app does.
 - **[Data](Data)** — fixed, read-only lookup tables your game logic can read from at runtime.
 - **[Generated](Generated)** — the batari Basic source code the app has generated from your project.
 - **[Options](Options)** — project-wide settings: ROM size, kernel features, compiler tuning, and app preferences.
-- **[Project](Project)** — saving, loading, and starting projects, plus the project's own title/version/description metadata.
+- **[Project](Project)** — saving, loading, and starting projects, plus the project's title/version/description metadata.
 
 ## Other pages
 

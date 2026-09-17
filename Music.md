@@ -71,7 +71,7 @@ The piano roll is where you actually place notes for a pattern - a grid with pit
 
 ### Toolbar
 
-- **Undo** / **Redo** — steps back and forward through this pattern's edit history (name, tempo, step count, tracks/notes). Each pattern keeps its own separate history.
+- **Undo** / **Redo** — steps back and forward through this pattern's edit history (name, tempo, step count, tracks/notes). Each pattern keeps a separate history.
 - **Note duration snap** (magnet icon) — toggles whether placing/resizing notes snaps to the slice count below, or moves freely.
 - **[N] slices** — how many equal slices each step is divided into for snapping.
 - **Zoom** (fit / − / slider / +) — resizes the piano roll's step width. "Fit" scales it to the pattern's length.

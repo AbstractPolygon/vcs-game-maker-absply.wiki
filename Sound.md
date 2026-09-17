@@ -4,7 +4,7 @@ The Sound tab defines named **sound effect presets** — reusable AUDC/AUDF/AUDV
 
 ## Sound bank
 
-Two icons sit under the "Sound" title, same spot as the Project tab's own Save/Open icons:
+Two icons sit under the "Sound" title, same spot as the Project tab's Save/Open icons:
 
 - **Export bank** — saves every sound effect/instrument currently on this tab into a single `.json` "sound bank" file, for sharing a whole set of sounds between projects or keeping an external backup.
 - **Import bank** — loads a previously exported sound bank file. A sound effect in the file whose name matches one already on this tab has its parameters replaced (its ID, and anything already referencing it - a "Play sound effect" block, a Music tab track - stay intact); a sound effect with no name match is added as a brand new card.
@@ -12,7 +12,7 @@ Two icons sit under the "Sound" title, same spot as the Project tab's own Save/O
 ## DIM
 <img width="267" height="80" alt="image" src="images/4cbdae4c-e568-4659-b547-5ef92e3af2e9.png" />
 
-- **DIM** (switch) / **percentage slider** — when on, every sound effect (and every Music tab instrument note) plays at this percentage of its own set volume, instead of its own full volume. This is a device-wide app preference, not saved with the project - it stays as you left it across different projects on the same browser.
+- **DIM** (switch) / **percentage slider** — when on, every sound effect (and every Music tab instrument note) plays at this percentage of its set volume, instead of its full volume. This is a device-wide app preference, not saved with the project - it stays as you left it across different projects on the same browser.
 
 ## List controls
 <img width="281" height="135" alt="image" src="images/3a03b065-f9e0-409a-8fd5-91642bd4a09c.png" />
@@ -27,10 +27,10 @@ Click the **+** button in the bottom-right corner to add a new sound. Each card 
 
 - **Note color swatch** — sets this instrument's note color on the Music tab's piano roll. Defaults to an automatically assigned color if never explicitly set.
 - **Sound name** — shown in the "Play sound effect" dropdown and the Music tab's instrument picker.
-- **Instrument tag** (piano icon) — purely a tag for this tab's own Show filter above; doesn't gate or change anything else.
+- **Instrument tag** (piano icon) — purely a tag for this tab's Show filter above; doesn't gate or change anything else.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
 - **Play** / **Stop** — preview this sound effect directly in the browser.
-- **Export to .JSON** / **Import from .JSON** — save or load a single sound effect preset as its own file.
+- **Export to .JSON** / **Import from .JSON** — save or load a single sound effect preset as a standalone file.
 
 Click the chevron in the top-left corner to collapse a sound effect down to just its name row. Drag the strip at the top of a card to reorder sound effects in the list.
 
@@ -44,23 +44,23 @@ Click the chevron in the top-left corner to collapse a sound effect down to just
 ### Arpeggio
 <img width="317" height="43" alt="image" src="images/581239a6-dd25-4579-b147-c2291cfe00e3.png" />
 
-Always applies to every note played with this instrument on the Music tab - rapidly flips between the note's own pitch and a second nearby pitch to fake a chord.
+Always applies to every note played with this instrument on the Music tab - rapidly flips between the note's pitch and a second nearby pitch to fake a chord.
 
-- **Speed** — how often it flips pitch, as a fraction of the song/pattern's own tempo.
-- **Interval** — the fixed pitch jump between the note's own pitch and the alternating pitch.
+- **Speed** — how often it flips pitch, as a fraction of the song/pattern's tempo.
+- **Interval** — the fixed pitch jump between the note's pitch and the alternating pitch.
 - **Range** — 1 OCT cycles only between the note's pitch and pitch + interval; 2 OCT plays that pattern, then repeats it one octave up before looping back.
 
 ### Envelope
 <img width="854" height="170" alt="image" src="images/bfdd0d67-7fa4-4003-9920-346d8ffa8e21.png" />
 
-Shapes this sound's own volume over time (Attack/Decay/Sustain/Release) instead of playing at a fixed volume until it ends. Applies both to direct playback here and to Music tab instrument use.
+Shapes this sound's volume over time (Attack/Decay/Sustain/Release) instead of playing at a fixed volume until it ends. Applies both to direct playback here and to Music tab instrument use.
 
 - **Attack** — frames to ramp up from silence to full volume.
 - **Decay** — frames to ramp down from full volume to the Sustain level.
 - **Sustain** — the volume level (percent of full volume) held after Attack/Decay, until Release begins.
 - **Release** — frames to ramp down from the Sustain level to silence, ending exactly when the sound ends.
 - The envelope graph lets you drag the Attack/Decay/Sustain/Release points directly instead of using the dropdowns.
-- **Reset envelope to default** / **Undo** / **Redo** — reset the shape, or step back and forward through this sound effect's own envelope edit history.
+- **Reset envelope to default** / **Undo** / **Redo** — reset the shape, or step back and forward through this sound effect's envelope edit history.
 
 ## Using sounds from your blocks
 

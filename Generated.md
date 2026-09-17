@@ -4,7 +4,7 @@ The Generated tab shows the actual batari Basic source code the app has built fr
 
 ## When it updates
 
-The code shown here refreshes when you click "Update ROM" on the emulator panel — that same click both compiles your project into a ROM and refreshes this tab's own source view. Editing blocks on the Actions tab doesn't update this tab by itself; click "Update ROM" to see your latest changes reflected here.
+The code shown here refreshes when you click "Update ROM" on the emulator panel — that same click both compiles your project into a ROM and refreshes this tab's source view. Editing blocks on the Actions tab doesn't update this tab by itself; click "Update ROM" to see your latest changes reflected here.
 
 ## Toolbar
 
