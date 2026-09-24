@@ -1,4 +1,4 @@
-The collapsible panel on the right side of the app runs your compiled ROM live in a built-in [gopher2600](https://github.com/jetsetilly/gopher2600) emulator (compiled to WebAssembly), and shows how much of the ROM's capacity your project is using. Unlike some browser-based Atari 2600 emulators, gopher2600 supports real DPC+/CDF ARM-coprocessor bankswitching, so advanced ROM sizes/formats play correctly in the preview.
+The collapsible panel on the right side of the app runs your compiled ROM live in a built-in [gopher2600](https://github.com/jetsetilly/gopher2600) emulator, and shows how much of the ROM's capacity your project is using.
 
 <img width="317" height="392" alt="image" src="images/3a2529bd-6709-4149-a201-a98eaf66b65e.png" />
 
@@ -6,8 +6,6 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 - Drag the pane's left edge to resize it.
 
 ## Refresh emulator / Keyboard mapping
-
-Two buttons sit in a row above the game screen:
 
 - **Refresh emulator** reloads the whole app page - a fix for the rare case where the emulator preview itself disappears or gets stuck. You'll need to click **Update ROM** again afterward, since reloading the page clears the emulator's currently loaded ROM.
 - The **keyboard icon** opens the keyboard mapping dialog, where you can rebind which keys drive each player's joystick directions/fire button and Keypad Controller digits. Click a control, then press the new key on your keyboard to bind it - Escape cancels. Rebinding a key clears it from wherever it was bound before, since two controls of the same type can't share one key. **Reset to defaults** restores the built-in bindings. Bindings are remembered across sessions. Keypad bindings only take effect while a player's port is actually in Keypad mode (switched automatically when your project uses Keypad blocks); joystick bindings are used the rest of the time.
