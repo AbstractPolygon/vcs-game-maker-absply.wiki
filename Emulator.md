@@ -13,7 +13,7 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 ## The game screen
 <img width="436" height="455" alt="image" src="images/48d40639-3b53-4977-8042-f9b1a3b30d28.png" />
 
-The live emulator display itself, scaled to fit the pane's current width. Below the screen, the app draws its own front-panel switch buttons (gopher2600 doesn't draw a console graphic itself) matching the physical Atari 2600 console, in this order: **Power**, **Color/B&W**, **P1 Difficulty**, **P2 Difficulty**, **Select**, **Reset**.
+The live emulator display itself. Below the screen are buttons representing the 2600's switches.
 
 ## ROM buttons
 
