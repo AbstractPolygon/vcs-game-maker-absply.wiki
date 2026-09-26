@@ -29,14 +29,23 @@ Each page holds one or more stacked graphic cards, drawn top to bottom. Click **
 
 The kernel supports 8 pre-built copies of each bitmap type (48x1/48x2/96x2). That pool of 8 is shared across every page in the project - once all 8 copies of a type are used up across all pages combined, no more graphics of that type can be added anywhere in the project. **Player sprites** and **Score** are each limited to a single card project-wide (not a pool of 8) - only one of each can exist across every page combined.
 
-Each bitmap graphic has:
+Each bitmap graphic holds one or more **frames**, stacked and drawn top to bottom - just like a Sprites tab animation:
 
 - The pixel grid itself, resizable in height via the pixel editor's "Set height" tool.
-- A color strip (48x2/96x2: one color per row; 48x1: a single color) - click a row's swatch to open the palette, or click-and-drag across rows to paint several at once. **Clear** resets both the pixels and the colors back to their defaults.
-- **Window height (0 = no scrolling)** — set smaller than the graphic's full height to enable scrolling (see below).
+- A color strip (48x2/96x2: one color per row; 48x1: a single color, shared across every frame on the card) - click a row's swatch to open the palette, or click-and-drag across rows to paint several at once. **Clear** resets both the pixels and the colors back to their defaults.
+- **Duration** — (only shown once a card has more than one frame) how many game frames this frame is shown before advancing to the next one.
+- **Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data and row colors together.
+- **Delete this frame** — only shown when the card has more than one frame.
+- **Window height (0 = no scrolling)** — set smaller than one frame's height to enable scrolling (see below).
 - **Delete this graphic** — asks for confirmation.
 
-Click the chevron in the top-left corner to collapse a graphic card. Drag the strip at the top of a card to reorder graphics within their page.
+Click **Add animation frame** (the **+** to the right of a card's frames) to append a new frame, prefilled with a copy of the previous frame's graphic. Click the chevron in the top-left corner to collapse a graphic card. Drag the strip at the top of a card to reorder graphics within their page.
+
+### Animation
+
+A graphic with more than one frame plays back automatically - each frame's own **Duration** (in real game frames, same as a Sprites tab animation) controls how long it's shown before advancing to the next, looping back to the first once it reaches the end. No trigger block needed - it starts advancing the moment the page is drawn.
+
+Frames on the same card should stay a uniform height, same as a Sprites tab animation - resizing one frame's height offers to apply that same resize to every other frame on the card at once, keeping them in sync.
 
 ## Player sprites
 
@@ -54,7 +63,9 @@ A "Score" card draws the game's 6-digit score, using whichever font is currently
 
 ## Scrolling
 
-Give a graphic a "Window height" smaller than its full image height, and only that many rows are drawn on screen at once. Use the **Set title screen scroll position of [graphic] to [n]** block at runtime to move the visible window through the image - 0 shows the very top, increasing it scrolls further down. Only graphics with scrolling enabled appear in that block's dropdown.
+Give a graphic a "Window height" smaller than one frame's height, and only that many rows of the *current* frame are drawn on screen at once. Use the **Set title screen scroll position of [graphic] to [n]** block at runtime to move the visible window through that frame - 0 shows the very top, increasing it scrolls further down. Only graphics with scrolling enabled appear in that block's dropdown.
+
+Scrolling works alongside animation (above) on the same card - the card keeps cycling through its frames automatically on its own schedule while the scroll position independently slides the window within whichever frame happens to be showing.
 
 ## Using title screens from your blocks
 

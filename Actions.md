@@ -35,6 +35,7 @@ Standard Blockly variable blocks (get/set/change) for your named variables, crea
 Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by" block for their properties. Player 0/1 and Missile 0/1 blocks are single combined block types now - a "Player" or "Missile" dropdown on the block itself picks which one, rather than dragging out a separate Player 0 vs. Player 1 (or Missile 0 vs. Missile 1) block. The block recolors to match whichever one is picked (red for Player 0/Missile 0, blue for Player 1/Missile 1, the same colors each used to have as separate blocks) so it's still easy to tell at a glance. The Ball has no twin to combine with, so it keeps its own block type as before. Every block below also has a separate dropdown for which property to read/set (X/Y/Color/etc.):
 
 - **Player 0/1 [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes the player's X/Y position, its live color, its current animation (by number - matches the animation's position in the shared pool on the Sprites tab), or its horizontal flip state.
+- **Player 0/1 Height** — reads the pixel height of whichever frame is currently showing. Read-only, always up to date automatically as the animation advances.
 - **Player 0/1 set Visibility to [n]** — shows or hides the player. Write-only - there's no matching getter.
 - **Player 0/1 Frame** — reads which frame of the current animation is showing right now. Read-only.
 - **Missile 0/1 / Ball [X / Y / Height]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes the missile/ball's X/Y position or height.
@@ -99,7 +100,7 @@ Velocity-based movement, independent of Fire - an object can use Fire, Inertia, 
 
 ## Title
 - **Draw title screen** — draws the chosen [Title](Title) tab page to the TV. Call this repeatedly (e.g. every frame of "Title screen update") for as long as you want it shown - it takes over the whole frame itself, so it should be the only thing drawing in that event.
-- **Set title screen scroll position of [graphic] to [n]** — scrolls a Title tab graphic that has scrolling enabled (a "Window height" smaller than its full image) - 0 shows the very top/first rows, increasing it scrolls further down/through the image. Only graphics with scrolling enabled appear in the dropdown.
+- **Set title screen scroll position of [graphic] to [n]** — scrolls a Title tab graphic that has scrolling enabled (a "Window height" smaller than one frame's height) - 0 shows the very top/first rows, increasing it scrolls further down/through the frame. Only graphics with scrolling enabled appear in the dropdown. If the graphic has more than one animation frame, they keep playing back automatically on their own schedule while this scrolls within whichever frame is currently showing - no separate block needed to drive the animation itself.
 - **Set title screen player [0/1] sprite frame to [n]** — changes which frame of a "Player sprites" card's chosen Player 0/1 animation shows (0 = the first frame). Position it with the ordinary "Player 0/1 set X/Y" blocks instead - it's the same hardware sprite, just drawn by the title screen kernel while a title screen is showing.
 
 ## Background

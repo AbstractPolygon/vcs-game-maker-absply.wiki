@@ -42,6 +42,7 @@ If the Options tab's "Enable per-row Player 0/1 sprite colors" setting is turned
 On the Actions tab, in the Sprites category, each block below is a single combined type with a Player 0/Player 1 dropdown (rather than a separate block per player) - it recolors to match whichever one is picked (red for Player 0, blue for Player 1):
 
 - **Player [0/1] [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — read, set, or change the player's position, color, current animation (by number - see "Animation [name]" below), or horizontal flip state.
+- **Player [0/1] Height** — reads the pixel height of whichever frame is currently showing (read-only). Always up to date automatically, even mid-animation.
 - **Player [0/1] set Visibility to [n]** — show or hide the player (write-only - there's no matching getter).
 - **Player [0/1] Frame** — reads which frame of the current animation is showing right now (read-only).
 - **Animation [name]** — selects one of the shared pool's animations by name and reports its number, for plugging into either player's "set Animation to" block above (or a variable, to switch animations at runtime based on game logic). The same dropdown/animation list is offered for both Player 0 and Player 1's "Animation [name]" blocks, since they now read from the same pool.
