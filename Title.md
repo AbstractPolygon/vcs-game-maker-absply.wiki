@@ -4,6 +4,7 @@ The Title tab holds one or more **title screen pages** — full-screen bitmap gr
 
 - **Zoom** — resizes every graphic's pixel editor.
 - **Grid toggle** — shows/hides the pixel grid overlay.
+- **Quick color palette** — pick a color here to paint with it directly in a graphic's color strip. Shared with the Background and Sprites tabs' quick colors.
 
 ## Pages
 
@@ -12,6 +13,7 @@ Click **Add a new title screen page** at the bottom to add a page. Each page has
 - **Page name** — shown in the "Draw title screen" block's dropdown.
 - **ID** — a permanent number, separate from the name or list position.
 - **Background color** — the page's background/playfield color, set via the swatch next to its name.
+- **Test this title screen in the emulator** (play icon) — compiles just this page into a small throwaway ROM and shows it in the emulator preview, without touching the real project's compiled ROM, "ROM up to date" status, or Generated Code tab content.
 - **Delete this page** — asks for confirmation. Only shown when there's more than one page.
 
 Click the chevron in the top-left corner to collapse a page down to just its name row. Drag the strip at the top of a page card to reorder pages in the list.
@@ -40,6 +42,8 @@ Each bitmap graphic holds one or more **frames**, stacked and drawn top to botto
 - **Delete this graphic** — asks for confirmation.
 
 Click **Add animation frame** (the **+** to the right of a card's frames) to append a new frame, prefilled with a copy of the previous frame's graphic. Click the chevron in the top-left corner to collapse a graphic card. Drag the strip at the top of a card to reorder graphics within their page.
+
+**Import card frames from image files** (the image-stack icon, top-right of a bitmap card) picks several image files at once and imports each as a new frame, one image per frame, sized to the card's width. Files with a number in their name (e.g. `frame1.png`, `frame2.png`) are ordered by that number; otherwise they're used in whatever order they were selected in. A "Replace existing frames" switch in the popover controls whether the imported frames land alongside the card's current frames or replace them outright.
 
 ### Animation
 

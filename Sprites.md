@@ -29,6 +29,8 @@ Each animation holds one or more frames, each 8 pixels wide:
 
 Click **Add animation frame** (the **+** at the end of the frame list) to append a new frame, prefilled with a copy of the previous frame's graphic.
 
+**Import animation frames** (the image-stack icon, top-right of an animation card) picks several image files at once and imports each as a new frame, one image per frame. Files with a number in their name (e.g. `walk1.png`, `walk2.png`) are ordered by that number; otherwise they're used in whatever order they were selected in. A "Replace existing frames" switch in the popover controls whether the imported frames land alongside the animation's current frames or replace them outright.
+
 ### Resizing a frame's height
 
 Changing one frame's height via the pixel editor's "Set height" tool can optionally apply that same resize to every other frame in the same animation at once, keeping every pose in an animation the same height without resizing each one by hand.
