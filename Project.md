@@ -22,8 +22,7 @@ Four icon buttons sit at the top of the tab:
 
 Fill in the details about you and your game. These are saved as part of the project file, and any fields you fill in also get written as a comment at the top of the generated batari Basic source code.
 
-<img alt="image" src="images/a84a5d17-d365-41d4-8690-fe377383c477.png" />
-
+<img width="916" height="440" alt="image" src="https://github.com/user-attachments/assets/98e63cef-032d-4d24-bfec-7bc8b3482e45" />
 
 - **Project Title** — Your game's name. Also used to build the suggested filename when you save (e.g. `My_Cool_Game_2026-08-27.vcsgm`).
 - **Developer** — Your name or studio name.
