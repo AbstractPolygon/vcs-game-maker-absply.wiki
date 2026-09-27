@@ -25,7 +25,8 @@ Fill in the details about you and your game. These are saved as part of the proj
 
 - **Project Title** — Your game's name. Also used to build the suggested filename when you save (e.g. `My_Cool_Game_2026-08-27.vcsgm`).
 - **Developer** — Your name or studio name.
-- **Version** — Your game's version number (e.g. `1.0.0`). The **Increment on Save** switch next to it, when on, bumps the last segment automatically every time you save (`1.2.3` → `1.2.4`). This is a standing app preference, not part of the project file, so it stays set across different projects.
+- **Version** — Your game's version number (e.g. `1.0.0`).
+- **Increment on Save** — When on, bumps the Version field's last segment automatically every time you save (`1.2.3` → `1.2.4`). This is a standing app preference, not part of the project file, so it stays set across different projects.
 - **Website** — A link for your game, if you have one.
 - **Email** — A contact address for your game, if you'd like one attached.
 - **Project Description** — Free-form notes about your game.
