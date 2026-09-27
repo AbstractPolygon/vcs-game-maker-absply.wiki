@@ -6,6 +6,8 @@ The Project tab is where you save, load, and start projects, and where you fill 
 
 Four icon buttons sit at the top of the tab:
 
+<img width="115" height="31" alt="image" src="https://github.com/user-attachments/assets/26c1503d-e354-4edc-ae29-45bd76e120c9" />
+
 **Save** (floppy disk icon) — Writes your project back to whatever file it was last saved to or opened from, with no prompt. The very first time you click Save in a session (or if the browser you're using can't remember a file at all — see below), there's nothing to write back to yet, so it falls through to the same picker **Save As...** uses. Every save after that goes straight back to the same file silently.
 
 **Save As...** (floppy disk with pencil icon) — Always prompts you for a location, even if Save already has a file to write to. Whatever you pick here becomes the new file Save writes back to afterward.
