@@ -50,7 +50,7 @@ Each pattern holds one or more instrument tracks - one row of notes per track, a
 
 - A radio button — selects this track as the one currently being edited in the piano roll below.
 - A color dot — this instrument's note color, set on its Sound tab card.
-- **Instrument** — which Sound tab preset this track plays.
+- **Instrument** — which Sound tab preset this track plays. Only sounds tagged with the Instrument icon on the Sound tab show up in this dropdown.
 - **Channel** — which of the two sound channels (0 or 1) this track plays on.
 - **Show/Hide in piano roll** (eye icon) — hides this track's notes from the piano roll view without muting or deleting them.
 - **Mute** — silences this instrument during playback, for every pattern in this song.

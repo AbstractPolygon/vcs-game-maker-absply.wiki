@@ -7,7 +7,7 @@ The Sound tab defines named **sound effect presets** — reusable AUDC/AUDF/AUDV
 Two icons sit under the "Sound" title, same spot as the Project tab's Save/Open icons:
 
 - **Export bank** — saves every sound effect/instrument currently on this tab into a single `.json` "sound bank" file, for sharing a whole set of sounds between projects or keeping an external backup.
-- **Import bank** — loads a previously exported sound bank file. A sound effect in the file whose name matches one already on this tab has its parameters replaced (its ID, and anything already referencing it - a "Play sound effect" block, a Music tab track - stay intact); a sound effect with no name match is added as a brand new card.
+- **Import bank** — loads a previously exported sound bank file, then opens a picker listing every sound effect it contains (checked by default) so you can choose which ones to actually bring in. A sound effect you import whose name matches one already on this tab has its parameters replaced (its ID, and anything already referencing it - a "Play sound effect" block, a Music tab track - stay intact); a sound effect with no name match is added as a brand new card.
 
 ## DIM
 <img width="267" height="80" alt="image" src="images/4cbdae4c-e568-4659-b547-5ef92e3af2e9.png" />
@@ -57,7 +57,8 @@ Shapes this sound's volume over time (Attack/Decay/Sustain/Release) instead of p
 
 - **Attack** — frames to ramp up from silence to full volume.
 - **Decay** — frames to ramp down from full volume to the Sustain level.
-- **Sustain** — the volume level (percent of full volume) held after Attack/Decay, until Release begins.
+- **Sustain length** — how many frames the Sustain hold itself lasts before Release begins. 0 skips straight from Decay into Release.
+- **Sustain Volume** — the volume level (percent of full volume) held after Attack/Decay, until Release begins.
 - **Release** — frames to ramp down from the Sustain level to silence, ending exactly when the sound ends.
 - The envelope graph lets you drag the Attack/Decay/Sustain/Release points directly instead of using the dropdowns.
 - **Reset envelope to default** / **Undo** / **Redo** — reset the shape, or step back and forward through this sound effect's envelope edit history.

@@ -9,7 +9,7 @@ Click **Reset to Defaults** to put every setting back to its default value in on
 ## ROM Options
 <img width="545" height="221" alt="image" src="images/66eec211-d191-4ecc-883f-6cf364e6a9e9.png" />
 
-**ROM size** — How large the finished cartridge is. Bigger sizes give you more room for code, graphics, and sound. If you turn on Superchip RAM (below), only ROM sizes of 8k and larger are offered, since Superchip requires a bankswitched ROM.
+**ROM size** — How large the finished cartridge is, from 2k up to 64k. Bigger sizes give you more room for code, graphics, and sound. If you turn on Superchip RAM (below), only ROM sizes of 8k and larger are offered, since Superchip requires a bankswitched ROM.
 
 **Show score at bottom of screen** — Turns the score display on or off. Turning it off skips the score-drawing code entirely, freeing up ROM space if you don't need a score.
 
@@ -51,18 +51,16 @@ These are standing preferences for the app itself — unlike everything above, t
 
 **Load last open project on startup** — When off, the app always starts from an empty project instead of restoring whatever you had open last.
 
-**Auto-increment version on save** — Bumps the last segment of the Project tab's Version field (e.g. `1.2.3` → `1.2.4`) automatically every time you save.
-
 **Mute Blockly sounds** — Silences the click/delete/disconnect sounds you hear while editing blocks on the Actions tab. This doesn't affect your actual game's audio — see "Mute in-game audio" above for that.
 
 **Show detailed comments in generated code** — Adds a short explanatory comment next to each reserved variable and data table on the Generated tab, describing what it's for.
 
-**Never show the left sidebar** — Keeps the left navigation sidebar closed at all times, giving the rest of the app that extra space.
-
 **Arrange Blockly controls horizontally** — When off (the default), the zoom in/out/reset/grid-snap buttons on the Actions tab are stacked vertically along the right edge of the canvas. When on, they're arranged in a row along the bottom edge instead.
 
-**Soft Blockly colors** — Mutes every block's color to half its normal saturation, for a calmer, less colorful look.
+**Soft Colors** — Mutes block colors, and every colored button/tab icon throughout the app, to half their normal saturation and a bit darker, for a calmer, less colorful look. Also swaps the app's white backgrounds (cards, panels, the console) for a set of darker grey tiers instead of plain white.
 
 **Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does.
+
+**Never show the left sidebar** — Keeps the left navigation sidebar closed at all times, giving the rest of the app that extra space. Only available with Expert mode on above (and turns back off automatically if you turn Expert mode back off).
 
 **Stella installation location** *(desktop app only)* — Points the app at your local install of the [Stella](https://stella-emu.github.io/) emulator, so the emulator preview's "Test in Stella" button can launch it directly with your compiled ROM. You need to install Stella yourself first; this setting only tells the app where to find it. Click **Browse...** to pick the executable. Not available in the browser version.

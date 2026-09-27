@@ -8,12 +8,12 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 ## Refresh emulator / Keyboard mapping
 
 - **Refresh emulator** reloads the whole app page - a fix for the rare case where the emulator preview itself disappears or gets stuck. You'll need to click **Update ROM** again afterward, since reloading the page clears the emulator's currently loaded ROM.
-- The **keyboard mapping icon** opens the keyboard mapping dialog, where you can rebind which keys drive each player's joystick directions/fire button and Keypad Controller digits. Click a control, then press the new key on your keyboard to bind it - Escape cancels. Rebinding a key clears it from wherever it was bound before, since two controls of the same type can't share one key. **Reset to defaults** restores the built-in bindings. Bindings are remembered across sessions. Keypad bindings only take effect while a player's port is actually in Keypad mode (switched automatically when your project uses Keypad blocks); joystick bindings are used the rest of the time.
+- The **keyboard mapping icon** opens the keyboard mapping dialog, where you can rebind which keys drive each player's joystick directions/fire button and Keypad Controller digits. Click a control, then press the new key on your keyboard to bind it - Escape cancels. Rebinding a key clears it from wherever it was bound before, since two controls of the same type can't share one key. **Reset to defaults** restores the built-in bindings. Bindings are remembered across sessions. Keypad bindings only take effect while a player's port is actually in Keypad mode (switched automatically when your project uses Keypad blocks); joystick bindings are used the rest of the time. Mapped keys are only captured while you're actually interacting with the emulator - typing in a text field elsewhere in the app (like the Project tab's Title field) works normally, even if what you're typing happens to include a mapped key like a letter or the space bar.
 
 ## The game screen
 <img width="436" height="455" alt="image" src="images/48d40639-3b53-4977-8042-f9b1a3b30d28.png" />
 
-The live emulator display itself. Below the screen are buttons representing the 2600's switches.
+The live emulator display itself. Below the screen are buttons representing the 2600's switches: **Power** (turns green while on), **Color/B&W**, **P1/P2 difficulty**, and **Select**/**Reset** (hold down to activate, same as the real switches).
 
 ## ROM buttons
 
