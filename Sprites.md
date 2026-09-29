@@ -3,7 +3,7 @@ The Sprites tab defines a single, shared pool of **animations** — named sequen
 ## Toolbar
 
 - **Quick color palette** — only shown when either player's per-row sprite colors option is enabled (Options tab); pick a color here to paint with it directly in a frame's row-color strip. Shared with the Background tab's quick colors.
-- **Zoom, Grid toggle, Move, Pencil/Eraser/Fill/Line/Rectangle/Oval, marquee select, Undo/Redo, Flip, Export/Import, Set height** — see the [Graphic editor toolbar](Graphic-Editor-Toolbar) page.
+- **Zoom, Grid toggle, Move, Pencil/Eraser/Fill/Line/Rectangle/Oval, marquee select, Undo/Redo, Flip, Export/Import, Set height** — see the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page.
 
 ## Animations
 

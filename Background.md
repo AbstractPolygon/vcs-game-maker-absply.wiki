@@ -6,7 +6,7 @@ Click the **+** button in the bottom-right corner to add a new background graphi
 
 - **XY toggle** (**Shift+'**) — shows/hides X,Y coordinate labels on the grid overlay.
 - **Quick color palette** — only shown when per-row playfield colors are enabled (see below); pick a color here to paint with it directly in a background's row-color strip.
-- **Zoom, Grid toggle, Move, Pencil/Eraser/Fill/Line/Rectangle/Oval, marquee select, Undo/Redo, Flip, Export/Import, Set height** — see the [Graphic editor toolbar](Graphic-Editor-Toolbar) page.
+- **Zoom, Grid toggle, Move, Pencil/Eraser/Fill/Line/Rectangle/Oval, marquee select, Undo/Redo, Flip, Export/Import, Set height** — see the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page.
 
 ## Each background
 
