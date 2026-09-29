@@ -1,6 +1,6 @@
 <img alt="image" src="https://github.com/user-attachments/assets/bbf70fdf-57ba-4cee-9781-f76f10dac31e" />
 
-This tool row appears above every pixel editor in the app.
+This tool row appears on every tab with an editable graphics component.
 
 - **Zoom** — resizes the pixel editor.
 - **Grid toggle** (**'**) — shows/hides the pixel grid overlay.
