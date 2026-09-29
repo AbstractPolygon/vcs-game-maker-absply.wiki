@@ -2,7 +2,7 @@ This tool row appears above every pixel editor in the app - the [Sprites](Sprite
 
 - **Undo** / **Redo** — step backward/forward through this graphic's edit history.
 - **Move** (**V**) — hold-drag a selection (see the marquee tools below) to relocate its pixels elsewhere on the canvas, leaving the vacated cells transparent.
-- **Eraser** (**E**) — paints with the background color.
+- **Eraser** (**E**) — erases pixels, painting them with the background color.
 - **Pencil** (**B**) — the default single-pixel draw tool.
 - **Fill** (**G**) — flood-fills the clicked cell's connected region.
 - **Line** (**L**) — drag to draw a straight line. Hold **Shift** to snap to 45° angles.
