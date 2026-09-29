@@ -2,11 +2,8 @@ The Sprites tab defines a single, shared pool of **animations** — named sequen
 
 ## Toolbar
 
-- **Zoom** — resizes every frame's pixel editor.
-- **Grid toggle** (**'**) — shows/hides the pixel grid overlay. **Shift+'** also shows/hides X,Y coordinate labels on it.
 - **Quick color palette** — only shown when either player's per-row sprite colors option is enabled (Options tab); pick a color here to paint with it directly in a frame's row-color strip. Shared with the Background tab's quick colors.
-
-- **Drawing tools** (Move, Pencil/Eraser/Fill/Line/Rectangle/Oval, marquee select, Undo/Redo, Flip, Export/Import, Set height) — see the [Graphic editor toolbar](Graphic-Editor-Toolbar) page.
+- **Zoom, Grid toggle, Move, Pencil/Eraser/Fill/Line/Rectangle/Oval, marquee select, Undo/Redo, Flip, Export/Import, Set height** — see the [Graphic editor toolbar](Graphic-Editor-Toolbar) page.
 
 ## Animations
 

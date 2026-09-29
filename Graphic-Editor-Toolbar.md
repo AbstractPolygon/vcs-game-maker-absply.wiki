@@ -2,6 +2,8 @@
 
 This tool row appears above every pixel editor in the app - the [Sprites](Sprites) tab's frames, the [Background](Background) tab's graphics, the [Title](Title) tab's pages, and the [Score](Score) tab's custom font digits.
 
+- **Zoom** — resizes the pixel editor.
+- **Grid toggle** (**'**) — shows/hides the pixel grid overlay.
 - **Undo** / **Redo** — step backward/forward through this graphic's edit history.
 - **Move** (**V**) — hold-drag a selection (see the marquee tools below) to relocate its pixels elsewhere on the canvas, leaving the vacated cells transparent.
 - **Eraser** (**E**) — erases pixels.
