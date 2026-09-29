@@ -25,7 +25,7 @@ This wiki documents what each tab in the app does.
 
 ## Other pages
 
-- **[Graphic Editor Toolbar](Graphic-Editor-Toolbar)** — the Move/Pencil/Eraser/Fill/Line/Rectangle/Oval/marquee-select/Undo/Redo/Flip/Export/Import/Set height tool row shared by the Sprites, Background, Title, and Score tabs' pixel editors.
+- **[Graphic Editor Toolbar](Graphic-Editor-Toolbar)** — the drawing tools shared by every tab's pixel editor.
 - **[Emulator](Emulator)** — a collapsible emulator preview pane: playback controls and ROM capacity info.
 - **[Console](Console)** — the compile log/console pane along the bottom: build progress and error messages.
 - **[Contributors](Contributors)** — who develops VCS Game Maker.
