@@ -6,24 +6,7 @@ The Sprites tab defines a single, shared pool of **animations** — named sequen
 - **Grid toggle** (**'**) — shows/hides the pixel grid overlay. **Shift+'** also shows/hides X,Y coordinate labels on it.
 - **Quick color palette** — only shown when either player's per-row sprite colors option is enabled (Options tab); pick a color here to paint with it directly in a frame's row-color strip. Shared with the Background tab's quick colors.
 
-### Drawing tools
-
-This same tool row appears on every tab with a pixel editor (Sprites, Background, Title, and the Score/Text tabs' custom font editors) - documented once here.
-
-- **Undo** / **Redo** — step backward/forward through this frame's edit history.
-- **Move** (**V**) — hold-drag a selection (see the marquee tools below) to relocate its pixels elsewhere on the canvas, leaving the vacated cells transparent.
-- **Eraser** (**E**) — paints with the background color.
-- **Pencil** (**B**) — the default single-pixel draw tool.
-- **Fill** (**G**) — flood-fills the clicked cell's connected region.
-- **Line** (**L**) — drag to draw a straight line. Hold **Shift** to snap to 45° angles.
-- **Rectangle** (**R**) — drag to draw a rectangle outline. Hold **Shift** to constrain it to a square.
-- **Oval** (**O**) — drag to draw an oval outline. Hold **Shift** to constrain it to a circle.
-- **Rectangle select** (**M**) / **Circle select** (**C**) — drag to select a filled box or ellipse of cells. A plain click with no drag selects nothing. Hold **Shift** while dragging to add the new area to whatever's already selected, instead of replacing it.
-- **Polygon select** (**P**) — click to place each vertex, then double-click to close the shape and select everything inside it. Hold **Shift** (held when placing the first point) to add the closed shape to the existing selection instead of replacing it.
-- **Escape** — clears the current selection (and cancels an in-progress, not-yet-closed polygon).
-- **Flip horizontally** (**Shift+H**) / **Flip vertically** (**Shift+V**) — mirrors the whole graphic.
-- **Export to image** / **Import from image** — saves the current frame as a PNG, or loads pixel data in from an image file.
-- **Set height** (**H**, where the graphic's row count can be changed) — opens a menu to resize the graphic, optionally scaling its contents to fit or applying the new height to every other frame in the same animation at once.
+- **Drawing tools** (Move, Pencil/Eraser/Fill/Line/Rectangle/Oval, marquee select, Undo/Redo, Flip, Export/Import, Set height) — see the [Graphic editor toolbar](Graphic-Editor-Toolbar) page.
 
 ## Animations
 

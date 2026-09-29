@@ -20,7 +20,7 @@ With Custom or Squish Custom selected:
 
 <img alt="image" src="images/646384f2-c775-4fbf-93d4-4884b44dd521.png" />
 - **Use extra glyphs (10-15)** — adds 6 more drawable glyph slots beyond the ten decimal digits, for projects that display more than plain 0-9 digits (e.g. letters via "Score digit set to"). Costs 48 extra bytes of ROM space.
-- Each digit has a pixel editor (8 pixels wide). Use the zoom control to size the bitmap up or down. The same Move/Pencil/Eraser/Fill/Line/Rectangle/Oval/marquee-select/Undo/Redo/Flip/Export/Import toolbar described on the [Sprites](Sprites) tab is available here too.
+- Each digit has a pixel editor (8 pixels wide). Use the zoom control to size the bitmap up or down. See the [Graphic editor toolbar](Graphic-Editor-Toolbar) page for its Move/Pencil/Eraser/Fill/Line/Rectangle/Oval/marquee-select/Undo/Redo/Flip/Export/Import tools.
 - **Reset to default digits** — replaces all ten (or sixteen, with extra glyphs enabled) digits with the built-in default font's shapes, as a starting point to edit from.
 
 ## Using the score from your blocks
