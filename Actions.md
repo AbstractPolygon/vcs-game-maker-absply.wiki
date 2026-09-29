@@ -153,20 +153,20 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 <img alt="Desktop 2026-08-28 12-16-28 AM-861" src="images/9813c40e-4d91-46cc-acdc-6df89e934eb5.png" />
 
 - **Show text [name]** — displays a Text tab message in place of the score, auto-scrolling if it's too long.
-- **Show text ID [n]** — same, message chosen by its position on the Text tab.
+- **Show text ID [n]** — same, but the message is chosen by its position on the Text tab (1 = first) so it can be picked at runtime from a variable.
 - **Show text [free-typed text]** — same, typed directly instead of picked from the Text tab.
-- **Show text row [1/2] [name]** / **...ID [n]** / **...[free-typed text]** — same, but writes only one row; no word-wrap or scrolling.
+- **Show text row [1/2] [name]** / **...ID [n]** / **...[free-typed text]** — writes only one row (the other stays blank); only the message's first line is used, no word-wrap or scrolling.
 - **Clear text** — clears the currently displayed message.
-- **Scroll text [name]** / **...ID [n]** / **...[free-typed text]** — like "Show," with scroll-speed/pause fields; ignored if the message fits.
-- **Text scroll [Start/Pause/Unpause/Stop/Restart]** — controls the current scrolling message's playback.
-- **Is text scroll at [Left/Right]?** — true while paused at that end of the scroll range.
-- **Scroll text lines up/down [1 line/2 lines]** — reveals an earlier/later line of a multi-line message.
-- **End of text?** — true when there's nothing left to scroll to.
-- **Text scroll cursor [show/hide]** — shows/hides the scroll cursor at runtime.
-- **Text set [row 1/row 2/both] color to [color]** — sets message color.
+- **Scroll text [name]** / **...ID [n]** / **...[free-typed text]** — like "Show," but adds "every [n] frames"/"wait [n] at limits" fields to tune scroll speed/pause. Ignored if the message already fits.
+- **Text scroll [Start/Pause/Unpause/Stop/Restart]** — Start/Unpause resume from where it is; Pause freezes it in place; Stop resets to the start and freezes there; Restart resets but keeps scrolling.
+- **Is text scroll at [Left/Right]?** — true while paused at that end (always true for Left on a message that never needed to scroll).
+- **Scroll text lines up/down [1 line/2 lines]** — reveals an earlier/later line of a message with more than 2 lines; never scrolls past the first/last line.
+- **End of text?** — true whenever the "end of message" icon would be showing.
+- **Text scroll cursor [show/hide]** — shows/hides the scroll cursor at runtime (only if the Text tab's "Show a scroll cursor" switch is on).
+- **Text set [row 1/row 2/both] color to [color]** — sets message color; Row 2 only matters for a wrapped second line and falls back to Row 1 until set.
 - **Text set scroll cursor color to [color]** / **Text set end icon color to [color]** — sets those indicator colors.
-- **Fade Text color to [color] over [n] frames** — fades the message color toward a target.
-- **When Text color has finished fading** — runs once when a matching fade reaches its target.
+- **Fade Text color to [color] over [n] frames** — fades the message color toward a target. Trigger once; keeps running every frame until it arrives.
+- **When Text color has finished fading** — runs once when a matching fade reaches its target; does nothing if no fade ever runs.
 
 ## Sound
 <img alt="Desktop 2026-08-28 12-16-31 AM-330" src="images/63c1bc7e-a29c-4dad-b7be-4172a240bd8f.png" />
