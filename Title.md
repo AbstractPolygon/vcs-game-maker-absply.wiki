@@ -3,8 +3,9 @@ The Title tab holds one or more **title screen pages** — full-screen bitmap gr
 ## Toolbar
 
 - **Zoom** — resizes every graphic's pixel editor.
-- **Grid toggle** — shows/hides the pixel grid overlay.
+- **Grid toggle** (**'**) — shows/hides the pixel grid overlay.
 - **Quick color palette** — pick a color here to paint with it directly in a graphic's color strip. Shared with the Background and Sprites tabs' quick colors.
+- **Drawing tools** (Move/Pencil/Eraser/Fill/Line/Rectangle/Oval/marquee select/Undo/Redo/Flip/Export/Import/Set height) — see the [Sprites](Sprites) tab's "Drawing tools" section; identical here.
 
 ## Pages
 
