@@ -1,4 +1,4 @@
-<img width="540" height="35" alt="image" src="https://github.com/user-attachments/assets/bbf70fdf-57ba-4cee-9781-f76f10dac31e" />
+<img alt="image" src="https://github.com/user-attachments/assets/bbf70fdf-57ba-4cee-9781-f76f10dac31e" />
 
 This tool row appears above every pixel editor in the app - the [Sprites](Sprites) tab's frames, the [Background](Background) tab's graphics, the [Title](Title) tab's pages, and the [Score](Score) tab's custom font digits.
 
