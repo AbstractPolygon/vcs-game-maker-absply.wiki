@@ -2,7 +2,7 @@
 
 This tool row appears on every tab with an editable graphics component.
 
-- **Zoom** — resizes the pixel editor.
+- **Zoom** — resizes the pixel grid.
 - **Grid toggle** (**'**) — shows/hides the pixel grid overlay.
 - **Undo** / **Redo** — step backward/forward through this graphic's edit history.
 - **Move** (**V**) — hold-drag a selection (see the marquee tools below) to relocate its pixels elsewhere on the canvas, leaving the vacated cells transparent.

@@ -21,7 +21,7 @@ Click the chevron in the top-left corner to collapse an animation down to just i
 Each animation holds one or more frames, each 8 pixels wide:
 
 - **Duration** — how many game frames this pose is shown before advancing to the next one in the animation.
-- The pixel grid itself, resizable in height via the pixel editor's "Set height" tool.
+- The pixel grid itself, resizable in height via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool.
 - **Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data and, if per-row sprite colors are on, the row colors too.
 - **Copy this frame's row colors only** / **Paste copied row colors only** — (only shown with per-row sprite colors enabled) copies just the color strip, leaving the pixel image alone.
 - **Delete this frame** — only shown when the animation has more than one frame.
@@ -32,11 +32,11 @@ Click **Add animation frame** (the **+** at the end of the frame list) to append
 
 ### Resizing a frame's height
 
-Changing one frame's height via the pixel editor's "Set height" tool can optionally apply that same resize to every other frame in the same animation at once, keeping every pose in an animation the same height without resizing each one by hand.
+Changing one frame's height via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool can optionally apply that same resize to every other frame in the same animation at once, keeping every pose in an animation the same height without resizing each one by hand.
 
 ## Per-row sprite colors
 
-If the Options tab's "Enable per-row Player 0/1 sprite colors" setting is turned on for *either* player, each frame gets its color strip alongside the pixel grid - one color per row, instead of a single flat sprite color. This is still two independent, per-hardware-player toggles (Player 0's costs missile0 + paddle input; Player 1's costs missile1) - turning on either one is enough to show the color-strip editing UI here, since the underlying frame data (and its `rowColors`) is shared between whichever player happens to be playing that animation. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. Turning both options off doesn't delete any colors already picked - they're kept in case one is turned back on later. **Clear** on the pixel editor resets both the pixels and the row colors back to their defaults.
+If the Options tab's "Enable per-row Player 0/1 sprite colors" setting is turned on for *either* player, each frame gets its color strip alongside the pixel grid - one color per row, instead of a single flat sprite color. This is still two independent, per-hardware-player toggles (Player 0's costs missile0 + paddle input; Player 1's costs missile1) - turning on either one is enough to show the color-strip editing UI here, since the underlying frame data (and its `rowColors`) is shared between whichever player happens to be playing that animation. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. Turning both options off doesn't delete any colors already picked - they're kept in case one is turned back on later. **Clear** resets both the pixels and the row colors back to their defaults.
 
 ## Using a player from your blocks
 

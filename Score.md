@@ -7,7 +7,7 @@ The Score tab controls the standard six-digit score display: which font it uses 
 - **Score font** — a dropdown of built-in presets, plus:
   - **Default** — a fixed, built-in font. Nothing to edit here.
   - **Squish (compact - shrinks the score row)** — a fixed, built-in compact font that shrinks the score row to make room for the Text Minikernel's text lines underneath it. Offered even if you're not using the Text Minikernel.
-  - **Custom (drawn below)** / **Squish Custom (compact - drawn below)** — draw custom digits using the pixel editors that appear below. Squish Custom starts from Squish's compact digit shapes and uses a shorter (5-row instead of 8-row) editor, since Squish never reads the top 3 rows at runtime.
+  - **Custom (drawn below)** / **Squish Custom (compact - drawn below)** — draw custom digits using the pixel grids that appear below. Squish Custom starts from Squish's compact digit shapes and uses a shorter (5-row instead of 8-row) grid, since Squish never reads the top 3 rows at runtime.
 
 Only Custom and Squish Custom show the digit-drawing editors - every preset (including plain Squish) is a fixed bitmap with nothing to edit.
 
@@ -21,7 +21,7 @@ With Custom or Squish Custom selected:
 <img alt="image" src="images/646384f2-c775-4fbf-93d4-4884b44dd521.png" />
 
 - **Use extra glyphs (10-15)** — adds 6 more drawable glyph slots beyond the ten decimal digits. Costs 48 extra bytes of ROM space.
-- Each digit has a pixel editor (8 pixels wide). Use the zoom control to size the bitmap up or down. See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
+- Each digit has a pixel grid (8 pixels wide). Use the zoom control to size the bitmap up or down. See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
 - **Reset to default digits** — replaces all ten (or sixteen, with extra glyphs enabled) digits with the built-in default font's shapes, as a starting point to edit from.
 
 ## Using the score from your blocks

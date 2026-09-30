@@ -32,7 +32,7 @@ The kernel supports 8 pre-built copies of each bitmap type (48x1/48x2/96x2). Tha
 
 Each bitmap graphic holds one or more **frames**, stacked and drawn top to bottom - just like a Sprites tab animation:
 
-- The pixel grid itself, resizable in height via the pixel editor's "Set height" tool.
+- The pixel grid itself, resizable in height via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool.
 - A color strip (48x2/96x2: one color per row; 48x1: a single color, shared across every frame on the card) - click a row's swatch to open the palette, or click-and-drag across rows to paint several at once. **Clear** resets both the pixels and the colors back to their defaults.
 - **Duration** — (only shown once a card has more than one frame) how many game frames this frame is shown before advancing to the next one.
 - **Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data and row colors together.
