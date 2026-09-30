@@ -3,7 +3,7 @@ The Title tab holds one or more **title screen pages** — full-screen bitmap gr
 ## Toolbar
 
 - **Quick color palette** — pick a color here to paint with it directly in a graphic's color strip. Shared with the Background and Sprites tabs' quick colors.
-- **Zoom, Grid toggle, Move, Pencil/Eraser/Fill/Line/Rectangle/Oval, marquee select, Undo/Redo, Flip, Export/Import, Set height** — see the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page.
+- See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
 
 ## Pages
 
