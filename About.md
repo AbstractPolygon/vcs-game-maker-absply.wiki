@@ -14,3 +14,5 @@ VCS Game Maker is a no-code environment for building Atari 2600 games. Build you
 - **Standard Kernel** — batari Basic's built-in playfield/sprite kernel · [github.com/batari-Basic/batari-Basic](https://github.com/batari-Basic/batari-Basic)
 - **Titlescreen Kernel** — By RevEng · [forums.atariage.com](https://forums.atariage.com/topic/169819-the-titlescreen-kernel/)
 - **Text Minikernel** — Adapted from Karl G's Text Minikernel · [forums.atariage.com](https://forums.atariage.com/topic/287652-text-minikernel/)
+
+Dependency updates are kept current automatically by [Dependabot](https://github.com/dependabot).
