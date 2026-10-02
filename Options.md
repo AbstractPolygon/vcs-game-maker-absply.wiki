@@ -9,6 +9,8 @@ Click **Reset to Defaults** to put every setting back to its default value in on
 ## ROM Options
 <img width="545" height="221" alt="image" src="images/66eec211-d191-4ecc-883f-6cf364e6a9e9.png" />
 
+**TV standard** — **NTSC** or **PAL60**. This sets the ROM's TV type, and the emulator preview follows it. PAL60 is a PAL console's color signal at the same 60 Hz timing as NTSC, so frame-based timing (durations, tempo) is identical either way. What changes is color and sound: with PAL60 selected, every color picker and swatch (including the Color block) shows the PAL palette, so a picked color looks the same in the editor as in the ROM, and the Sound/Music previews use the slightly lower PAL audio clock (about 12 cents flat). The stored color values themselves don't change. Projects saved before this option existed use NTSC. Like ROM size, **Reset to Defaults** doesn't touch it.
+
 **ROM size** — How large the finished cartridge is, from 2k up to 64k. Bigger sizes give you more room for code, graphics, and sound. If you turn on Superchip RAM (below), only ROM sizes of 8k and larger are offered, since Superchip requires a bankswitched ROM.
 
 **Show score at bottom of screen** — Turns the score display on or off. Turning it off skips the score-drawing code entirely, freeing up ROM space if you don't need a score.
