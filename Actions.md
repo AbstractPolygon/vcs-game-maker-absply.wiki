@@ -1,7 +1,5 @@
 The Actions tab is where you build your game's logic with [Blockly](https://developers.google.com/blockly) blocks, organized into categories down the left side (the "toolbox").
 
-<img alt="Desktop 2026-08-28 12-16-40 AM-615" src="images/80afb750-f2e9-4576-8de0-bd0b687e4c20.png" />
-
 ## Logic
 <img alt="Desktop 2026-08-28 12-15-57 AM-76" src="images/3e6f4cd6-85b0-4ccb-a984-d7184e12e70f.png" />
 
@@ -12,14 +10,12 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 - **true** / **false** — literal boolean values.
 
 ## Loops
-<img alt="Desktop 2026-08-28 12-16-04 AM-968" src="images/4b159c56-9eca-4e02-9f62-12ac6039e354.png" />
 
 - **repeat [n] times** — runs the connected blocks a fixed number of times.
 - **repeat while / repeat until** — runs the connected blocks while (or until) a condition holds.
 - **wait [n] frames** — pauses for the given number of video frames (about 60 per second) before continuing.
 
 ## Math
-<img alt="Desktop 2026-08-28 12-16-09 AM-62" src="images/94e9b650-0edb-42b8-8b36-c0e8e0bf4df0.png" />
 
 - **[number]** — a literal number. Accepts decimal, hex (`$1F` or `0x1F`), or binary (`%1010` or `0b1010`).
 - **[a] [+ − × ÷ ^ & | ⊕ %] [b]** — arithmetic and bitwise operators: add, subtract, multiply, divide, power, AND, OR, XOR, modulo.
@@ -30,7 +26,6 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 Standard Blockly variable blocks (get/set/change) for your named variables, created via the "Create variable" button in this category. Variable count is limited by available RAM - see the Options tab.
 
 ## Sprites
-<img alt="Desktop 2026-08-28 12-16-14 AM-271" src="images/2fab7ea5-8f51-456d-acf0-cbab2a0faee5.png" />
 
 Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by" block for their properties. Player 0/1 and Missile 0/1 are single combined block types with a dropdown to pick which one, recoloring to match (red for 0, blue for 1). The Ball keeps its own block type.
 
