@@ -55,7 +55,7 @@ These are standing preferences for the app itself — unlike everything above, t
 
 **Show detailed comments in generated code** — Adds a short explanatory comment next to each reserved variable and data table on the Generated tab, describing what it's for.
 
-**Dark Mode** — Inverts the whole app's colors for a dark theme. Real TIA-color content (the emulator preview, pixel editor canvases, color swatches) is excluded so it keeps showing true colors; the logo isn't excluded, but is dimmed slightly so it doesn't read as too glaring against the rest of the dark UI. Combines with Subdued Palette below.
+**Dark Mode** — Dark theme. Combines with Subdued Palette below.
 
 **Subdued Palette** — Mutes colors throughout the app to half their normal saturation for a calmer, less colorful look.
 
