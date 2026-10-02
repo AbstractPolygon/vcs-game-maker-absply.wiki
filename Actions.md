@@ -1,7 +1,6 @@
 The Actions tab is where you build your game's logic with [Blockly](https://developers.google.com/blockly) blocks, organized into categories down the left side (the "toolbox").
 
 ## Logic
-<img alt="Desktop 2026-08-28 12-15-57 AM-76" src="images/3e6f4cd6-85b0-4ccb-a984-d7184e12e70f.png" />
 
 - **if / if-else** — standard conditional branching.
 - **[compare]** — compares two numbers (`=`, `≠`, `<`, `≤`, `>`, `≥`).
