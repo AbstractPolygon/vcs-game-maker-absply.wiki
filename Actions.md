@@ -1,9 +1,6 @@
 The Actions tab is where you build your game's logic with [Blockly](https://developers.google.com/blockly) blocks, organized into categories down the left side (the "toolbox").
 
-<img alt="Desktop 2026-08-28 12-16-40 AM-615" src="images/80afb750-f2e9-4576-8de0-bd0b687e4c20.png" />
-
 ## Logic
-<img alt="Desktop 2026-08-28 12-15-57 AM-76" src="images/3e6f4cd6-85b0-4ccb-a984-d7184e12e70f.png" />
 
 - **if / if-else** — standard conditional branching.
 - **[compare]** — compares two numbers (`=`, `≠`, `<`, `≤`, `>`, `≥`).
@@ -12,14 +9,12 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 - **true** / **false** — literal boolean values.
 
 ## Loops
-<img alt="Desktop 2026-08-28 12-16-04 AM-968" src="images/4b159c56-9eca-4e02-9f62-12ac6039e354.png" />
 
 - **repeat [n] times** — runs the connected blocks a fixed number of times.
 - **repeat while / repeat until** — runs the connected blocks while (or until) a condition holds.
 - **wait [n] frames** — pauses for the given number of video frames (about 60 per second) before continuing.
 
 ## Math
-<img alt="Desktop 2026-08-28 12-16-09 AM-62" src="images/94e9b650-0edb-42b8-8b36-c0e8e0bf4df0.png" />
 
 - **[number]** — a literal number. Accepts decimal, hex (`$1F` or `0x1F`), or binary (`%1010` or `0b1010`).
 - **[a] [+ − × ÷ ^ & | ⊕ %] [b]** — arithmetic and bitwise operators: add, subtract, multiply, divide, power, AND, OR, XOR, modulo.
@@ -30,7 +25,6 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 Standard Blockly variable blocks (get/set/change) for your named variables, created via the "Create variable" button in this category. Variable count is limited by available RAM - see the Options tab.
 
 ## Sprites
-<img alt="Desktop 2026-08-28 12-16-14 AM-271" src="images/2fab7ea5-8f51-456d-acf0-cbab2a0faee5.png" />
 
 Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by" block for their properties. Player 0/1 and Missile 0/1 are single combined block types with a dropdown to pick which one, recoloring to match (red for 0, blue for 1). The Ball keeps its own block type.
 
@@ -78,7 +72,6 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **[object] arrived at its seek target** — true from arrival until a new Seek target is given.
 
 ## Input
-<img alt="Desktop 2026-08-28 12-16-17 AM-275" src="images/8ab2c058-5156-4f26-88f8-2ff8278fc111.png" />
 
 - **Joystick 0/1 [Up/Down/Left/Right/Fire/Difficulty A/Difficulty B]** — reads a joystick direction, the fire button, or a difficulty switch.
 - **Joystick 0/1 direction (8-way)** — the current 8-way direction (0=Up, clockwise), or 255 if centered/contradictory.
@@ -104,7 +97,6 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Set title screen player [0/1] sprite frame to [n]** — changes which frame of a "Player sprites" card is showing. Position with the normal Player X/Y blocks.
 
 ## Background
-<img alt="Desktop 2026-08-28 12-16-20 AM-27" src="images/2dc1dc01-572f-4885-9e2c-6f75dd65dcce.png" />
 
 - **Sprite priority [Sprites above playfield / Playfield above sprites]** — whether the playfield/ball draw in front of or behind sprites.
 - **Background [name]** — looks up a background by name and reports its number, for "Background set to."
@@ -127,7 +119,6 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Draw screen** — batari Basic's "drawscreen."
 
 ## Score
-<img alt="Desktop 2026-08-28 12-16-23 AM-355" src="images/7c9bdcc2-33de-49e0-9ad5-b40bb22408c5.png" />
 
 - **Score** / **Score set to [n]** / **Score change by [n]** — reads, sets, or adds to the six-digit score.
 - **Score color** / **Score set color to [color]** / **Score change color by [n]** — reads, sets, or changes the score's color.
@@ -142,7 +133,6 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Score Bar [1/2] change lives by [n]** — adds/removes dots from a lives-style bar.
 
 ## Data
-<img alt="Desktop 2026-08-28 12-16-26 AM-74" src="images/ab17c391-e991-493f-adaf-7ec178fbb77d.png" />
 
 - **Data table [name] at index [n]** — reads a value from a read-only Data tab table.
 - **Data table ID [n] at index [n]** — same lookup, table chosen by ID instead of name.
@@ -150,7 +140,6 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Data table ID [n] bit [0-7] at index [n]** — same bit check, table chosen by ID.
 
 ## Text
-<img alt="Desktop 2026-08-28 12-16-28 AM-861" src="images/9813c40e-4d91-46cc-acdc-6df89e934eb5.png" />
 
 - **Show text [name]** — displays a Text tab message in place of the score, auto-scrolling if it's too long.
 - **Show text ID [n]** — same, but the message is chosen by its position on the Text tab (1 = first) so it can be picked at runtime from a variable.
@@ -169,13 +158,11 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **When Text color has finished fading** — runs once when a matching fade reaches its target; does nothing if no fade ever runs.
 
 ## Sound
-<img alt="Desktop 2026-08-28 12-16-31 AM-330" src="images/63c1bc7e-a29c-4dad-b7be-4172a240bd8f.png" />
 
 - **Play sound effect [name] on [channel]** — plays a Sound tab preset on channel 0 or 1.
 - **Play sound [type] with frequency [n], volume [n] and duration [n] on [channel]** — plays a one-off sound directly, no Sound tab entry needed.
 
 ## Music
-<img alt="Desktop 2026-08-28 12-16-34 AM-128" src="images/bbfaea4b-5232-4f6e-ba44-43ed93d63512.png" />
 
 - **Play song [name]** — starts/restarts a Music tab song. Plays once and stops if Loop is off.
 - **Play song [id]** — same, song chosen by a runtime ID.
@@ -193,7 +180,6 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **When a note is played by instrument ID [n]** — same, instrument chosen by ID.
 
 ## Event
-<img alt="Desktop 2026-08-28 12-16-36 AM-729" src="images/a506b7ef-65d8-4ebf-8077-113da027e04a.png" />
 
 - **On [System start / Title screen start / Title screen update / Gameplay start / Gameplay update / Gameover start / Gameover update]** — runs the connected blocks when the given event happens.
 - **Change state to [Title screen / Gameplay / Gameover]** — changes the game's current state.
@@ -206,6 +192,5 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **[Comment text]** (wrapper) — groups connected blocks under a comment label; everything inside still runs normally.
 
 ## Examples
-<img alt="Desktop 2026-08-27 11-40-22 PM-160" src="images/db43dc35-4f76-4a55-aae0-3efda31c4e6d.png" />
 
 Pre-built drag-in example blocks meant as starting points to learn from or build on.
