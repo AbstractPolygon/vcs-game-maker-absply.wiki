@@ -1,16 +1,16 @@
 # About
 
-VCS Game Maker is built by:
+[haroldo-ok.itch.io/vcs-game-maker](https://haroldo-ok.itch.io/vcs-game-maker)
 
-- **[Haroldo de Oliveira Pinheiro](https://github.com/haroldo-ok)** ([haroldo-ok](https://github.com/haroldo-ok)) — creator of VCS Game Maker.
-- **[Nick R.](https://github.com/NickR-Git)** ([AbstractPolygon](https://abstractpolygon.com)) — contributor.
+VCS Game Maker is a no-code environment for building Atari 2600 games. Build your game's logic with Blockly blocks, and behind the scenes VCSGM generates batari Basic source code (along with a bit of assembly), compiles it into a real Atari 2600 ROM and runs that ROM in a built-in Gopher2600 emulator preview.
 
-## Kernels and minikernels
+## Contributors
 
-The games VCS Game Maker builds are drawn by these kernels:
+- **Haroldo de Oliveira Pinheiro** — Creator of VCS Game Maker · [github.com/haroldo-ok](https://github.com/haroldo-ok)
+- **Nick R. / AbstractPolygon** — Contributor · [abstractpolygon.com](https://abstractpolygon.com)
 
-- **[Standard Kernel](https://github.com/batari-Basic/batari-Basic)** — batari Basic's built-in playfield/sprite kernel.
-- **[Titlescreen Kernel](https://forums.atariage.com/topic/169819-the-titlescreen-kernel/)** — by RevEng.
-- **[Text Minikernel](https://forums.atariage.com/topic/287652-text-minikernel/)** — adapted from Karl G's Text Minikernel.
+## Supported Kernels/Minikernels
 
-Dependency updates are kept current automatically by [Dependabot](https://github.com/dependabot).
+- **Standard Kernel** — batari Basic's built-in playfield/sprite kernel · [github.com/batari-Basic/batari-Basic](https://github.com/batari-Basic/batari-Basic)
+- **Titlescreen Kernel** — By RevEng · [forums.atariage.com](https://forums.atariage.com/topic/169819-the-titlescreen-kernel/)
+- **Text Minikernel** — Adapted from Karl G's Text Minikernel · [forums.atariage.com](https://forums.atariage.com/topic/287652-text-minikernel/)
