@@ -1,4 +1,4 @@
-# Contributors
+# About
 
 VCS Game Maker is built by:
 

@@ -28,4 +28,4 @@ This wiki documents what each tab in the app does.
 - **[Graphic Editor Toolbar](Graphic-Editor-Toolbar)** — the drawing tools shared by every pixel grid.
 - **[Emulator](Emulator)** — a collapsible emulator preview pane: playback controls and ROM capacity info.
 - **[Console](Console)** — the compile log/console pane along the bottom: build progress and error messages.
-- **[Contributors](Contributors)** — who develops VCS Game Maker.
+- **[About](About)** — who develops VCS Game Maker and the kernels it uses.
