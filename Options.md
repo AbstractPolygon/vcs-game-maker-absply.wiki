@@ -55,9 +55,9 @@ These are standing preferences for the app itself — unlike everything above, t
 
 **Show detailed comments in generated code** — Adds a short explanatory comment next to each reserved variable and data table on the Generated tab, describing what it's for.
 
-**Arrange Blockly controls horizontally** — When off (the default), the zoom in/out/reset/grid-snap buttons on the Actions tab are stacked vertically along the right edge of the canvas. When on, they're arranged in a row along the bottom edge instead.
+**Dark Mode** — Inverts the whole app's colors for a dark theme. Real TIA-color content (the emulator preview, pixel editor canvases, color swatches, the logo) is excluded so it keeps showing true colors. Combines with Subdued Palette below.
 
-**Soft Colors** — Mutes block colors, and every colored button/tab icon throughout the app, to half their normal saturation and a bit darker, for a calmer, less colorful look. Also swaps the app's white backgrounds (cards, panels, the console) for a set of darker grey tiers instead of plain white.
+**Subdued Palette** — Mutes block colors, and every colored button/tab icon throughout the app, to half their normal saturation and a bit darker, for a calmer, less colorful look. Also swaps the app's white backgrounds (cards, panels, the console, popups) for a set of darker grey tiers instead of plain white.
 
 **Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does.
 

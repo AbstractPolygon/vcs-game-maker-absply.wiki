@@ -29,8 +29,8 @@ Click the **+** button in the bottom-right corner to add a new sound. Each card 
 - **Sound name** — shown in the "Play sound effect" dropdown and the Music tab's instrument picker.
 - **Instrument tag** (piano icon) — purely a tag for this tab's Show filter above; doesn't gate or change anything else.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
-- **Play** / **Stop** — preview this sound effect directly in the browser.
-- **Export to .JSON** / **Import from .JSON** — save or load a single sound effect preset as a standalone file.
+- **Play** (**Space**) / **Stop** — preview this sound effect directly in the browser. Space re-triggers the preview from the start even if it's already playing. Requires a sound card to be selected first.
+- **Export to .JSON** (**Shift+E**) / **Import from .JSON** (**Shift+I**) — save or load a single sound effect preset as a standalone file. Same selection requirement as Play.
 
 Click the chevron in the top-left corner to collapse a sound effect down to just its name row. Drag the strip at the top of a card to reorder sound effects in the list.
 
