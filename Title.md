@@ -44,6 +44,8 @@ Click **Add animation frame** (the **+** to the right of a card's frames) to app
 
 **Import card frames from image files** (the image-stack icon, top-right of a bitmap card) picks several image files at once and imports each as a new frame, one image per frame, sized to the card's width. Files with a number in their name (e.g. `frame1.png`, `frame2.png`) are ordered by that number; otherwise they're used in whatever order they were selected in. A "Replace existing frames" switch in the popover controls whether the imported frames land alongside the card's current frames or replace them outright.
 
+To import frames from a sprite strip image plus an Aseprite-exported `.json`, select a card first, then use **Import from Aseprite** in the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) above - unlike the Sprites tab, a `.json` with more than one frame tag is rejected, since a title screen card only supports a single animation.
+
 ### Animation
 
 A graphic with more than one frame plays back automatically - each frame's own **Duration** (in real game frames, same as a Sprites tab animation) controls how long it's shown before advancing to the next, looping back to the first once it reaches the end. No trigger block needed - it starts advancing the moment the page is drawn.

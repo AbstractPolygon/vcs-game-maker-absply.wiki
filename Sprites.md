@@ -30,6 +30,8 @@ Click **Add animation frame** (the **+** at the end of the frame list) to append
 
 **Import animation frames** (the image-stack icon, top-right of an animation card) picks several image files at once and imports each as a new frame, one image per frame. Files with a number in their name (e.g. `walk1.png`, `walk2.png`) are ordered by that number; otherwise they're used in whatever order they were selected in. A "Replace existing frames" switch in the popover controls whether the imported frames land alongside the animation's current frames or replace them outright.
 
+To import a whole sprite strip (one image containing every frame, plus an Aseprite-exported `.json` describing them) as one or more new animations at once, use **Import from Aseprite** in the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) above instead.
+
 ### Resizing a frame's height
 
 Changing one frame's height via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool can optionally apply that same resize to every other frame in the same animation at once, keeping every pose in an animation the same height without resizing each one by hand.
@@ -42,11 +44,15 @@ If the Options tab's "Enable per-row Player 0/1 sprite colors" setting is turned
 
 On the Actions tab, in the Sprites category, each block below is a single combined type with a Player 0/Player 1 dropdown (rather than a separate block per player) - it recolors to match whichever one is picked (red for Player 0, blue for Player 1):
 
-- **Player [0/1] [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — read, set, or change the player's position, color, current animation (by number - see "Animation [name]" below), or horizontal flip state.
+- **Player [0/1] [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — read, set, or change the player's position, color, current animation (by number - see "Animation [name]" below), or horizontal flip state. Setting Animation shows a **loop** checkbox (on by default) - see below.
 - **Player [0/1] Height** — reads the pixel height of whichever frame is currently showing (read-only). Always up to date automatically, even mid-animation.
 - **Player [0/1] set Visibility to [n]** — show or hide the player (write-only - there's no matching getter).
 - **Player [0/1] Frame** — reads which frame of the current animation is showing right now (read-only).
+- **Player [0/1] set animation to [name]** / **...set animation to ID [n]** — one-step shortcuts for the common case of setting a player's animation, without needing a separate "Animation [name]" block plugged into the generic setter above. The first picks an animation by name from a dropdown; the second takes any number (an expression, variable, or Data table lookup) as the animation's 0-based list position directly. Both have the same **loop** checkbox described below.
+- **Player [0/1] current animation ID** — reads which animation is currently playing, as its numeric list position (read-only; the reverse of "Animation [name]" below).
 - **Animation [name]** — selects one of the shared pool's animations by name and reports its number, for plugging into either player's "set Animation to" block above (or a variable, to switch animations at runtime based on game logic). The same dropdown/animation list is offered for both Player 0 and Player 1's "Animation [name]" blocks, since they now read from the same pool.
+- **loop** (checkbox, on every way of setting an animation above) — on (the default) replays the animation from the start every time it ends. Off, the animation plays once and freezes on its last frame instead of looping.
+- **When Player [0/1] animation has finished, do [...]** — runs its attached blocks once, the moment a non-looping animation (see "loop" above) reaches its last frame and stops. Never fires for a looping animation, which never actually stops.
 - **Player [0/1] animation [Play/Pause]** — pauses or resumes the current animation's frame advancement.
 - **Player [0/1] set width/quantity to [option]** — sets the standard batari Basic NUSIZ options: normal, 2-3 copies at various spacings, double-sized, or quad-sized.
 - **Player [0/1] display ROM noise, offset [n] height [n] rows** — makes the player display raw ROM bytes as its graphic instead of a drawn frame (the classic Yars' Revenge "neutral zone" effect). Leave offset unplugged for an automatically shimmering pattern. Keeps overriding the graphic every frame, even over a normal animation, until "stop ROM noise" is used. Doesn't affect width/quantity.
