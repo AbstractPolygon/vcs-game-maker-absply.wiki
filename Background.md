@@ -4,7 +4,7 @@ Click the **+** button in the bottom-right corner to add a new background graphi
 
 ## Toolbar
 
-- **XY toggle** (**Shift+'**) — shows/hides X,Y coordinate labels on the grid overlay.
+- **XY toggle** (**Shift+'**) — shows/hides X,Y coordinate labels on the grid overlay. Only available while the pixel grid itself is on.
 - **Quick color palette** — only shown when per-row playfield colors are enabled (see below); pick a color here to paint with it directly in a background's row-color strip.
 - See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
 
@@ -43,6 +43,8 @@ On the Actions tab, the Background category has blocks for:
 - **Background clear all pixels** — turns off every playfield pixel at once.
 - **Background playfield height (rows)** — reads the playfield's current vertical resolution (11 by default, or the Superchip pfres setting).
 - **Background scroll [direction]** — scrolls the whole playfield left, right, up, down, or up/down by 2 pixels at once.
+  - A background can be taller than the screen (use the toolbar's Set height, up to 64 rows). Scrolling up/down then moves through its full height, loading each new row in as it appears. With **Stop at edge** checked it stops cleanly on the first/last row; without it, it wraps around so the first row follows the last.
+  - A project only pays for position tracking when it needs it (a Stop-at-edge scroll block, the scroll position getter, or a sprite following the scroll); a project with a tall background always does.
 - **Draw screen** — batari Basic's "drawscreen" - renders the current frame. Every project needs one of these in its main loop.
 
 See the [Actions tab's Background category](Actions#background) for every Background block: selecting/setting the current background, reading/setting/fading the background or playfield color, reading/changing individual pixels or drawing lines, converting between playfield and sprite coordinates, clearing the playfield, scrolling, reading the playfield's row count, and Draw screen.

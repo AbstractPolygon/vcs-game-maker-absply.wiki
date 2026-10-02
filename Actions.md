@@ -115,7 +115,7 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Convert playfield [X/Y] [n] to [single-wide sprite/double/quad-wide sprite]** — converts a playfield column/row to the matching sprite coordinate.
 - **Convert [single-wide sprite/double/quad-wide sprite] [X/Y] [n] to playfield** — converts a sprite coordinate to the matching playfield column/row.
 - **Background clear all pixels** — turns off every playfield pixel at once.
-- **Background scroll [direction]** — scrolls the background left, right, up, down, or up/down by 2 pixels.
+- **Background scroll [direction]** — scrolls the background left, right, up, down, or up/down by 2 pixels. Up/down can scroll through a background taller than the screen (set its height on the Background tab); "Stop at edge" stops on the first/last row, otherwise it wraps around.
 - **Draw screen** — batari Basic's "drawscreen."
 
 ## Score
