@@ -12,9 +12,9 @@ Four icon buttons sit at the top of the tab:
 
 **Save As...** (floppy disk with pencil icon) — Always prompts you for a location, even if Save already has a file to write to. Whatever you pick here becomes the new file Save writes back to afterward.
 
-**Open Project** (folder icon) — Opens an existing `.vcsgm` project file, replacing everything currently loaded: the Actions tab's blocks, the Sprites tab's shared animation pool, backgrounds, and all Options tab settings.
+**Open Project** (folder icon) — Opens an existing `.vcsgm` project file, replacing everything currently loaded: the Actions tab's blocks, the Sprites tab's shared animation pool, backgrounds, and all Options tab settings. The emulator is cleared too (blank screen, the previous project's ROM forgotten) until you build the opened project.
 
-**Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog. This clears the Actions tab's blocks, the Sprites tab's shared animation pool, backgrounds, and resets every Options tab setting back to its default. Your Project Title/Developer/Version/Description fields below stay visible afterward so you can fill them in for the new project right away.
+**Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog. This clears the Actions tab's blocks, the Sprites tab's shared animation pool, backgrounds, and resets every Options tab setting back to its default. The emulator is cleared too: its screen goes blank and the previous project's ROM is forgotten (Save ROM and Test in Stella stay unavailable until you build the new project). Your Project Title/Developer/Version/Description fields below stay visible afterward so you can fill them in for the new project right away.
 
 > **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to file on your computer. In Firefox, Safari, every save downloads a new file instead, a limitations of those browsers. The same download/file-input fallback also kicks in on a Chromium browser if VCSGM is embedded in a cross-origin iframe (e.g. on a site that embeds the app), since Chrome disallows the file-picker APIs in that context.
 

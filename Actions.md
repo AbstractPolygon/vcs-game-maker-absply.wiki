@@ -17,7 +17,7 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 ## Math
 
 - **[number]** — a literal number. Accepts decimal, hex (`$1F` or `0x1F`), or binary (`%1010` or `0b1010`).
-- **[a] [+ − × ÷ ^ & | ⊕ %] [b]** — arithmetic and bitwise operators: add, subtract, multiply, divide, power, AND, OR, XOR, modulo.
+- **[a] [+ − × ÷ ^ & | ⊕ %] [b]** — arithmetic and bitwise operators: add, subtract, multiply, divide, power, AND, OR, XOR, modulo. Both slots start as number fields set to 0.
 - **Set [variable] to Absolute value of [n]** — sets a variable to the always-positive value of a number.
 
 ## Variables
@@ -116,6 +116,8 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Convert [single-wide sprite/double/quad-wide sprite] [X/Y] [n] to playfield** — converts a sprite coordinate to the matching playfield column/row.
 - **Background clear all pixels** — turns off every playfield pixel at once.
 - **Background scroll [direction]** — scrolls the background left, right, up, down, or up/down by 2 pixels. Up/down can scroll through a background taller than the screen (set its height on the Background tab); "Stop at edge" stops on the first/last row, otherwise it wraps around.
+- **Set background scroll to row [n]** — starts or jumps the scroll at row n of a background taller than the screen (0 = top, clamped to the last scrollable row).
+- **When background scroll reaches the [Top/Bottom]** — runs its blocks once each time Up/Down scrolling lands on the top or bottom row.
 - **Draw screen** — batari Basic's "drawscreen."
 
 ## Score
