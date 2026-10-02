@@ -1,7 +1,7 @@
 # About
 
 **Official:** [haroldo-ok.itch.io/vcs-game-maker](https://haroldo-ok.itch.io/vcs-game-maker)  
-**Experimental:** [abstractpolygon.com/vcs-game-maker/](https://abstractpolygon.com/vcs-game-maker/)
+**Experimental:** [abstractpolygon.com/vcs-game-maker](https://abstractpolygon.com/vcs-game-maker)
 
 VCS Game Maker is a no-code environment for building Atari 2600 games. Build your game's logic with Blockly blocks, and behind the scenes VCSGM generates batari Basic source code (along with a bit of assembly), compiles it into a real Atari 2600 ROM and runs that ROM in a built-in Gopher2600 emulator preview.
 
