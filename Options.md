@@ -57,15 +57,15 @@ These are standing preferences for the app itself — unlike everything above, t
 
 **Dark Mode** — Dark theme. Combines with Subdued Palette below.
 
-**Dark Mode**
+**Dark Mode UI**
 <img alt="Desktop 2026-10-03 6-20-25 PM-254" src="https://github.com/user-attachments/assets/aaeb7de5-c2b3-4909-84e8-4d39c77f3e60" />
 
-**Dark Mode & Subdued Colors**
+**Dark Mode & Subdued Palette UI**
 <img alt="Desktop 2026-10-03 6-20-33 PM-536" src="https://github.com/user-attachments/assets/835450e5-a37d-4a9b-b319-0ef7dfe05e69" />
 
 **Subdued Palette** — Mutes colors throughout the app to half their normal saturation for a calmer, less colorful look.
 
-**Subdued Colors**
+**Subdued Palette UI**
 <img alt="Desktop 2026-10-03 6-20-30 PM-26" src="https://github.com/user-attachments/assets/72d27125-b335-4989-9654-6cca84decf52" />
 
 **Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does.
