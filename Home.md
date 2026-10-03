@@ -4,8 +4,7 @@
 
 VCS Game Maker is a no-code environment for building Atari 2600 games. Build your game's logic with [Blockly](https://www.blockly.com/) blocks, and behind the scenes VCSGM generates [batari Basic](https://github.com/batari-Basic/batari-Basic) source code (along with a bit of assembly), compiles it into a real Atari 2600 ROM and runs that ROM in a built-in [gopher2600](https://github.com/jetsetilly/gopher2600) emulator preview.
 
-<img alt="Desktop 2026-08-27 8-34-27 PM-35" src="images/2a32e13c-efa1-4429-b853-b45a97521397.png" />
-
+<img alt="Desktop 2026-10-03 5-07-51 PM-164" src="https://github.com/user-attachments/assets/7014cc3f-7b3e-4f12-892f-9b66f63b439a" />
 
 This wiki documents what each tab in the app does.
 ## Tabs
