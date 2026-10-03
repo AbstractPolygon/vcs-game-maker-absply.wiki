@@ -1,6 +1,6 @@
 The Background tab holds **background graphics** — playfields your game displays with the "Background set to" block.
 
-<img width="2859" height="1429" alt="Desktop 2026-10-03 5-09-54 PM-565" src="https://github.com/user-attachments/assets/512e367a-e79c-42f7-8eea-d2b0b8987d50" />
+<img alt="Desktop 2026-10-03 5-09-54 PM-565" src="https://github.com/user-attachments/assets/512e367a-e79c-42f7-8eea-d2b0b8987d50" />
 
 Click the **+** button in the bottom-right corner to add a new background graphic.
 
