@@ -6,15 +6,18 @@ The Sound tab defines named **sound effect presets** — reusable AUDC/AUDF/AUDV
 
 Two icons sit under the "Sound" title, same spot as the Project tab's Save/Open icons:
 
-- **Export bank** — saves every sound effect/instrument currently on this tab into a single `.json` "sound bank" file, for sharing a whole set of sounds between projects or keeping an external backup.
+- **Export bank** — saves every sound effect/instrument currently on this tab into a single `.vcsbnk` "sound bank" file, for sharing a whole set of sounds between projects or keeping an external backup.
 - **Import bank** — loads a previously exported sound bank file, then opens a picker listing every sound effect it contains (checked by default) so you can choose which ones to actually bring in. A sound effect you import whose name matches one already on this tab has its parameters replaced (its ID, and anything already referencing it - a "Play sound effect" block, a Music tab track - stay intact); a sound effect with no name match is added as a brand new card.
 
 ## DIM
-<img width="267" height="80" alt="image" src="images/4cbdae4c-e568-4659-b547-5ef92e3af2e9.png" />
+
+Sits in the toolbar to the right of the Stop/Play buttons.
 
 - **DIM** (switch) / **percentage slider** — when on, every sound effect (and every Music tab instrument note) plays at this percentage of its set volume, instead of its full volume. This is a device-wide app preference, not saved with the project - it stays as you left it across different projects on the same browser.
 
 ## List controls
+
+**Show** and **Columns** also sit in the toolbar, after DIM.
 <img width="281" height="135" alt="image" src="images/3a03b065-f9e0-409a-8fd5-91642bd4a09c.png" />
 
 - **Show** — filters the list to All, Instruments only, or plain Sounds only (see the instrument tag below). Purely a display filter for this tab - every preset can already be used both ways regardless of this tag.
@@ -30,7 +33,7 @@ Click the **+** button in the bottom-right corner to add a new sound. Each card 
 - **Instrument tag** (piano icon) — purely a tag for this tab's Show filter above; doesn't gate or change anything else.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
 - **Play** (**Space**) / **Stop** — preview this sound effect directly in the browser. Space re-triggers the preview from the start even if it's already playing. Requires a sound card to be selected first.
-- **Export to .JSON** (**Shift+E**) / **Import from .JSON** (**Shift+I**) — save or load a single sound effect preset as a standalone file. Same selection requirement as Play.
+- **Export** (**Shift+E**) / **Import** (**Shift+I**) — save or load a single sound effect preset as a standalone `.vcsbnk` file (older `.json` files still import). Same selection requirement as Play.
 
 Click the chevron in the top-left corner to collapse a sound effect down to just its name row. Drag the strip at the top of a card to reorder sound effects in the list.
 

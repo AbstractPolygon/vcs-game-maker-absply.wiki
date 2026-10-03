@@ -2,9 +2,18 @@
 
 The Music tab builds **songs**: a sequence of reusable **patterns**, each holding one or more **instrument tracks** of notes, played back using Sound tab presets as instruments.
 
+## Toolbar
+
+The toolbar above the song starts with two **song bank** icons (the same database icons as the Sound tab's sound bank):
+
+- **Export song bank** — saves every song in the project, plus the Sound tab instruments they use, into a single `.vcsmus` file.
+- **Import song bank** — loads a song bank file. A song whose name matches one already in the project has its contents replaced (it keeps its ID, so blocks pointing at it still work); every other song in the file is added as a new song. Instruments are matched by name, like importing a single song.
+
+After those come the single-song Export/Import, the playback controls, and the DIM controls.
+
 ## DIM
 
-Same DIM switch/percentage slider as the [Sound](Sound) tab - shared, project-wide setting (changing it here changes it on the Sound tab too). When on, every note plays at this percentage of its set volume instead of full volume.
+Sits in the toolbar to the right of the Play button. Same DIM switch/percentage slider as the [Sound](Sound) tab - shared, project-wide setting (changing it here changes it on the Sound tab too). When on, every note plays at this percentage of its set volume instead of full volume.
 
 ## Songs
 
@@ -12,7 +21,7 @@ Click the **+** button in the bottom-right corner to add a new song. Each card h
 
 - **Song name** / **Tempo (BPM)** — the song's name and default tempo.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
-- **Export to .JSON** / **Import from .JSON** — save or load a whole song as its file.
+- **Export** / **Import** — save or load a whole song as a `.vcsmus` file (older `.json` files still import).
 - **Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern automatically follows playback as the song moves through its sequence.
 - **Loop** — loops this song's preview playback until stopped.
 - **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — preview this song directly in the browser. A playing song keeps going if you switch to another tab - come back and press **Stop** to end it. Space toggles between the two depending on whether the song is currently playing.
@@ -39,7 +48,7 @@ The active pattern (picked via the Sequence chips, or the name field below) show
 - **Add pattern** / **Duplicate this pattern** — create a new empty pattern, or a copy of the current one.
 - **Length (steps)** — how many steps long the pattern is.
 - **Use pattern tempo** checkbox + **Tempo (BPM)** — override the song's tempo just for this pattern.
-- **Export to .JSON** (**Shift+E**) / **Import from .JSON** (**Shift+I**), **Loop**, **Stop** / **Play this pattern** (**Shift+Space** toggles between these two) — save/load just this one pattern as a standalone file, plus preview controls scoped to it.
+- **Export** (**Shift+E**) / **Import** (**Shift+I**) (a `.vcsmus` file; older `.json` files still import), **Loop**, **Stop** / **Play this pattern** (**Shift+Space** toggles between these two) — save/load just this one pattern as a standalone file, plus preview controls scoped to it.
 - **Delete this pattern** — only shown when the song has more than one pattern.
 
 Click the chevron in the top-left corner to collapse a pattern down to just its name/length/tempo row. Whether the Pattern Editor is open or collapsed is one setting for the whole tab - it stays as you left it when you pick a different pattern, or add or duplicate a pattern or song - and it starts collapsed each new browser session.

@@ -13,7 +13,7 @@ Every table has:
 - **Table name** — shown in the "Data table" dropdown wherever you read from it in your blocks.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the table's name or its position in the list. Use this with the "Data table ID" block (see below) when you want to choose which table to read from at runtime instead of picking a fixed one at edit time.
 - **Columns** — purely a display setting for this tab, controlling how many value fields are shown per row before wrapping to the next one. It doesn't affect your compiled game at all.
-- **Notes** — a free-text box between the name/columns row and the values, for reminders about the table (what each index means, which level it belongs to, and so on). Like Columns, it's only for you: it never reaches your compiled game or changes what the table does. Notes are included in the table's undo/redo history and are copied when you duplicate the table, but not by the copy/paste buttons (see below), which only carry the values, columns and value formats.
+- **Notes** — a free-text box between the name/columns row and the values, for reminders (what each index means, which level it belongs to, and so on). Click a value cell (it gets a blue outline) and the box shows and edits *that value's* note; with no cell selected it is the note for the whole table. To deselect a cell, click it again, or click anywhere else on the card. Like Columns, notes are only for you: they never reach your compiled game. They're included in the table's undo/redo history and are copied when you duplicate the table or copy/paste its contents.
 
 Click the chevron in the top-left corner to collapse a table down to just its name/columns row (the Notes and values are hidden until you expand it again), useful once you have several tables and want to see more of them at once. Drag the strip at the top of a card to reorder tables in the list.
 
@@ -29,24 +29,26 @@ Drag a value's index label to reorder it within its table.
 
 ### Value entry formats
 
-Click the icon button next to a value to cycle through how that one cell is entered and displayed. This only changes how you *type* the value — the underlying byte stored in the table is always the same plain 0-255 number either way. The formats are:
+Click the icon button next to a value to open a menu of every way that one cell can be entered and displayed. This only changes how you *type* the value — the underlying byte stored in the table is always the same plain 0-255 number either way. The formats are:
 
 1. **Decimal** (default) — a plain number field.
 2. **Binary** — an 8-digit 0/1 field.
 3. **Hex** — a 2-digit field.
 4. **Color** — a color swatch picker, for a value that's meant to be a TIA color byte.
-5. **Background** — a dropdown of every background in your project, storing whichever one you pick's ID.
-6. **Player 0 animation** — a dropdown of the Sprites tab's shared animation pool, storing the position Player 0's "Animation" block would use.
-7. **Player 1 animation** — the same shared animation pool, storing the position Player 1's "Animation" block would use.
+5. **Title screen** — a dropdown of every title screen in your project, storing whichever one you pick's ID.
+6. **Sprite animation** — a dropdown of the Sprites tab's shared animation pool, storing the position a Player's "Animation" block would use (both players share the same list).
+7. **Background** — a dropdown of every background in your project, storing whichever one you pick's ID.
 8. **Sound effect** — a dropdown of your Sound tab entries.
-9. **Music** — a dropdown of your Music tab's songs.
-10. **Text** — a dropdown of your Text tab's entries.
+9. **Song** — a dropdown of your Music tab's songs.
+10. **Text string** — a dropdown of your Text tab's entries.
 
 These dropdown formats are a convenience for building tables that reference other parts of your project (e.g. "which background to show at each level") without having to look up and type an ID by hand.
 
-## Card toolbar
+## Toolbar
 
-Each table card has a row of icon buttons:
+The toolbar under the tab's description acts on whichever table card is selected (click a card to select it). Its buttons are disabled while no card is selected. After the buttons, the **Columns** switch lays the table cards out in multiple columns when there's room, instead of one full-width column.
+
+The buttons are:
 
 - **Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, notes, values, and value formats). Each table keeps a separate undo/redo history from every other table.
 - **Duplicate this table** — creates a brand new table with a copy of this one's values, columns, value formats and notes.
