@@ -13,8 +13,9 @@ Every table has:
 - **Table name** — shown in the "Data table" dropdown wherever you read from it in your blocks.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the table's name or its position in the list. Use this with the "Data table ID" block (see below) when you want to choose which table to read from at runtime instead of picking a fixed one at edit time.
 - **Columns** — purely a display setting for this tab, controlling how many value fields are shown per row before wrapping to the next one. It doesn't affect your compiled game at all.
+- **Notes** — a free-text box between the name/columns row and the values, for reminders about the table (what each index means, which level it belongs to, and so on). Like Columns, it's only for you: it never reaches your compiled game or changes what the table does. Notes are included in the table's undo/redo history and are copied when you duplicate the table, but not by the copy/paste buttons (see below), which only carry the values, columns and value formats.
 
-Click the chevron in the top-left corner to collapse a table down to just its name/columns row, useful once you have several tables and want to see more of them at once. Drag the strip at the top of a card to reorder tables in the list.
+Click the chevron in the top-left corner to collapse a table down to just its name/columns row (the Notes and values are hidden until you expand it again), useful once you have several tables and want to see more of them at once. Drag the strip at the top of a card to reorder tables in the list.
 
 ## Values
 <img width="892" height="209" alt="image" src="images/0d6c2d7c-97eb-4a3e-9d2d-93db3960dd5b.png" />
@@ -47,8 +48,8 @@ These dropdown formats are a convenience for building tables that reference othe
 
 Each table card has a row of icon buttons:
 
-- **Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, values, and value formats). Each table keeps a separate undo/redo history from every other table.
-- **Duplicate this table** — creates a brand new table with a copy of this one's values/columns.
+- **Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, notes, values, and value formats). Each table keeps a separate undo/redo history from every other table.
+- **Duplicate this table** — creates a brand new table with a copy of this one's values, columns, value formats and notes.
 - **Copy this table's contents** — copies this table's values, columns, and value formats.
 - **Paste copied contents onto this table** — overwrites *this* table's values/columns/formats with whatever was last copied.
 - **Export to .CSV** — downloads this table's values as a single comma-separated row.
