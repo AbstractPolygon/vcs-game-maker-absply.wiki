@@ -15,7 +15,7 @@ Click the **+** button in the bottom-right corner to add a new song. Each card h
 - **Export to .JSON** / **Import from .JSON** — save or load a whole song as its file.
 - **Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern automatically follows playback as the song moves through its sequence.
 - **Loop** — loops this song's preview playback until stopped.
-- **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — preview this song directly in the browser. Space toggles between the two depending on whether the song is currently playing.
+- **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — preview this song directly in the browser. A playing song keeps going if you switch to another tab - come back and press **Stop** to end it. Space toggles between the two depending on whether the song is currently playing.
 - **Delete this song** — asks for confirmation. Only shown when there's more than one song.
 
 Click the chevron in the top-left corner to collapse a song down to just its name/tempo row. Drag the strip at the top of a card to reorder songs in the list.
@@ -42,7 +42,7 @@ The active pattern (picked via the Sequence chips, or the name field below) show
 - **Export to .JSON** (**Shift+E**) / **Import from .JSON** (**Shift+I**), **Loop**, **Stop** / **Play this pattern** (**Shift+Space** toggles between these two) — save/load just this one pattern as a standalone file, plus preview controls scoped to it.
 - **Delete this pattern** — only shown when the song has more than one pattern.
 
-Click the chevron in the top-left corner to collapse a pattern down to just its name/length/tempo row.
+Click the chevron in the top-left corner to collapse a pattern down to just its name/length/tempo row. Whether the Pattern Editor is open or collapsed is one setting for the whole tab - it stays as you left it when you pick a different pattern, or add or duplicate a pattern or song - and it starts collapsed each new browser session.
 
 ## Instruments
 

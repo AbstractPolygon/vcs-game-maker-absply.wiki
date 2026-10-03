@@ -55,7 +55,7 @@ These are standing preferences for the app itself — unlike everything above, t
 
 **Show detailed comments in generated code** — Adds a short explanatory comment next to each reserved variable and data table on the Generated tab, describing what it's for.
 
-**Dark Mode** — Dark theme. Combines with Subdued Palette below.
+**Dark Mode** — Dark theme. Combines with Subdued Palette below. Real colors (the emulator picture, pixel editors, color swatches, and the Music tab's sequence and instrument chips) are left as they are.
 
 **Subdued Palette** — Mutes colors throughout the app to half their normal saturation for a calmer, less colorful look.
 
