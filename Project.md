@@ -16,9 +16,9 @@ Six icon buttons sit in a toolbar at the top of the tab. The toolbar stays pinne
 
 **Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog. This clears the Actions tab's blocks, the Sprites tab's shared animation pool, backgrounds, and resets every Options tab setting back to its default. The emulator is cleared too: its screen goes blank and the previous project's ROM is forgotten (Save ROM and Test in Stella stay unavailable until you build the new project). Your Project Title/Developer/Version/Description fields below stay visible afterward so you can fill them in for the new project right away.
 
-**Project Settings** (gear icon) and **Example Projects** (folder with a star icon) — switch the tab between the two views; the one showing is highlighted, and the tab remembers which one you were on when you refresh the page. Example Projects is a grid of cards with a screenshot, the project's title, version and developer ("by ..."). While the app is checking for or downloading examples, the button shows a spinner and the section says "Downloading example projects (n of m)...".
+**Project Settings** (gear icon) — Shows the [Project Settings](#project-settings) section. The tab remembers which view you were on when you refresh the page.
 
-See [Example Projects](#example-projects) below for what the cards and popup do.
+**Example Projects** (folder with a star icon) — Shows the [Example Projects](#example-projects) section in place of Project Settings.
 
 > **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to file on your computer. In Firefox, Safari, every save downloads a new file instead, a limitations of those browsers. The same download/file-input fallback also kicks in on a Chromium browser if VCSGM is embedded in a cross-origin iframe (e.g. on a site that embeds the app), since Chrome disallows the file-picker APIs in that context.
 
