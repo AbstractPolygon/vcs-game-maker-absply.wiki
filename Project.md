@@ -42,4 +42,4 @@ The **Example Projects** button in the toolbar shows a grid of example projects:
 
 Click an example card to open view details about the example project. **Open example** loads it, **Close** dismisses the popup.
 
-The examples come from the `examples` folder of the project's GitHub repository. Once each time the app starts, it checks that folder: new or changed `.vcsgm` files are downloaded and stored in your browser (nothing goes to your Downloads folder), and files that were removed from the folder are deleted from your browser. The list works offline from the stored copies; the first start needs an internet connection.
+The examples come from the `examples` folder of VCS Game Maker's GitHub repository. Once each time the app starts, it checks that repo: new or changed `.vcsgm` files are downloaded and stored in your browser. The list works offline from the stored copies; the first start needs an internet connection.
