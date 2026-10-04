@@ -64,6 +64,31 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 - **Fire Missile 0/1 / Ball from X [x] Y [y] at angle [angle] default [dir] speed [n]** — launches the object and moves it automatically until off-screen.
 
+  The **angle** runs clockwise from Up. Plug in a number, a variable, or a "Joystick direction" block; a value outside the valid range (such as 255 from a centered joystick) uses the **default** direction instead. Ticking **16 directions** doubles the angle resolution (it also affects **Accelerate**'s direction in the same way). Angles you already picked are converted when you tick or untick it.
+
+  **8 directions** (the default): 0 Up, 1 Up-Right, 2 Right, 3 Down-Right, 4 Down, 5 Down-Left, 6 Left, 7 Up-Left.
+
+  **16 directions:** the even angles are the eight directions above, and each odd angle sits halfway between its neighbors. "Full" is the speed you set on the block, and "half" is half of it (never less than 1):
+
+  | Angle | Direction | Horizontal | Vertical |
+  |---|---|---|---|
+  | 0 | Up | none | full, up |
+  | 1 | Up (leaning right) | half, right | full, up |
+  | 2 | Up-Right | full, right | full, up |
+  | 3 | Right (leaning up) | full, right | half, up |
+  | 4 | Right | full, right | none |
+  | 5 | Right (leaning down) | full, right | half, down |
+  | 6 | Down-Right | full, right | full, down |
+  | 7 | Down (leaning right) | half, right | full, down |
+  | 8 | Down | none | full, down |
+  | 9 | Down (leaning left) | half, left | full, down |
+  | 10 | Down-Left | full, left | full, down |
+  | 11 | Left (leaning down) | full, left | half, down |
+  | 12 | Left | full, left | none |
+  | 13 | Left (leaning up) | full, left | half, up |
+  | 14 | Up-Left | full, left | full, up |
+  | 15 | Up (leaning left) | half, left | full, up |
+
 **Inertia (Player 0/1, Missile 0/1, Ball):**
 
 Velocity-based movement, independent of Fire - an object can use either or both (Bounce reflects whichever is active).
