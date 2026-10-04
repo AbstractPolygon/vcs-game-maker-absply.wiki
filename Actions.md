@@ -63,7 +63,6 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 **Missile 0/1 and Ball:**
 
 - **Fire Missile 0/1 / Ball from X [x] Y [y] at angle [angle] default [dir] speed [n]** — launches the object and moves it automatically until off-screen.
-- **Stop fired [object]** — stops a missile or ball that a Fire block launched, leaving it exactly where it is. Its height and visibility aren't touched (use **Missile set Height** to hide it), and a later Fire block launches it again. Does nothing to a player, or to an object no Fire block ever launched.
 
   The **angle** runs clockwise from Up. Plug in a number, a variable, or a "Joystick direction" block; a value outside the valid range (such as 255 from a centered joystick) uses the **default** direction instead. Ticking **16 directions** doubles the angle resolution (it also affects **Accelerate**'s direction in the same way). Angles you already picked are converted when you tick or untick it.
 
@@ -100,6 +99,10 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
   | 13 | Left (leaning up) |
   | 14 | Up-Left |
   | 15 | Up (leaning left) |
+
+  **Check playfield while moving** (checkbox on the Fire block): a fast missile can jump over a thin playfield pixel between one frame and the next and never touch it, so no collision is detected. With the box ticked the object moves one pixel at a time, checks the playfield after each pixel, and stops on the first lit pixel it reaches. It then overlaps that pixel, so your usual **Collided [object] and Playfield** check fires as normal. It costs a little extra time every frame while the object is moving, so leave it off for slow shots.
+
+- **Stop fired [object]** — stops a missile or ball that a Fire block launched, leaving it exactly where it is. Its height and visibility aren't touched (use **Missile set Height** to hide it), and a later Fire block launches it again. Does nothing to a player, or to an object no Fire block ever launched.
 
 **Inertia (Player 0/1, Missile 0/1, Ball):**
 
