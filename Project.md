@@ -12,15 +12,15 @@ Six icon buttons sit in a toolbar at the top of the tab. The toolbar stays pinne
 
 **Save As...** (floppy disk with pencil icon) — Always prompts you for a location, even if Save already has a file to write to. Whatever you pick here becomes the new file Save writes back to afterward.
 
-**Open Project** (folder icon) — Opens an existing `.vcsgm` project file, replacing everything currently loaded: the Actions tab's blocks, the Sprites tab's shared animation pool, backgrounds, and all Options tab settings. The emulator is cleared too (blank screen, the previous project's ROM forgotten) until you build the opened project.
+**Open Project** (folder icon) — Opens an existing `.vcsgm` project file.
 
-**Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog. This clears the Actions tab's blocks, the Sprites tab's shared animation pool, backgrounds, and resets every Options tab setting back to its default. The emulator is cleared too: its screen goes blank and the previous project's ROM is forgotten (Save ROM and Test in Stella stay unavailable until you build the new project). Your Project Title/Developer/Version/Description fields below stay visible afterward so you can fill them in for the new project right away.
+**Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog.
 
-**Project Settings** (gear icon) — Shows the [Project Settings](#project-settings) section. The tab remembers which view you were on when you refresh the page.
+**Project Settings** (gear icon) — Shows the [Project Settings](#project-settings) section.
 
-**Example Projects** (folder with a star icon) — Shows the [Example Projects](#example-projects) section in place of Project Settings.
+**Example Projects** (folder with a star icon) — Shows the available [Example Projects](#example-projects).
 
-> **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to file on your computer. In Firefox, Safari, every save downloads a new file instead, a limitations of those browsers. The same download/file-input fallback also kicks in on a Chromium browser if VCSGM is embedded in a cross-origin iframe (e.g. on a site that embeds the app), since Chrome disallows the file-picker APIs in that context.
+> **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to file on your computer. In Firefox, Safari, every save downloads a new file instead, a limitations of those browsers. The same download/file-input fallback also kicks in on a Chromium browser if VCSGM is embedded in a cross-origin iframe (e.g. on a site that embeds the app).
 
 ## Project Settings
 
@@ -40,6 +40,6 @@ Fill in the details about you and your game. These are saved as part of the proj
 
 The **Example Projects** button in the toolbar shows a grid of example projects: each card has a screenshot, the project's title, version and developer.
 
-Click an example card to open a popup with all of that project's settings (title, developer, version, website, email and description). **Open example** loads it like **Open Project** does, replacing everything currently loaded; it isn't tied to a file, so **Save** asks where to save it. **Close** dismisses the popup.
+Click an example card to open view details about the example project. **Open example** loads it, **Close** dismisses the popup.
 
 The examples come from the `examples` folder of the project's GitHub repository. Once each time the app starts, it checks that folder: new or changed `.vcsgm` files are downloaded and stored in your browser (nothing goes to your Downloads folder), and files that were removed from the folder are deleted from your browser. The list works offline from the stored copies; the first start needs an internet connection.
