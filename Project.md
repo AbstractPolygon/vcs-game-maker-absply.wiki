@@ -1,4 +1,4 @@
-The Project tab is where you save, load, and start projects, and where you fill in your game's title, version, and description.
+The Project tab is where you save, load, and start projects, browse example projects, and fill in your game's title, version, and description.
 
 <img alt="Desktop 2026-09-26 9-23-05 PM-169" src="https://github.com/user-attachments/assets/698e2375-aa38-4be9-9623-cede71fc553b" />
 
@@ -18,9 +18,7 @@ Six icon buttons sit in a toolbar at the top of the tab. The toolbar stays pinne
 
 **Project Settings** (gear icon) and **Example Projects** (folder with a star icon) — switch the tab between the two views; the one showing is highlighted, and the tab remembers which one you were on when you refresh the page. Example Projects is a grid of cards with a screenshot, the project's title, version and developer ("by ..."). While the app is checking for or downloading examples, the button shows a spinner and the section says "Downloading example projects (n of m)...".
 
-Click an example card to open a popup with all of that project's settings (title, developer, version, website, email and description). **Open example** loads it like **Open Project** does, replacing everything currently loaded; it isn't tied to a file, so **Save** asks where to save it. **Close** dismisses the popup.
-
-The examples come from the `examples` folder of the project's GitHub repository. Once each time the app starts, it checks that folder: new or changed `.vcsgm` files are downloaded and stored in your browser (nothing goes to your Downloads folder), and files that were removed from the folder are deleted from your browser. The list works offline from the stored copies; the first start needs an internet connection.
+See [Example Projects](#example-projects) below for what the cards and popup do.
 
 > **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to file on your computer. In Firefox, Safari, every save downloads a new file instead, a limitations of those browsers. The same download/file-input fallback also kicks in on a Chromium browser if VCSGM is embedded in a cross-origin iframe (e.g. on a site that embeds the app), since Chrome disallows the file-picker APIs in that context.
 
@@ -37,3 +35,11 @@ Fill in the details about you and your game. These are saved as part of the proj
 - **Website** — A link for your game, if you have one.
 - **Email** — A contact address for your game, if you'd like one attached.
 - **Project Description** — Free-form notes about your game.
+
+## Example Projects
+
+The **Example Projects** button in the toolbar shows a grid of example projects: each card has a screenshot, the project's title, version and developer.
+
+Click an example card to open a popup with all of that project's settings (title, developer, version, website, email and description). **Open example** loads it like **Open Project** does, replacing everything currently loaded; it isn't tied to a file, so **Save** asks where to save it. **Close** dismisses the popup.
+
+The examples come from the `examples` folder of the project's GitHub repository. Once each time the app starts, it checks that folder: new or changed `.vcsgm` files are downloaded and stored in your browser (nothing goes to your Downloads folder), and files that were removed from the folder are deleted from your browser. The list works offline from the stored copies; the first start needs an internet connection.
