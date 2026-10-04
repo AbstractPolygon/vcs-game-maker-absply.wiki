@@ -10,7 +10,7 @@ Click the **+** button in the bottom-right corner to add a new table.
 
 Every table has:
 
-- **Table name** — shown in the "Data table" dropdown wherever you read from it in your blocks.
+- **Table name** — shown in the "Data table" dropdown wherever you read from it in your blocks. A table that no block reads is left out of the ROM entirely, so unused tables cost nothing.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the table's name or its position in the list. Use this with the "Data table ID" block (see below) when you want to choose which table to read from at runtime instead of picking a fixed one at edit time.
 - **Columns** — purely a display setting for this tab, controlling how many value fields are shown per row before wrapping to the next one. It doesn't affect your compiled game at all.
 - **Notes** — a free-text box between the name/columns row and the values, for reminders (what each index means, which level it belongs to, and so on). Click a value cell (it gets a blue outline) and the box shows and edits *that value's* note; with no cell selected it is the note for the whole table. To deselect a cell, click it again, or click anywhere else on the card. Like Columns, notes are only for you: they never reach your compiled game. They're included in the table's undo/redo history and are copied when you duplicate the table or copy/paste its contents.

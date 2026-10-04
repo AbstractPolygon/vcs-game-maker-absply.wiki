@@ -42,7 +42,7 @@ Click the chevron in the top-left corner to collapse a sound effect down to just
 - **Sound type** — one of the Atari's 11 distinct AUDC waveforms.
 - **Frequency** — the AUDF value. For sound types with tunable, in-tune notes, this is a dropdown limited to the values that actually play a clean pitch (the same set the Music tab's piano roll allows); other types get a free 0-31 number field.
 - **Volume** — the AUDV value, 0-15.
-- **Duration** — how many frames the sound plays for.
+- **Duration** — how many frames the sound plays for. With **Envelope** on, Duration is always set to the envelope's full length (Attack + Decay + Sustain + Release) and the field is locked, so the sound is never cut off and never has silence on the end.
 
 ### Arpeggio
 <img width="317" height="43" alt="image" src="images/581239a6-dd25-4579-b147-c2291cfe00e3.png" />

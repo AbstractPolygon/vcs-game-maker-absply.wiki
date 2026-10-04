@@ -5,6 +5,7 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 ## Search
 
 - **Search** (the first category in the toolbox) — a search field for the block library. Type part of a block's name and the matching blocks appear in the flyout, ready to drag onto the workspace. **Ctrl+B** jumps straight to it.
+- **Copy and paste** — **Ctrl+C** / **Ctrl+X** / **Ctrl+V** (**Cmd** on Mac) copy, cut and paste the selected blocks. They also go on the system clipboard, so blocks copied in one browser window can be pasted into another, even when the two windows don't share storage (a different browser or profile, or the desktop app next to the web app). Pasting uses the browser's paste event, so you are never asked for clipboard permission.
 - **Search the workspace** — **Ctrl+F** (**Cmd+F** on Mac) opens a search box that finds and highlights blocks already placed on your workspace. **Escape** or the close button closes it.
 
 ## Logic
@@ -62,7 +63,9 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 **Missile 0/1 and Ball:**
 
-- **Fire Missile 0/1 / Ball from X [x] Y [y] at angle [angle] default [dir] speed [n]** — launches the object and moves it automatically until off-screen.
+- **Fire [Missile 0 / Missile 1 / Ball] from X [x] Y [y] at angle [angle] default [dir] speed [n]** — launches the object and moves it automatically until off-screen. One block covers all three objects through its dropdown (the block turns orange for the Ball).
+
+  **Speed** is a number input, in pixels per frame from 0 to 7: plug in a number block, a variable or any expression. 0 stands still, and anything above 7 is held at 7. A new block comes with a 1 already plugged in. **Throttle movement** (with "every X frames") paces the movement to that rate.
 
   The **angle** runs clockwise from Up. Plug in a number, a variable, or a "Joystick direction" block; a value outside the valid range (such as 255 from a centered joystick) uses the **default** direction instead. Ticking **16 directions** doubles the angle resolution (it also affects **Accelerate**'s direction in the same way). Angles you already picked are converted when you tick or untick it.
 
@@ -102,6 +105,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
   **Check playfield while moving** (checkbox on the Fire block): a fast missile can jump over a thin playfield pixel between one frame and the next and never touch it, so no collision is detected. With the box ticked the object moves one pixel at a time, checks the playfield after each pixel, and stops on the first lit pixel it reaches. It then overlaps that pixel, so your usual **Collided [object] and Playfield** check fires as normal. It costs a little extra time every frame while the object is moving, so leave it off for slow shots.
 
+- **Fire angle of [Missile 0 / Missile 1 / Ball]** — the direction an object that a Fire block launched is travelling in (the same numbers as the Fire block's angle). It changes when **Bounce** turns the object around.
 - **Stop fired [object]** — stops a missile or ball that a Fire block launched, leaving it exactly where it is. Its height and visibility aren't touched (use **Missile set Height** to hide it), and a later Fire block launches it again. Does nothing to a player, or to an object no Fire block ever launched.
 
 **Inertia (Player 0/1, Missile 0/1, Ball):**
@@ -114,7 +118,13 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 
 **Shared across all five:**
 
-- **Bounce [object]** — reflects the object off whatever it just collided with, guessing wall orientation the way Combat (1977) does. Call every frame the collision persists, not just once.
+- **Bounce [object] [ ] off screen edges [ ] set angle manually [n]** — reflects the object off whatever it just collided with. Call it every frame the collision persists, not just once.
+
+  Straight up, down, left or right movement flips just that direction. At an angle, the block looks at the playfield pixels beside and above or below the object to tell a vertical wall, a horizontal wall and a corner apart. It works for all 8 and 16 directions. If the object is still stuck a few frames later it turns back around instead. All of this needs one variable per object.
+
+  **Off screen edges**: no collision is needed. Put the block where it runs every frame (for example a Gameplay update event) and the object bounces the moment it goes past the left, right, top or bottom edge of the screen, and a fired missile or ball keeps moving instead of stopping off-screen. The bottom edge follows the playfield height.
+
+  **Set angle manually**: tick it to show a number input (0-7, or 0-15 when the Fire block uses 16 directions, clockwise from Up). A fired missile or ball then leaves the surface at that angle instead of the automatic reflection. It applies to collision bounces only, not to "off screen edges". Untick it and the reflection is automatic again.
 - **Seek [Player 0/1 / Missile 0/1 / Ball] to X [x] Y [y] at speed [n]** — moves the object toward a target at up to "speed" px/frame per axis, stopping on arrival. "Throttle movement" (with "every X frames") paces the movement to that rate.
 - **[object] arrived at its seek target** — true from arrival until a new Seek target is given.
 
@@ -161,9 +171,17 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Background playfield height (rows)** — the playfield's row count (Superchip pfres if enabled, otherwise 11).
 - **Convert playfield [X/Y] [n] to [single-wide sprite/double/quad-wide sprite]** — converts a playfield column/row to the matching sprite coordinate.
 - **Convert [single-wide sprite/double/quad-wide sprite] [X/Y] [n] to playfield** — converts a sprite coordinate to the matching playfield column/row.
-- **Find playfield pixel [Player 0/1, Missile 0/1, Ball] collided with, moving in direction [n]** — works out exactly which playfield pixel a sprite just hit. Put it right after a "Collided [object] and Playfield" check, then read the result with **Playfield collision column** (0-31) and **Playfield collision row**. The direction is the way the sprite is travelling, 0-7 clockwise from Up (0 Up, 1 Up-Right, 2 Right, 3 Down-Right, 4 Down, 5 Down-Left, 6 Left, 7 Up-Left): the same numbers as the Fire block's angle and the joystick direction, so you can plug either in. 255 (or any other value) means no direction. A sprite's position doesn't always land exactly on a pixel, so the direction picks which neighboring pixel to use: straight directions take the pixel ahead of the sprite, and diagonals check the column, then the row, then both. Combine it with **Background [Set/Clear/Flip] pixel** to, for example, shoot holes in a wall (see the Shoot the Wall example on the Project tab). Projects made before this version may contain an older "moving right / moving down" version of the block; it still works, but takes two true/false inputs (moving right, moving down) instead of one direction, and the new block replaces it in the toolbox.
+- **Find playfield pixel [Player 0/1, Missile 0/1, Ball] collided with, moving in direction [n]** — works out exactly which playfield pixel a sprite just hit. Put it right after a "Collided [object] and Playfield" check, then read the result with **Playfield collision column** (0-31) and **Playfield collision row**.
+
+  The direction is the way the sprite is travelling: 0-7 clockwise from Up (0 Up, 1 Up-Right, 2 Right, 3 Down-Right, 4 Down, 5 Down-Left, 6 Left, 7 Up-Left), the same numbers as the Fire block's angle and the joystick direction. When the direction is a **Fire angle** block for a Fire block set to 16 directions, it reads the full 0-15 range. 255 (or any other value) means no direction.
+
+  A sprite's position doesn't always land exactly on a pixel, and a missile or ball can be wider than one pixel and taller than one row unit. So the block tries these cells in order and keeps the first lit one: the cells the sprite touches, the cells directly above or below it, the cells beside it in the direction it is moving, and last the diagonal one. A pixel directly above, beside or a little below a sprite moving at an angle is found without needing anything else lit around it.
+
+  If the direction is a Fire angle and **Bounce** has just turned the object around, the block uses the direction from before the bounce, so the pixel that was hit is still found. Combine it with **Background [Set/Clear/Flip] pixel** to, for example, shoot holes in a wall (see the Shoot the Wall example on the Project tab). Projects made before this version may contain an older "moving right / moving down" version of the block; it still works, but takes two true/false inputs instead of one direction, and the new block replaces it in the toolbox.
 - **Playfield collision column** / **Playfield collision row** — the pixel found by the last "Find playfield pixel" block that ran. Only meaningful right after it runs in the same frame.
 - **Background clear all pixels** — turns off every playfield pixel at once.
+- **Background rainbow colors, offset [n]** — gives every playfield row a different color, reading raw ROM bytes the same way the player rainbow colors block does. Leave the offset unplugged (or plug in the frame counter) for an automatically shimmering pattern, or plug in a number or variable to hold or scroll the pattern yourself. It needs **Playfield row colors** turned on in Options; without it the block does nothing.
+- **Stop background rainbow colors** — stops it and puts the playfield rows back to the row colors of the background that is loaded (the colors set for it on the Background tab). The playfield pixels are left alone.
 - **Background scroll [direction]** — scrolls the background left, right, up, down, or up/down by 2 pixels. Up/down can scroll through a background taller than the screen (set its height on the Background tab); "Stop at edge" stops on the first/last row, otherwise it wraps around.
 - **Set background scroll to row [n]** — starts or jumps the scroll at row n of a background taller than the screen (0 = top, clamped to the last scrollable row).
 - **When background scroll reaches the [Top/Bottom]** — runs its blocks once each time Up/Down scrolling lands on the top or bottom row.
