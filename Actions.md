@@ -165,6 +165,7 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **When [Background/Playfield] color has finished fading** — runs once when a matching fade reaches its target.
 - **Is [Background/Playfield] color fade active?** — true while a fade is in progress.
 - **Background get pixel at X [x] and Y [y]** — reads a single playfield pixel (if-statement only).
+- **Background area from X [x1] Y [y1] to X [x2] Y [y2] is clear** — true when every playfield pixel in the rectangle between the two corners is off, for example to see whether all the bricks in a block have been cleared. X is the column (0-31) and Y the row, the same numbers as **Background get pixel**. The corners can be given in either order, and any part of the rectangle outside the playfield is ignored. It reads the pixels one by one (and stops at the first lit one), so a big area takes a while: use it now and then, such as when a brick is cleared, not on every frame. It uses one variable and can't be used inside a custom function.
 - **Background [Set/Clear/Flip] pixel at X [x] and Y [y]** — changes a single playfield pixel.
 - **Background [Set/Clear/Flip] [Horizontally/Vertically] [n] pixels at X [x] and Y [y]** — draws a horizontal or vertical line of pixels.
 - **Background [Set/Clear/Flip] line from X [x1] Y [y1] to X [x2] Y [y2]** — draws a straight line at any angle between two points.

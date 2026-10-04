@@ -7,7 +7,7 @@ Click the **+** button in the bottom-right corner to add a new background graphi
 ## Toolbar
 
 - **XY toggle** (**Shift+'**) — shows/hides X,Y coordinate labels on the grid overlay. Only available while the pixel grid itself is on.
-- **Quick color palette** — only shown when per-row playfield colors are enabled (see below); pick a color here to paint with it directly in a background's row-color strip.
+- **Quick color palette** — only shown when per-row playfield colors are enabled (see below); pick a color here to paint with it directly in a background's row-color strip. The palette is saved with the project and comes back when you open it (a new project starts with an empty one).
 - See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
 
 ## Each background
@@ -30,6 +30,8 @@ If the Options tab's "per-row playfield colors" (pfcolors) setting is enabled, e
 
 ## Using backgrounds from your blocks
 
+A background that no block ever switches to is left out of the ROM, so unused ones cost nothing. The first background always stays, because the game starts on it. Every background stays when one is picked from a variable or another calculated value, since any of them could be chosen. A **Background** block inside a disabled event or block doesn't count as a use.
+
 On the Actions tab, the Background category has blocks for:
 
 - **Background** / **Background set to [name]** — read or select which background is currently shown, picked from a dropdown of names.
@@ -38,6 +40,7 @@ On the Actions tab, the Background category has blocks for:
 - **When [Background/Playfield] color has finished fading** — runs the connected blocks once, the moment a matching fade reaches its target color.
 - **Is [Background/Playfield] color fade active?** — true from the moment a matching fade triggers until it reaches its target, false otherwise.
 - **Background get pixel at X [x] and Y [y]** — reads a single playfield pixel (usable in an "if" statement).
+- **Background area from X [x1] Y [y1] to X [x2] Y [y2] is clear** — true when every playfield pixel in the rectangle between the two corners is off, for example to see whether all the bricks in a block have been cleared. X is the column (0-31) and Y the row, the same numbers as **Background get pixel**. The corners can be given in either order, and any part of the rectangle outside the playfield is ignored. It reads the pixels one by one (and stops at the first lit one), so a big area takes a while: use it now and then, such as when a brick is cleared, not on every frame. It uses one variable and can't be used inside a custom function.
 - **Background [Set/Clear/Flip] pixel at X [x] and Y [y]** — changes a single playfield pixel.
 - **Background [Set/Clear/Flip] [Horizontally/Vertically] [n] pixels at X [x] and Y [y]** — draws a horizontal or vertical line of pixels.
 - **Background [Set/Clear/Flip] line from X [x1] Y [y1] to X [x2] Y [y2]** — draws a straight line of any angle between two playfield points, unlike the Horizontally/Vertically line block above, which only draws straight up/down or left/right.
