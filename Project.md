@@ -4,7 +4,7 @@ The Project tab is where you save, load, and start projects, and where you fill 
 
 ## Actions
 
-Five icon buttons sit in a toolbar at the top of the tab. The toolbar stays pinned to the top of the window as the tab scrolls:
+Six icon buttons sit in a toolbar at the top of the tab. The toolbar stays pinned to the top of the window as the tab scrolls:
 
 <img width="115" height="31" alt="image" src="https://github.com/user-attachments/assets/26c1503d-e354-4edc-ae29-45bd76e120c9" />
 
@@ -16,7 +16,7 @@ Five icon buttons sit in a toolbar at the top of the tab. The toolbar stays pinn
 
 **Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog. This clears the Actions tab's blocks, the Sprites tab's shared animation pool, backgrounds, and resets every Options tab setting back to its default. The emulator is cleared too: its screen goes blank and the previous project's ROM is forgotten (Save ROM and Test in Stella stay unavailable until you build the new project). Your Project Title/Developer/Version/Description fields below stay visible afterward so you can fill them in for the new project right away.
 
-**Example Projects** (folder with a star icon) — Replaces the Project Settings section with the Example Projects section, a grid of cards with a screenshot, the project's title, version and developer. Click the button again to go back to Project Settings. While the app is checking for or downloading examples, the button shows a spinner and the section says "Downloading example projects (n of m)...".
+**Project Settings** (gear icon) and **Example Projects** (folder with a star icon) — switch the tab between the two views; the one showing is highlighted, and the tab remembers which one you were on when you refresh the page. Example Projects is a grid of cards with a screenshot, the project's title, version and developer ("by ..."). While the app is checking for or downloading examples, the button shows a spinner and the section says "Downloading example projects (n of m)...".
 
 Click an example card to open a popup with all of that project's settings (title, developer, version, website, email and description). **Open example** loads it like **Open Project** does, replacing everything currently loaded; it isn't tied to a file, so **Save** asks where to save it. **Close** dismisses the popup.
 

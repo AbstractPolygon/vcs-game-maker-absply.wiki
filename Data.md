@@ -51,11 +51,11 @@ The toolbar under the tab's description acts on whichever table card is selected
 The buttons are:
 
 - **Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, notes, values, and value formats). Each table keeps a separate undo/redo history from every other table.
+- **Export to .CSV** — downloads this table's values as a single comma-separated row.
+- **Import from .CSV** — replaces this table's values with numbers read from a CSV file (comma or whitespace separated). A cell that isn't a valid number becomes 0 rather than stopping the import.
 - **Duplicate this table** — creates a brand new table with a copy of this one's values, columns, value formats and notes.
 - **Copy this table's contents** — copies this table's values, columns, and value formats.
 - **Paste copied contents onto this table** — overwrites *this* table's values/columns/formats with whatever was last copied.
-- **Export to .CSV** — downloads this table's values as a single comma-separated row.
-- **Import from .CSV** — replaces this table's values with numbers read from a CSV file (comma or whitespace separated). A cell that isn't a valid number becomes 0 rather than stopping the import.
 - **Delete this table** — asks for confirmation, then removes the table. Only shown when there's more than one table in the project (you can't delete your last remaining table).
 
 ## Using data tables from your blocks

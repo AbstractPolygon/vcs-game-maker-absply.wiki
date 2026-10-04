@@ -2,6 +2,11 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 
 <img alt="Desktop 2026-10-03 5-07-51 PM-164" src="https://github.com/user-attachments/assets/0f9e535b-a593-4358-a92f-95cc83e69951" />
 
+## Finding blocks
+
+- **Search** (the first category in the toolbox) — a search field for the block library. Type part of a block's name and the matching blocks appear in the flyout, ready to drag onto the workspace. **Ctrl+B** jumps straight to it.
+- **Search the workspace** — **Ctrl+F** (**Cmd+F** on Mac) opens a search box that finds and highlights blocks already placed on your workspace. **Escape** or the close button closes it.
+
 ## Logic
 
 - **if / if-else** — standard conditional branching.

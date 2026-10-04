@@ -40,6 +40,8 @@ Changing one frame's height via the [Graphic Editor Toolbar](Graphic-Editor-Tool
 
 If the Options tab's "Enable per-row Player 0/1 sprite colors" setting is turned on for *either* player, each frame gets its color strip alongside the pixel grid - one color per row, instead of a single flat sprite color. This is still two independent, per-hardware-player toggles (Player 0's costs missile0 + paddle input; Player 1's costs missile1) - turning on either one is enough to show the color-strip editing UI here, since the underlying frame data (and its `rowColors`) is shared between whichever player happens to be playing that animation. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. Turning both options off doesn't delete any colors already picked - they're kept in case one is turned back on later. **Clear** resets both the pixels and the row colors back to their defaults.
 
+Both players start on the first animation in the list (animation 0) when the game boots.
+
 ## Using a player from your blocks
 
 On the Actions tab, in the Sprites category, each block below is a single combined type with a Player 0/Player 1 dropdown (rather than a separate block per player) - it recolors to match whichever one is picked (red for Player 0, blue for Player 1):
