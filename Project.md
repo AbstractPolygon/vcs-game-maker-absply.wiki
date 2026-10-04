@@ -6,7 +6,7 @@ The Project tab is where you save, load, and start projects, browse example proj
 
 Six icon buttons sit in a toolbar at the top of the tab. The toolbar stays pinned to the top of the window as the tab scrolls:
 
-<img width="115" height="31" alt="image" src="https://github.com/user-attachments/assets/26c1503d-e354-4edc-ae29-45bd76e120c9" />
+<img width="143" height="28" alt="image" src="https://github.com/user-attachments/assets/8d185957-ad28-4a65-b367-686559211498" />
 
 **Save** (floppy disk icon) — Writes your project back to whatever file it was last saved to or opened from, with no prompt. Each saved project also includes a screenshot of the emulator (the same picture the camera button saves), taken while a ROM is running; it's how the project appears on an example card. The very first time you click Save in a session (or if the browser you're using can't remember a file at all — see below), there's nothing to write back to yet, so it falls through to the same picker **Save As...** uses. Every save after that goes straight back to the same file silently.
 
