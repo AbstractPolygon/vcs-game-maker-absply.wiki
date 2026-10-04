@@ -42,6 +42,7 @@ On the Actions tab, the Background category has blocks for:
 - **Background [Set/Clear/Flip] [Horizontally/Vertically] [n] pixels at X [x] and Y [y]** — draws a horizontal or vertical line of pixels.
 - **Background [Set/Clear/Flip] line from X [x1] Y [y1] to X [x2] Y [y2]** — draws a straight line of any angle between two playfield points, unlike the Horizontally/Vertically line block above, which only draws straight up/down or left/right.
 - **Convert playfield [X/Y] [n] to [single-wide sprite/double/quad-wide sprite]** / **Convert [single-wide sprite/double/quad-wide sprite] [X/Y] [n] to playfield** — converts between a playfield pixel column (0-31) or row and the matching Player/Missile/Ball X or Y coordinate, and back.
+- **Find playfield pixel [sprite] collided with, moving in direction [n]** / **Playfield collision column** / **Playfield collision row** — finds the exact playfield pixel a Player, Missile or Ball just collided with, so you can read or change it (for example clear it to break a wall). See the [Actions page](Actions) for how the direction value works.
 - **Background clear all pixels** — turns off every playfield pixel at once.
 - **Background playfield height (rows)** — reads the playfield's current vertical resolution (11 by default, or the Superchip pfres setting).
 - **Background scroll [direction]** — scrolls the whole playfield left, right, up, down, or up/down by 2 pixels at once.
