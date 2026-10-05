@@ -26,7 +26,13 @@ Each animation holds one or more frames, each 8 pixels wide:
 - **Copy this frame's row colors only** / **Paste copied row colors only** — (only shown with per-row sprite colors enabled) copies just the color strip, leaving the pixel image alone.
 - **Delete this frame** — only shown when the animation has more than one frame.
 
-Click **Add animation frame** (the **+** at the end of the frame list) to append a new frame, prefilled with a copy of the previous frame's graphic.
+### Previewing an animation
+
+The **Play** button on an animation card (left of the delete button, like on Title screen cards) builds a small throwaway ROM and plays it in the emulator: Player 0 plays that animation on a black screen, centered, with no playfield and no score, and the animation's name is shown on the first line of the Text Minikernel (centered up to 12 characters, scrolling when longer). The sprite is white unless the animation has row colors, which show even if per-row sprite colors is off in Options. Your real ROM, its up-to-date status and the Generated tab are not touched.
+
+Click **Add animation frame** (the **+** at the end of the frame list) to add a new frame. If a frame in that animation is selected, the new frame is a copy of it (pixels, row colors and duration) placed right after it; with none selected it is a copy of the last frame, added at the end.
+
+To rearrange frames, drag the grab strip across the top of a frame (above its Duration field) onto another frame. A bar on the left or right of the frame you drag over shows where it will land.
 
 **Import animation frames** (the image-stack icon, top-right of an animation card) picks several image files at once and imports each as a new frame, one image per frame. Files with a number in their name (e.g. `walk1.png`, `walk2.png`) are ordered by that number; otherwise they're used in whatever order they were selected in. A "Replace existing frames" switch in the popover controls whether the imported frames land alongside the animation's current frames or replace them outright.
 

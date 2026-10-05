@@ -24,6 +24,8 @@ Click the chevron in the top-left corner to collapse a background card. Drag the
 - **Copy this background's row colors only** / **Paste copied row colors only** — (only shown with per-row playfield colors enabled) copies just the color strip, leaving the pixel image alone.
 - **Delete this background** — asks for confirmation, then removes it. Only shown when there's more than one background in the project.
 
+The **Play** button on a background card (left of the delete button) builds a small throwaway ROM that shows just that background in the emulator, with both players hidden and the background's name on the first line of the Text Minikernel (centered up to 12 characters, scrolling when longer). Your real ROM and its up-to-date status are not touched. A background taller than the screen shows its top screen.
+
 ## Per-row playfield colors
 
 If the Options tab's "per-row playfield colors" (pfcolors) setting is enabled, each background gets its color strip alongside the pixel grid, one color per row. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. Turning this option off doesn't delete any colors already picked, they're kept in case pfcolors is turned back on later. **Clear** resets both the pixels and the row colors back to their defaults.
