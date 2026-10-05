@@ -16,7 +16,7 @@ Click the **+** button in the bottom-right corner to add a new background graphi
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
 - The pixel grid itself — 32 pixels wide, and as many rows tall as the playfield's current resolution (11 rows by default, or the Options tab's Superchip RAM "pfres" setting if that's enabled).
 
-Click the chevron in the top-left corner to collapse a background card. Drag the strip at the top of a card to reorder backgrounds in the list.
+Click the chevron in the top-left corner to collapse a background card. Drag the strip at the top of a card to reorder backgrounds in the list. After a reorder the backgrounds are renumbered 1, 2, 3... by their new position, and everything that referred to one by its ID is updated to the new ID: **Background** select blocks, the **Background** value block, a plain number plugged straight into **Background set to**, and Data table cells set to the Background format. A background number held in a variable or worked out by a calculation can't be followed, so check blocks that use one.
 
 ### Card toolbar
 
@@ -24,7 +24,7 @@ Click the chevron in the top-left corner to collapse a background card. Drag the
 - **Copy this background's row colors only** / **Paste copied row colors only** — (only shown with per-row playfield colors enabled) copies just the color strip, leaving the pixel image alone.
 - **Delete this background** — asks for confirmation, then removes it. Only shown when there's more than one background in the project.
 
-The **Play** button on a background card (left of the delete button) builds a small throwaway ROM that shows just that background in the emulator, with both players hidden and the background's name on the first line of the Text Minikernel (centered up to 12 characters, scrolling when longer). Your real ROM and its up-to-date status are not touched. A background taller than the screen shows its top screen.
+The **Play** button on a background card (left of the delete button) previews just that background in the emulator, without building or changing your real ROM. The background's name is shown on the first line of the Text Minikernel.
 
 ## Per-row playfield colors
 

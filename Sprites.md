@@ -21,14 +21,14 @@ Click the chevron in the top-left corner to collapse an animation down to just i
 Each animation holds one or more frames, each 8 pixels wide:
 
 - **Duration** — how many game frames this pose is shown before advancing to the next one in the animation.
-- The pixel grid itself, resizable in height via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool.
+- The pixel grid itself, resizable in height (up to 128 rows) via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool. The screen only shows about 96 rows, so a taller sprite can't be seen in full.
 - **Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data and, if per-row sprite colors are on, the row colors too.
 - **Copy this frame's row colors only** / **Paste copied row colors only** — (only shown with per-row sprite colors enabled) copies just the color strip, leaving the pixel image alone.
 - **Delete this frame** — only shown when the animation has more than one frame.
 
 ### Previewing an animation
 
-The **Play** button on an animation card (left of the delete button, like on Title screen cards) builds a small throwaway ROM and plays it in the emulator: Player 0 plays that animation on a black screen, centered, with no playfield and no score, and the animation's name is shown on the first line of the Text Minikernel (centered up to 12 characters, scrolling when longer). The sprite is white unless the animation has row colors, which show even if per-row sprite colors is off in Options. Your real ROM, its up-to-date status and the Generated tab are not touched.
+The **Play** button on an animation card (left of the delete button, like on Title screen cards) previews that animation in the emulator without building or changing your real ROM. The animation's name is shown on the first line of the Text Minikernel.
 
 Click **Add animation frame** (the **+** at the end of the frame list) to add a new frame. If a frame in that animation is selected, the new frame is a copy of it (pixels, row colors and duration) placed right after it; with none selected it is a copy of the last frame, added at the end.
 

@@ -37,7 +37,7 @@ Click the icon button next to a value to open a menu of every way that one cell 
 4. **Color** — a color swatch picker, for a value that's meant to be a TIA color byte.
 5. **Title screen** — a dropdown of every title screen in your project, storing whichever one you pick's ID.
 6. **Sprite animation** — a dropdown of the Sprites tab's shared animation pool, storing the position a Player's "Animation" block would use (both players share the same list).
-7. **Background** — a dropdown of every background in your project, storing whichever one you pick's ID.
+7. **Background** — a dropdown of every background in your project, storing whichever one you pick's ID. If you reorder the backgrounds, these cells are updated to the new IDs automatically.
 8. **Sound effect** — a dropdown of your Sound tab entries.
 9. **Song** — a dropdown of your Music tab's songs.
 10. **Text string** — a dropdown of your Text tab's entries.

@@ -20,7 +20,7 @@ The live emulator display itself. Below the screen are buttons representing the 
 
 - **Update ROM** / **ROM up to date** — compiles your current project into a ROM and loads it into the emulator. Shows "Update ROM" (highlighted) whenever your blocks have changed since the last build; "ROM up to date" once it's current.
 - **Test in Stella** — (desktop app only) launches your last-compiled ROM directly in the [Stella](https://stella-emu.github.io/) emulator, using a Stella install path configured elsewhere in the app. Disabled until a ROM has been compiled at least once.
-- **Save ROM** — downloads the last-compiled `.bin` ROM file. Disabled until a ROM has been compiled at least once.
+- **Save ROM** — saves the last-compiled ROM as a `.bin` or `.a26` file (the same raw ROM image either way; `.a26` is the usual name for an Atari 2600 ROM). In browsers with a save window that has a "Save as type" list (Chrome, Edge) you pick the type there; in others the button opens a small menu to pick `.bin` or `.a26`. The file is named after the Project tab's Title and Version (for example `My_Game_1-0-0`), or `compiled-rom` when there is no Title. Disabled until a ROM has been compiled at least once.
 
 ## ROM capacity
 

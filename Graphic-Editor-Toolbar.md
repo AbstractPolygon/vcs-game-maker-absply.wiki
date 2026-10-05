@@ -14,6 +14,7 @@ This tool row appears on every tab with an editable graphics component.
 - **Oval** (**O**) — drag to draw an oval outline. Hold **Shift** to constrain it to a circle.
 - **Rectangle select** (**M**) / **Circle select** (**C**) — drag to select a filled box or ellipse of cells. A plain click with no drag selects nothing. Hold **Shift** while dragging to add the new area to whatever's already selected, instead of replacing it.
 - **Polygon select** (**P**) — click to place each vertex, then double-click to close the shape and select everything inside it. Hold **Shift** (held when placing the first point) to add the closed shape to the existing selection instead of replacing it.
+- Switching to a drawing tool (Pencil, Eraser, Fill, Line, Rectangle, Oval) from a marquee select tool or Move also clears the selection. Switching between the marquee tools and Move keeps it.
 - **Escape** — clears the current selection (and cancels an in-progress, not-yet-closed polygon).
 - **Delete** / **Backspace** — clears the pixels inside the current marquee selection (the selection itself stays, so you can move or delete again). Does nothing with no selection.
 - Clicking anywhere outside the graphic's canvas (other than on this toolbar, so switching tools keeps your selection) deselects the marquee tools too.
