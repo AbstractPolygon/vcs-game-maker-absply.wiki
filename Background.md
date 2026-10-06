@@ -14,7 +14,7 @@ Click the **+** button in the bottom-right corner to add a new background graphi
 
 - **Background name** — shown in the "Background" dropdown wherever you select it in your blocks.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
-- The pixel grid itself — 32 pixels wide, and as many rows tall as the playfield's current resolution (11 rows by default, or the Options tab's Superchip RAM "pfres" setting if that's enabled).
+- The pixel grid itself — 32 pixels wide, and as many rows tall as the playfield's current resolution: 12 rows by default (11 are visible at once; the 12th is the hidden row that scrolls into view with the playfield scroll blocks), or the Options tab's Superchip RAM "pfres" setting if that's enabled. Backgrounds saved with 11 rows get the extra blank row when opened here.
 
 Click the chevron in the top-left corner to collapse a background card. Drag the strip at the top of a card to reorder backgrounds in the list. After a reorder the backgrounds are renumbered 1, 2, 3... by their new position, and everything that referred to one by its ID is updated to the new ID: **Background** select blocks, the **Background** value block, a plain number plugged straight into **Background set to**, and Data table cells set to the Background format. A background number held in a variable or worked out by a calculation can't be followed, so check blocks that use one.
 
@@ -39,6 +39,7 @@ On the Actions tab, the Background category has blocks for:
 - **Background** / **Background set to [name]** — read or select which background is currently shown, picked from a dropdown of names.
 - **Background set [Background/Playfield] color to [color]** / **Get [Background/Playfield] color** — set or read the background or playfield color directly.
 - **Fade [Background/Playfield] color to [color] over [n] frames** — starts fading that color toward the given target, same hue, brightness automatically climbing or dropping from wherever it currently is. Only needs to be triggered once - the fade keeps running by itself every frame afterward, even from inside an "if" block that only briefly becomes true, until it reaches the target and stops.
+- **Fade playfield rows from [color] up/down to playfield colors over [n] frames** — starts every playfield row at the brightness of the chosen color (pick it with the color picker block) and fades each one up or down to its real row color from the editor, in four steps over roughly this many frames. Needs per-row playfield colors turned on (Options tab). Only needs to be triggered once; switching backgrounds cancels it.
 - **When [Background/Playfield] color has finished fading** — runs the connected blocks once, the moment a matching fade reaches its target color.
 - **Is [Background/Playfield] color fade active?** — true from the moment a matching fade triggers until it reaches its target, false otherwise.
 - **Background get pixel at X [x] and Y [y]** — reads a single playfield pixel (usable in an "if" statement).

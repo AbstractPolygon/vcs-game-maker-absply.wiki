@@ -68,7 +68,9 @@ A "Score" card draws the game's 6-digit score, using whichever font is currently
 
 ## Scrolling
 
-Give a graphic a "Window height" smaller than one frame's height, and only that many rows of the *current* frame are drawn on screen at once. Use the **Set title screen scroll position of [graphic] to [n]** block at runtime to move the visible window through that frame - 0 shows the very top, increasing it scrolls further down. Only graphics with scrolling enabled appear in that block's dropdown.
+Give a graphic a "Window height" smaller than one frame's height, and only that many rows of the *current* frame are drawn on screen at once. Use the **Set title screen scroll position of [graphic] to [n]** block at runtime to move the visible window through that frame - 0 shows the very top, increasing it scrolls further down. Only graphics with scrolling enabled appear in that block's dropdown. To start at any position, set it first with that block; the scroll blocks below move from wherever it is.
+
+**Scroll title screen graphic [name] [Up/Down] by [n]** moves the window by n rows. With **stop at edge** checked (the default), it stops when the top of the graphic reaches the top of the window (offset 0) or the bottom of the graphic reaches the bottom of the window. For a graphic with several animation frames the edge is that of the frame currently showing. **When title screen scroll of [name] reaches the Top/Bottom** runs its blocks once each time a stop-at-edge scroll lands on that edge.
 
 Scrolling works alongside animation (above) on the same card - the card keeps cycling through its frames automatically on its own schedule while the scroll position independently slides the window within whichever frame happens to be showing.
 
@@ -78,6 +80,8 @@ On the Actions tab, the Title category has blocks for:
 
 - **Draw title screen** — draws the chosen page. Call this every frame for as long as you want it shown (e.g. from "Title screen update").
 - **Set title screen scroll position of [graphic] to [n]** — scrolls a graphic that has scrolling enabled.
+- **Scroll title screen graphic [graphic] [Up/Down] by [n]** (with a **stop at edge** checkbox) — moves a scrolling graphic from its current position.
+- **When title screen scroll of [graphic] reaches the [Top/Bottom]** — runs once when a stop-at-edge scroll reaches that edge.
 - **Set title screen player sprite frame to [n]** — changes which frame of a "Player sprites" card's chosen Player 0/1 animation shows (0 = the first frame).
 
 Drawing a title screen takes over the whole frame itself (vsync/vblank/overscan included) - don't also draw backgrounds/sprites or call "Draw screen" in the same event as "Draw title screen".

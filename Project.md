@@ -4,19 +4,21 @@ The Project tab is where you save, load, and start projects, browse example proj
 
 ## Actions
 
-Six icon buttons sit in a toolbar at the top of the tab, with thin dividers after Example Projects and before Project Settings. The toolbar stays pinned to the top of the window as the tab scrolls:
+Seven icon buttons sit in a toolbar at the top of the tab, with thin dividers after Sound Banks and before Project Settings. The toolbar stays pinned to the top of the window as the tab scrolls:
 
 <img width="143" height="28" alt="image" src="https://github.com/user-attachments/assets/8d185957-ad28-4a65-b367-686559211498" />
 
 **Example Projects** (Atari joystick icon, first in the toolbar) — Shows the available [Example Projects](#example-projects).
 
-**Save** (floppy disk icon) — Writes your project back to whatever file it was last saved to or opened from, with no prompt. Each saved project also includes a screenshot of the emulator (the same picture the camera button saves), taken while a ROM is running; it's how the project appears on an example card. The very first time you click Save in a session (or if the browser you're using can't remember a file at all — see below), there's nothing to write back to yet, so it falls through to the same picker **Save As...** uses. Every save after that goes straight back to the same file silently.
+**Sound Banks** (piano icon, right of Example Projects) — Shows the available [Sound Banks](#sound-banks).
 
-**Save As...** (floppy disk with pencil icon) — Always prompts you for a location, even if Save already has a file to write to. Whatever you pick here becomes the new file Save writes back to afterward.
+**Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog.
 
 **Open Project** (folder icon) — Opens an existing `.vcsgm` project file.
 
-**Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog.
+**Save** (floppy disk icon) — Writes your project back to whatever file it was last saved to or opened from, with no prompt. Each saved project also includes a screenshot of the emulator (the same picture the camera button saves), taken after every successful build (if there is none yet, Save builds the project first, which takes a moment); it's how the project appears on an example card. The very first time you click Save in a session (or if the browser you're using can't remember a file at all — see below), there's nothing to write back to yet, so it falls through to the same picker **Save As...** uses. Every save after that goes straight back to the same file silently.
+
+**Save As...** (floppy disk with pencil icon) — Always prompts you for a location, even if Save already has a file to write to. Whatever you pick here becomes the new file Save writes back to afterward.
 
 **Project Settings** (gear icon) — Shows the [Project Settings](#project-settings) section.
 
@@ -35,6 +37,15 @@ Fill in the details about you and your game. These are saved as part of the proj
 - **Website** — A link for your game, if you have one.
 - **Email** — A contact address for your game, if you'd like one attached.
 - **Project Description** — Free-form notes about your game.
+
+## Sound Banks
+
+The **Sound Banks** button in the toolbar shows sounds and sound banks you can download from GitHub and bring into the open project. Each card shows the sound's name (for a single sound, the name saved in its file) or the bank's file name, whether it is a sound or a bank, and for a bank how many sounds it holds and their names.
+
+- The **play button** on a card previews the sound, or every sound in a bank one after another. Click it again (it becomes a stop button) to stop.
+- Click a card to open the **Import Sound Bank** popup for the open project: pick which sounds to import and, when some share a name with sounds already in the project, tick **Replace existing** to replace those (leave it off to add them as new sound effects). A single sound has no checkboxes, only Replace existing when its name is already taken.
+
+The sounds come from the `soundbanks` folder of VCS Game Maker's GitHub repository (and the folders inside it): `.vcssnd` files are single sounds, `.vcsbnk` files are banks. Like the examples, they are checked once each time the app starts, stored in your browser, and listed offline from the stored copies. The screen you were on is kept when you refresh the page.
 
 ## Example Projects
 

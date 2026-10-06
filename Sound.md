@@ -7,7 +7,7 @@ The Sound tab defines named **sound effect presets** — reusable AUDC/AUDF/AUDV
 Two icons sit under the "Sound" title, same spot as the Project tab's Save/Open icons:
 
 - **Export bank** — saves every sound effect/instrument currently on this tab into a single `.vcsbnk` "sound bank" file, for sharing a whole set of sounds between projects or keeping an external backup.
-- **Import bank** — loads a previously exported sound bank file, then opens a picker listing every sound effect it contains (checked by default) so you can choose which ones to actually bring in. A sound effect you import whose name matches one already on this tab has its parameters replaced (its ID, and anything already referencing it - a "Play sound effect" block, a Music tab track - stay intact); a sound effect with no name match is added as a brand new card.
+- **Import bank** — loads a previously exported sound bank file, then opens a picker listing every sound effect it contains (checked by default) so you can choose which ones to actually bring in. With **Replace existing** ticked, a sound effect you import whose name matches one already on this tab has its parameters replaced (its ID, and anything already referencing it - a "Play sound effect" block, a Music tab track - stay intact); a sound effect with no name match (or every sound, with Replace existing off) is added as a brand new card. The same popup is used by the Project tab's [Sound Banks](Project#sound-banks) screen. A `.vcssnd` file with a single sound opens it without the list.
 
 ## DIM
 
@@ -33,7 +33,7 @@ Click the **+** button in the bottom-right corner to add a new sound. Each card 
 - **Instrument tag** (piano icon) — purely a tag for this tab's Show filter above; doesn't gate or change anything else.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
 - **Play** (**Space**) / **Stop** — preview this sound effect directly in the browser. Space re-triggers the preview from the start even if it's already playing. Requires a sound card to be selected first.
-- **Export** (**Shift+E**) / **Import** (**Shift+I**) — save or load a single sound effect preset as a standalone `.vcsbnk` file (older `.json` files still import). Same selection requirement as Play.
+- **Export** (**Shift+E**) / **Import** (**Shift+I**) — save or load a single sound effect preset as a standalone `.vcssnd` file (`.vcsbnk` and older `.json` files still import). Same selection requirement as Play.
 
 Click the chevron in the top-left corner to collapse a sound effect down to just its name row. Drag the strip at the top of a card to reorder sound effects in the list.
 
