@@ -42,7 +42,7 @@ Fill in the details about you and your game. These are saved as part of the proj
 
 The **Sound Banks** button in the toolbar shows sounds and sound banks you can download from GitHub and bring into the open project. Each card shows the sound's name (for a single sound, the name saved in its file) or the bank's file name, whether it is a sound or a bank, and for a bank how many sounds it holds and their names.
 
-- The **play button** on a card previews the sound, or every sound in a bank one after another. Click it again (it becomes a stop button) to stop.
+- The **play button** on a card previews the sound, or every sound in a bank one after another. Click it again (it becomes a stop button) to stop. With the Sound tab's DIM option on, previews play at the DIM volume.
 - Click a card to open the **Import Sound Bank** popup for the open project: pick which sounds to import and, when some share a name with sounds already in the project, tick **Replace existing** to replace those (leave it off to add them as new sound effects). A single sound has no checkboxes, only Replace existing when its name is already taken.
 
 The sounds come from the `soundbanks` folder of VCS Game Maker's GitHub repository (and the folders inside it): `.vcssnd` files are single sounds, `.vcsbnk` files are banks. Like the examples, they are checked once each time the app starts, stored in your browser, and listed offline from the stored copies. The screen you were on is kept when you refresh the page.

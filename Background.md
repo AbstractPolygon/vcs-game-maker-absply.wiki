@@ -2,7 +2,7 @@ The Background tab holds **background graphics** — playfields your game displa
 
 <img alt="Desktop 2026-10-03 5-09-54 PM-565" src="https://github.com/user-attachments/assets/512e367a-e79c-42f7-8eea-d2b0b8987d50" />
 
-Click the **+** button in the bottom-right corner to add a new background graphic.
+Click the **+** button in the bottom-right corner to add a new background graphic. A new project starts with one background: a border of lit pixels along all four edges, across every row.
 
 ## Toolbar
 
