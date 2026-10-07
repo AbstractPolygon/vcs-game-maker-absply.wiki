@@ -40,6 +40,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **Player 0/1 Height** — current frame's pixel height. Read-only.
 - **Player 0/1 set Visibility to [n]** — shows or hides the player. Write-only.
 - **Player 0/1 Frame** — current animation frame. Read-only.
+- **Player 0/1 Width/quantity** — the width/quantity code the **Player set width/quantity** block last set, as a number from 0 to 7: 0 one copy, 1 two close copies, 2 two medium copies, 3 three close copies, 4 two wide copies, 5 double-size, 6 three medium copies, 7 quad-size. Read-only (a choice of the Player getter block, along with X, Y, Height, Color, Animation, Horizontal flip and Frame).
 - **Missile 0/1 / Ball [X / Y / Height]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes that property.
 - **Missile 0/1 set Width to [n]** — sets width (1/2/4/8 px) from a plugged-in value.
 - **Ball set Width to [n]** — sets the ball's width.
@@ -111,6 +112,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 - **Fire angle of [Missile 0 / Missile 1 / Ball]** — the direction an object that a Fire block launched is travelling in (the same numbers as the Fire block's angle). It changes when **Bounce** turns the object around.
 - **Stop fired [object]** — stops a missile or ball that a Fire block launched, leaving it exactly where it is. Its height and visibility aren't touched (use **Missile set Height** to hide it), and a later Fire block launches it again. Does nothing to a player, or to an object no Fire block ever launched.
+- **Set fired [Missile 0 / Missile 1 / Ball] speed to [n]** — changes the speed, in pixels per frame, of an object a Fire block launched, while it is moving. The Fire block sets the speed it starts at; this changes it afterward, from the next frame, and the direction stays the same. The speed is held to 0-7. 0 holds the object still without cancelling the Fire, so setting the speed back above 0 moves it again (use **Stop fired** to cancel it). Does nothing to an object no Fire block launched. An object whose Fire blocks all use the same plain number for the speed normally doesn't keep a speed variable; using this block gives it one.
 
 **Inertia (Player 0/1, Missile 0/1, Ball):**
 
