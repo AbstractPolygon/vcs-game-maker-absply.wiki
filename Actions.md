@@ -72,6 +72,8 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
   **8 directions** (the default):
 
+  ![The eight directions, numbered 0 to 7 clockwise from Up](images/angles-8-directions.png)
+
   | Angle | Direction |
   |---|---|
   | 0 | Up |
@@ -83,9 +85,9 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
   | 6 | Left |
   | 7 | Up-Left |
 
-  ![The eight directions, numbered 0 to 7 clockwise from Up](images/angles-8-directions.png)
-
   **16 directions:** the even angles are the eight directions above (doubled), and each odd angle sits halfway between its neighbors, moving at the block's speed along its main direction and at half that speed along the other (at speed 1 that is one pixel every other frame):
+
+  ![The sixteen directions, numbered 0 to 15 clockwise from Up; the bold numbers are the eight main directions](images/angles-16-directions.png)
 
   | Angle | Direction |
   |---|---|
@@ -105,8 +107,6 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
   | 13 | Left (leaning up) |
   | 14 | Up-Left |
   | 15 | Up (leaning left) |
-
-  ![The sixteen directions, numbered 0 to 15 clockwise from Up; the bold numbers are the eight main directions](images/angles-16-directions.png)
 
   **Check playfield while moving** (checkbox on the Fire block): a fast missile can jump over a thin playfield pixel between one frame and the next and never touch it, so no collision is detected. With the box ticked the object moves one pixel at a time, checks the playfield after each pixel, and stops on the first lit pixel it reaches. It then overlaps that pixel, so your usual **Collided [object] and Playfield** check fires as normal. It costs a little extra time every frame while the object is moving, so leave it off for slow shots.
 
