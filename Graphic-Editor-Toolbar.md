@@ -1,6 +1,6 @@
 <img alt="image" src="https://github.com/user-attachments/assets/bbf70fdf-57ba-4cee-9781-f76f10dac31e" />
 
-This tool row appears on every tab with an editable graphics component. Thin vertical dividers split it into sections, listed here from left to right. A tab can add its own controls to some of them, and the Sprites tab moves **Image files** to the left end of the row, before **History**.
+This tool row appears on every tab with an editable graphics component. Thin vertical dividers split it into sections, listed here from left to right. A tab can add extra controls to some of them, and the Sprites tab moves **Image files** to the left end of the row, before **History**.
 
 ## View
 
