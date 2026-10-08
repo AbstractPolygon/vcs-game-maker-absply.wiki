@@ -13,7 +13,7 @@ Two icons sit under the "Sound" title, same spot as the Project tab's Save/Open 
 
 Sits in the toolbar to the right of the Stop/Play buttons.
 
-- **DIM** (switch) / **percentage slider** — when on, every sound effect (and every Music tab instrument note) plays at this percentage of its set volume, instead of its full volume. This is a device-wide app preference, not saved with the project - it stays as you left it across different projects on the same browser.
+- **DIM** (switch) / **percentage slider** — when on, every sound effect (and every Music tab instrument note) plays at this percentage of its set volume, instead of its full volume. The emulator's sound follows it too: a game running in the emulator plays at the DIM percentage while DIM is on (the ROM itself is not changed). This is a device-wide app preference, not saved with the project - it stays as you left it across different projects on the same browser.
 
 ## List controls
 

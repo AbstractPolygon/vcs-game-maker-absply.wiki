@@ -157,7 +157,8 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 ## Title
 - **Draw title screen** — draws the chosen [Title](Title) tab page. Call every frame it should show; it takes over the whole frame.
 - **Set title screen scroll position of [graphic] to [n]** — scrolls a Title graphic with scrolling enabled. 0 is the top; animation keeps playing on its own.
-- **Set title screen player [0/1] sprite frame to [n]** — changes which frame of a "Player sprites" card is showing. Position with the normal Player X/Y blocks.
+- **Set title screen player [0/1] sprite frame to [n] then [loop / play once]** — changes which frame of a "Player sprites" card is showing; an animation with several frames plays by itself. Position with the normal Player X/Y blocks.
+- **Set title screen graphic [graphic] to frame [n] hold it [ ] then [loop / play once]**, **Set title screen graphic [graphic] color to [n]**, **Set title screen graphic [graphic] picture background to [...]**, **...picture background color to [n]**, **Set title screen background color to [n]**, **Reset title screen background color** and **End title screen** — see [Title](Title#using-title-screens-from-your-blocks).
 
 ## Background
 

@@ -4,6 +4,7 @@ The Title tab holds one or more **title screen pages** — full-screen bitmap gr
 
 - **Quick color palette** — pick a color here to paint with it directly in a graphic's color strip. Shared with the Background and Sprites tabs' quick colors.
 - See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
+- **Export title screen** / **Import title screen** — saves the selected page, with all its graphics, to a `.vcstitle` file, or loads one from a file as a new page.
 
 ## Pages
 
@@ -12,6 +13,7 @@ Click **Add a new title screen page** at the bottom to add a page. Each page has
 - **Page name** — shown in the "Draw title screen" block's dropdown.
 - **ID** — a permanent number, separate from the name or list position.
 - **Background color** — the page's background/playfield color, set via the swatch next to its name.
+- **Duplicate this title screen** — copies the page with all its graphics, as long as enough copies of each graphic type are left in the pool.
 - **Test this title screen in the emulator** (play icon) — compiles just this page into a small throwaway ROM and shows it in the emulator preview, without touching the real project's compiled ROM, "ROM up to date" status, or Generated Code tab content.
 - **Delete this page** — asks for confirmation. Only shown when there's more than one page.
 
@@ -34,10 +36,11 @@ Each bitmap graphic holds one or more **frames**, stacked and drawn top to botto
 
 - The pixel grid itself, resizable in height via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool.
 - A color strip (48x2/96x2: one color per row; 48x1: a single color, shared across every frame on the card) - click a row's swatch to open the palette, or click-and-drag across rows to paint several at once. **Clear** resets both the pixels and the colors back to their defaults.
-- **Duration** — (only shown once a card has more than one frame) how many game frames this frame is shown before advancing to the next one.
+- **Duration** — (only shown once a card has more than one frame) how many game frames this frame is shown before advancing to the next one. It cannot be lower than 1.
 - **Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data and row colors together.
 - **Delete this frame** — only shown when the card has more than one frame.
-- **Window height (0 = no scrolling)** — set smaller than one frame's height to enable scrolling (see below).
+- **Window height (0 = no scrolling)** — sits above the frames; set it smaller than one frame's height to enable scrolling (see below).
+- **Duplicate this card** — adds a copy of the whole graphic, with all its frames.
 - **Delete this graphic** — asks for confirmation.
 
 Click **Add animation frame** (the **+** to the right of a card's frames) to append a new frame, prefilled with a copy of the previous frame's graphic. Click the chevron in the top-left corner to collapse a graphic card. Drag the strip at the top of a card to reorder graphics within their page.
@@ -50,7 +53,20 @@ To import frames from a sprite strip image plus an Aseprite-exported `.json`, se
 
 A graphic with more than one frame plays back automatically - each frame's own **Duration** (in real game frames, same as a Sprites tab animation) controls how long it's shown before advancing to the next, looping back to the first once it reaches the end. No trigger block needed - it starts advancing the moment the page is drawn.
 
+A graphic's pixels are drawn in the proportions the emulator uses (about 0.88 wide to 1 tall for 48x2 and 96x2, about 1.77 to 1 for 48x1), so a circle looks round in the editor and on screen.
+
 Frames on the same card should stay a uniform height, same as a Sprites tab animation - resizing one frame's height offers to apply that same resize to every other frame on the card at once, keeping them in sync.
+
+### Picture background (48-wide graphics)
+
+A 48x1 or 48x2 graphic can have a colored area behind its picture, drawn with the playfield. Each frame can have a different one:
+
+- A swatch under the row color bar sets the picture background color.
+- A row of 12 blocks under the frame, lined up with the pixels above it (each block covers 4 pixels), switches the color on (shown in the picture background color) or off (shown in the page's color) behind that part of the picture. The right half of the screen mirrors the left, so blocks that mirror each other switch together.
+- The canvas previews the result in the empty pixels of the frame.
+- Clearing a graphic's colors also puts the picture background colors back to the page's color.
+
+When the frames of an animated graphic have different picture backgrounds, the background changes as the animation moves from one frame to the next. Anything set with the blocks below lasts until the next frame starts.
 
 ## Player sprites
 
@@ -60,7 +76,7 @@ A "Player sprites" card draws up to 2 real hardware sprites - pick a **Player 0 
 - **Window height** — how tall the card's draw region is, in scanlines (independent of either sprite's height).
 - **Scanlines per pixel row** — 1 (sharper, half-height pixels) or 2 (roughly square pixels).
 
-Position each sprite with the ordinary **Player 0/1 set X/Y** blocks (Actions tab) - it's the same hardware sprite, just drawn by the title screen kernel instead of the normal game kernel while a title screen is showing. Pick which animation frame shows with **Set title screen player sprite frame to** (see below).
+An animation with more than one frame plays by itself, using each frame's duration. An animation with one frame stays where it is. Position each sprite with the ordinary **Player 0/1 set X/Y** blocks (Actions tab) - it's the same hardware sprite, just drawn by the title screen kernel instead of the normal game kernel while a title screen is showing. Jump to a frame, and choose whether it then loops or plays once, with **Set title screen player sprite frame to** (see below).
 
 ## Score
 
@@ -82,7 +98,15 @@ On the Actions tab, the Title category has blocks for:
 - **Set title screen scroll position of [graphic] to [n]** — scrolls a graphic that has scrolling enabled.
 - **Scroll title screen graphic [graphic] [Up/Down] by [n]** (with a **stop at edge** checkbox) — moves a scrolling graphic from its current position.
 - **When title screen scroll of [graphic] reaches the [Top/Bottom]** — runs once when a stop-at-edge scroll reaches that edge.
-- **Set title screen player sprite frame to [n]** — changes which frame of a "Player sprites" card's chosen Player 0/1 animation shows (0 = the first frame).
+- **Set title screen graphic [graphic] to frame [n] hold it [ ] then [loop / play once]** — jumps a graphic with several frames to a frame (0 is the first). With "hold it" off the graphic goes on playing from there: "loop" keeps going round, "play once" plays to the last frame and stays there. With it on, the graphic stays on that frame until another block of this kind sets it going again.
+- **Set title screen graphic [graphic] color to [n]** — changes the color of a single-color (48x1) graphic.
+- **Set title screen graphic [graphic] picture background to [behind the picture / off / the full width]** — switches the picture background of a 48-wide graphic.
+- **Set title screen graphic [graphic] picture background color to [n]** — changes its color.
+- **Set title screen background color to [n]** / **Reset title screen background color** — changes the background color of every page while the title screen shows, and goes back to the page colors.
+- **End title screen** — stops the Title Screen Kernel and shows the regular game screen from the next frame on, while staying in "Title screen update". Only works there; "Title screen start" turns the kernel back on.
+- **Set title screen player sprite frame to [n] then [loop / play once]** — changes which frame of a "Player sprites" card's chosen Player 0/1 animation shows (0 = the first frame), then carries on as chosen.
+
+"Title screen start" puts every color, held frame, picture background and background color changed by these blocks back to what the Title tab says. The title screen's variables share their slots with variables the game only uses while it runs, so the title screen costs the game almost no variables; the game's variables are cleared when the game starts.
 
 Drawing a title screen takes over the whole frame itself (vsync/vblank/overscan included) - don't also draw backgrounds/sprites or call "Draw screen" in the same event as "Draw title screen".
 
