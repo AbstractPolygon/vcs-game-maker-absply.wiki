@@ -19,7 +19,7 @@ With the 6502.ts emulator selected, two more icons sit left of the keyboard mapp
 
 - **Bug icon** — turns the debug overlay on or off. It is blue while on. The overlay sits at the top left of the screen (also in full screen) and shows the registers (PC, A, X, Y, S and the flags), the scanline count and frame number, and how many of the frame's CPU cycles the 6507 actually ran (the rest it spent waiting for the end of a scanline, WSYNC). The busy count is exact with the **Cycle exact** setting only.
 
-<img alt="image" src="https://github.com/user-attachments/assets/4ca3d0b6-0dcd-49fd-a3eb-47cf831e1f19" />
+<img width="426" height="248" alt="image" src="https://github.com/user-attachments/assets/f47a98db-a3ad-496a-9527-2a1d598b0558" />
 
 - **List icon (Debug Info)** — opens a popup to choose which variables the overlay shows as a table of names with their values (decimal, with hex beside it). The list comes from the last build, so click **Update ROM** first. Each section (your variables, the ones blocks require, system ones) has **Select all** and **Select none**; a filter box narrows the list. A variable sharing its slot with a title screen variable shows the same value as it, under the title screen name while the Titlescreen Kernel is running and under the game name the rest of the time.
 
