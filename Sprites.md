@@ -54,7 +54,7 @@ On the Actions tab, in the Sprites category, each block below is a single combin
 
 - **Player [0/1] [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — read, set, or change the player's position, color, current animation (by number - see "Animation [name]" below), or horizontal flip state. Setting Animation shows a **loop** checkbox (on by default) - see below.
 - **Player [0/1] Height** — reads the pixel height of whichever frame is currently showing (read-only). Always up to date automatically, even mid-animation.
-- **Player [0/1] set Visibility to [n]** — show or hide the player (write-only - there's no matching getter).
+- **Player [0/1] set Visibility to [n]** — show or hide the player. The Player getter block can read **Visibility** back (true while shown).
 - **Player [0/1] Frame** — reads which frame of the current animation is showing right now (read-only).
 - **Player [0/1] set animation to [name]** / **...set animation to ID [n]** — one-step shortcuts for the common case of setting a player's animation, without needing a separate "Animation [name]" block plugged into the generic setter above. The first picks an animation by name from a dropdown; the second takes any number (an expression, variable, or Data table lookup) as the animation's 0-based list position directly. Both have the same **loop** checkbox described below.
 - **Player [0/1] current animation ID** — reads which animation is currently playing, as its numeric list position (read-only; the reverse of "Animation [name]" below).

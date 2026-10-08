@@ -11,6 +11,17 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 - The **camera icon** (left of the keyboard mapping icon) saves what the emulator is showing as a PNG named `screenshot-<date>-<time>.png`. The image is as wide as the emulator picture appears on screen (twice the console's raw 160-pixel width) with sharp pixel edges. If no ROM has been run yet, it says there is no picture to capture.
 - The **keyboard mapping icon** opens the keyboard mapping dialog, where you can rebind which keys drive each player's joystick directions/fire button and Keypad Controller digits. Click a control, then press the new key on your keyboard to bind it - Escape cancels. Rebinding a key clears it from wherever it was bound before, since two controls of the same type can't share one key. **Reset to defaults** restores the built-in bindings. Bindings are remembered across sessions. Keypad bindings only take effect while a player's port is actually in Keypad mode (switched automatically when your project uses Keypad blocks); joystick bindings are used the rest of the time. Mapped keys are only captured while you're actually interacting with the emulator - typing in a text field elsewhere in the app (like the Project tab's Title field) works normally, even if what you're typing happens to include a mapped key like a letter or the space bar.
 
+## Debug info (6502.ts emulator)
+
+With the 6502.ts emulator selected, two more icons sit left of the keyboard mapping icon:
+
+- **Bug icon** — turns the debug overlay on or off. It is blue while on. The overlay sits at the top left of the screen (also in full screen) and shows the registers (PC, A, X, Y, S and the flags), the scanline count and frame number, and how many of the frame's CPU cycles the 6507 actually ran (the rest it spent waiting for the end of a scanline, WSYNC). The busy count is exact with the **Cycle exact** setting only.
+- **List icon (Debug Info)** — opens a popup to choose which variables the overlay shows as a table of names with their values (decimal, with hex beside it). The list comes from the last build, so click **Update ROM** first. Each section (your variables, the ones blocks require, system ones) has **Select all** and **Select none**; a filter box narrows the list. A variable sharing its slot with another shows the same value as it.
+
+The chosen variables and the list are saved in the project file and come back when it is opened.
+
+While a ROM compiles, the emulator and its sound stop until the build finishes.
+
 ## The game screen
 <img width="436" height="455" alt="image" src="images/48d40639-3b53-4977-8042-f9b1a3b30d28.png" />
 

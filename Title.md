@@ -37,21 +37,29 @@ Each bitmap graphic holds one or more **frames**, stacked and drawn top to botto
 - The pixel grid itself, resizable in height via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool.
 - A color strip (48x2/96x2: one color per row; 48x1: a single color, shared across every frame on the card) - click a row's swatch to open the palette, or click-and-drag across rows to paint several at once. **Clear** resets both the pixels and the colors back to their defaults.
 - **Duration** — (only shown once a card has more than one frame) how many game frames this frame is shown before advancing to the next one. It cannot be lower than 1.
-- **Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data and row colors together.
+- **Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data, row colors and picture background together.
+- **Copy this frame's row colors only** / **Paste copied row colors only onto this frame** (the copy and paste icons with a small "C", in the frame's top-right corner) — move just the row colors from one frame to another.
+- Drag a frame anywhere except the drawing, its fields and its buttons to put the frames in a new order.
 - **Delete this frame** — only shown when the card has more than one frame.
 - **Window height (0 = no scrolling)** — sits above the frames; set it smaller than one frame's height to enable scrolling (see below).
 - **Duplicate this card** — adds a copy of the whole graphic, with all its frames.
 - **Delete this graphic** — asks for confirmation.
 
-Click **Add animation frame** (the **+** to the right of a card's frames) to append a new frame, prefilled with a copy of the previous frame's graphic. Click the chevron in the top-left corner to collapse a graphic card. Drag the strip at the top of a card to reorder graphics within their page.
+Click **Add animation frame** (the **+** to the right of a card's frames) to add a new frame. With a frame selected it is a copy of that frame (including its Duration and picture background), placed right after it; otherwise it is a copy of the last frame, added at the end. Click the chevron in the top-left corner to collapse a graphic card. Drag the strip at the top of a card to reorder graphics within their page.
 
-**Import card frames from image files** (the image-stack icon, top-right of a bitmap card) picks several image files at once and imports each as a new frame, one image per frame, sized to the card's width. Files with a number in their name (e.g. `frame1.png`, `frame2.png`) are ordered by that number; otherwise they're used in whatever order they were selected in. A "Replace existing frames" switch in the popover controls whether the imported frames land alongside the card's current frames or replace them outright.
+**Import card frames from image files** (the image-stack icon, top-right of a bitmap card) picks several image files at once and imports each as a new frame, one image per frame, sized to the card's width. Files with a number in their name (e.g. `frame1.png`, `frame2.png`) are ordered by that number; otherwise they're used in whatever order they were selected in. A **Replace frames** switch in the popover controls whether the imported frames land alongside the card's current frames or replace them outright. With it on, **Keep row and box colors** gives each new frame the row colors and picture background of the frame it replaces (frame 1 takes frame 1's, and so on, the last old frame's for any extra frames).
 
 To import frames from a sprite strip image plus an Aseprite-exported `.json`, select a card first, then use **Import from Aseprite** in the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) above - unlike the Sprites tab, a `.json` with more than one frame tag is rejected, since a title screen card only supports a single animation.
 
 ### Animation
 
-A graphic with more than one frame plays back automatically - each frame's own **Duration** (in real game frames, same as a Sprites tab animation) controls how long it's shown before advancing to the next, looping back to the first once it reaches the end. No trigger block needed - it starts advancing the moment the page is drawn.
+A graphic with more than one frame plays back automatically - each frame's **Duration** (in real game frames, same as a Sprites tab animation) controls how long it's shown before advancing to the next, looping back to the first once it reaches the end. No trigger block needed - it starts advancing the moment the page is drawn, and only moves while its page is the one being drawn.
+
+Under **Window height**, a **Play animation once** switch (shown once a graphic has more than one frame, off by default) makes the graphic play through once and stay on its last frame instead of looping. The blocks below can still start it again.
+
+A graphic's frame Durations can add up to at most 255 in all; the build stops with a message naming the graphic when they add up to more.
+
+To save ROM, a 48x2 graphic that repeats one picture under different row colors stores the picture once and each different row color list once, identical pictures and identical color lists on different graphics are stored once, and blocks that still point at a deleted graphic cost nothing. 96x2 graphics only share a frame when both its pixels and its colors match.
 
 A graphic's pixels are drawn in the proportions the emulator uses (about 0.88 wide to 1 tall for 48x2 and 96x2, about 1.77 to 1 for 48x1), so a circle looks round in the editor and on screen.
 
@@ -99,6 +107,8 @@ On the Actions tab, the Title category has blocks for:
 - **Scroll title screen graphic [graphic] [Up/Down] by [n]** (with a **stop at edge** checkbox) — moves a scrolling graphic from its current position.
 - **When title screen scroll of [graphic] reaches the [Top/Bottom]** — runs once when a stop-at-edge scroll reaches that edge.
 - **Set title screen graphic [graphic] to frame [n] hold it [ ] then [loop / play once]** — jumps a graphic with several frames to a frame (0 is the first). With "hold it" off the graphic goes on playing from there: "loop" keeps going round, "play once" plays to the last frame and stays there. With it on, the graphic stays on that frame until another block of this kind sets it going again.
+- **Animate title screen graphic [graphic] [forward / in reverse] then [loop / play once]** — starts the animation of a graphic with several frames from the beginning: forward from the first frame, or in reverse from the last one, and lets go of a graphic a "hold it" block was holding. Looping goes round again; "play once" stays on the last frame reached (the first frame, in reverse). It acts as a trigger: it starts the animation when it runs after a frame in which it did not, so an "if" that stays true does not start it over every frame, and the animation carries on after the "if" turns false.
+- **When title screen graphic [graphic] animation finishes** — runs the connected blocks once each time the animation finishes: every time round when it loops, once when it plays once (in reverse, when it reaches the first frame).
 - **Set title screen graphic [graphic] color to [n]** — changes the color of a single-color (48x1) graphic.
 - **Set title screen graphic [graphic] picture background to [behind the picture / off / the full width]** — switches the picture background of a 48-wide graphic.
 - **Set title screen graphic [graphic] picture background color to [n]** — changes its color.

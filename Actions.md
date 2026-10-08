@@ -36,7 +36,7 @@ Standard Blockly variable blocks (get/set/change) for your named variables, crea
 
 Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by" block for their properties. Player 0/1 and Missile 0/1 are single combined block types with a dropdown to pick which one, recoloring to match (red for 0, blue for 1). The Ball keeps its own block type.
 
-- **Player 0/1 [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes that property.
+- **Player 0/1 [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes that property. The getter block also reads **Visibility** (true while the player is shown), which you can compare with false in a logic block.
 - **Player 0/1 Height** — current frame's pixel height. Read-only.
 - **Player 0/1 set Visibility to [n]** — shows or hides the player. Write-only.
 - **Player 0/1 Frame** — current animation frame. Read-only.
@@ -143,7 +143,7 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Key ID pressed on Keypad 0/1** — the ID of whichever key is held (1-9, then *=10, 0=11, #=12), or 0 if none.
 - **Collided [object] and [object]** — checks whether two objects collided (Player 0/1, Missile 0/1, Ball, Playfield).
 - **Undo last move for [Player 0/1] if it collided with Playfield** — reverts the player's position if it collided with the playfield last frame. Place before whatever moves the player.
-- **Switch [Reset/Select/Color/Black-White]** — reads a console switch.
+- **Switch [Reset/Select/Color/Black-White]** — reads a console switch. A "was just switched on" mode is true for one frame each time a switch is turned on, so the blocks under it run once per press instead of every frame the switch is held.
 - **Color [swatch]** — picks a color from the NTSC palette.
 - **Distance X/Y between [object] and [object]** — the always-positive X or Y distance between two objects.
 - **Distance X/Y between [object] and [n]** — same, against an arbitrary X or Y value instead of a second object.
@@ -158,7 +158,7 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Draw title screen** — draws the chosen [Title](Title) tab page. Call every frame it should show; it takes over the whole frame.
 - **Set title screen scroll position of [graphic] to [n]** — scrolls a Title graphic with scrolling enabled. 0 is the top; animation keeps playing on its own.
 - **Set title screen player [0/1] sprite frame to [n] then [loop / play once]** — changes which frame of a "Player sprites" card is showing; an animation with several frames plays by itself. Position with the normal Player X/Y blocks.
-- **Set title screen graphic [graphic] to frame [n] hold it [ ] then [loop / play once]**, **Set title screen graphic [graphic] color to [n]**, **Set title screen graphic [graphic] picture background to [...]**, **...picture background color to [n]**, **Set title screen background color to [n]**, **Reset title screen background color** and **End title screen** — see [Title](Title#using-title-screens-from-your-blocks).
+- **Animate title screen graphic [graphic] [forward / in reverse] then [loop / play once]**, **When title screen graphic [graphic] animation finishes**, **Set title screen graphic [graphic] to frame [n] hold it [ ] then [loop / play once]**, **Set title screen graphic [graphic] color to [n]**, **Set title screen graphic [graphic] picture background to [...]**, **...picture background color to [n]**, **Set title screen background color to [n]**, **Reset title screen background color** and **End title screen** — see [Title](Title#using-title-screens-from-your-blocks).
 
 ## Background
 
@@ -215,6 +215,7 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Data table ID [n] at index [n]** — same lookup, table chosen by ID instead of name.
 - **Data table [name] bit [0-7] at index [n]** — checks a single packed bit of a table value.
 - **Data table ID [n] bit [0-7] at index [n]** — same bit check, table chosen by ID.
+- **Size of data table [name]** / **Size of data table ID [n]** — how many values the table holds.
 
 ## Text
 
