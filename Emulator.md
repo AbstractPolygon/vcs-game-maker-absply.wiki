@@ -9,7 +9,7 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 
 - **Refresh emulator** reloads the whole app page - a fix for the rare case where the emulator preview itself disappears or gets stuck. You'll need to click **Update ROM** again afterward, since reloading the page clears the emulator's currently loaded ROM.
 - The **full screen icon** (left of the camera icon) shows the emulator picture full screen at its real proportions. Press Esc to leave.
-- The **camera icon** (left of the keyboard mapping icon) saves what the emulator is showing as a PNG named `screenshot-<date>-<time>.png`. The image is as wide as the emulator picture appears on screen (twice the console's raw 160-pixel width) with sharp pixel edges. If no ROM has been run yet, it says there is no picture to capture.
+- The **camera icon** (left of the keyboard mapping icon) saves what the emulator is showing as a PNG named `screenshot-<date>-<time>.png`. If no ROM has been run yet, it says there is no picture to capture.
 
 ## Keyboard mapping
 
