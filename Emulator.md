@@ -1,15 +1,25 @@
-The collapsible panel on the right side of the app runs your compiled ROM live in a built-in [gopher2600](https://github.com/jetsetilly/gopher2600) emulator, and shows how much of the ROM's capacity your project is using.
+The collapsible panel on the right side of the app runs your compiled ROM live in a built-in emulator, and shows how much of the ROM's capacity your project is using. Two emulators are built in: [6502.ts](https://github.com/6502ts/6502.ts) (the default: fast, with screen effects and the debug info below) and [gopher2600](https://github.com/jetsetilly/gopher2600) (cycle-exact). The **Emulator Settings** button picks between them.
 
 <img width="317" height="392" alt="image" src="images/3a2529bd-6709-4149-a201-a98eaf66b65e.png" />
 
 - **Show/Hide** (the chevron tab on its edge) — collapses the whole pane to free up more space for the block editor, or brings it back.
 - Drag the pane's left edge to resize it.
 
-## Refresh emulator / Screenshot / Keyboard mapping
+## Refresh emulator / Full screen / Screenshot / Keyboard mapping / Emulator settings
 
 - **Refresh emulator** reloads the whole app page - a fix for the rare case where the emulator preview itself disappears or gets stuck. You'll need to click **Update ROM** again afterward, since reloading the page clears the emulator's currently loaded ROM.
+- The **full screen icon** (left of the camera icon) shows the emulator picture full screen at its real proportions. Press Esc to leave.
 - The **camera icon** (left of the keyboard mapping icon) saves what the emulator is showing as a PNG named `screenshot-<date>-<time>.png`. The image is as wide as the emulator picture appears on screen (twice the console's raw 160-pixel width) with sharp pixel edges. If no ROM has been run yet, it says there is no picture to capture.
 - The **keyboard mapping icon** opens the keyboard mapping dialog, where you can rebind which keys drive each player's joystick directions/fire button and Keypad Controller digits. Click a control, then press the new key on your keyboard to bind it - Escape cancels. Rebinding a key clears it from wherever it was bound before, since two controls of the same type can't share one key. **Reset to defaults** restores the built-in bindings. Bindings are remembered across sessions. Keypad bindings only take effect while a player's port is actually in Keypad mode (switched automatically when your project uses Keypad blocks); joystick bindings are used the rest of the time. Mapped keys are only captured while you're actually interacting with the emulator - typing in a text field elsewhere in the app (like the Project tab's Title field) works normally, even if what you're typing happens to include a mapped key like a letter or the space bar.
+
+- The **gear icon** (right of the keyboard mapping icon) opens **Emulator Settings**, kept as an app setting (not in the project file):
+  - **Emulator** — 6502.ts or gopher2600. A project that uses a Keypad Controller always runs on gopher2600, because 6502.ts has no keypad; the dialog says so when that is the case.
+  - **TV signal** — Off (raw pixels), Composite or S-Video, which blurs and blends colors the way a TV does.
+  - **Phosphor glow**, **Scanlines** and **Gamma** — sliders for the lingering of bright pixels, the dark gaps between scanlines and the brightness curve. The effects cost nothing while they are all off.
+  - **Scaling** — Sharp pixels, Smooth, or Quasi-integer (sharp, even pixels).
+  - **Full screen resolution** — the tallest picture full screen draws (Native or 2160p, 1440p, 1080p, 720p); a lower one is lighter on the GPU and is scaled up to the display. **Full screen scaling** — same as the window, or Sharp pixels, Smooth or Quasi-integer.
+  - **CPU accuracy** — Cycle exact models every bus access; Instruction is about 15% faster. Changing it restarts the running ROM.
+  - The TV signal, effects, scaling, full screen and CPU accuracy settings apply to 6502.ts only; **Reset to defaults** puts every setting back.
 
 ## Debug info (6502.ts emulator)
 
