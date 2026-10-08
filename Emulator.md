@@ -15,7 +15,7 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 
 With the 6502.ts emulator selected, two more icons sit left of the keyboard mapping icon:
 
-<img alt="image" src="https://github.com/user-attachments/assets/56a70843-3d79-4457-8a49-53ddd7cc97cd" />
+<img width="612" height="445" alt="image" src="https://github.com/user-attachments/assets/574de8bd-717d-4bf8-b64c-7d9e1fcdd0ac" />
 
 - **Bug icon** — turns the debug overlay on or off. It is blue while on. The overlay sits at the top left of the screen (also in full screen) and shows the registers (PC, A, X, Y, S and the flags), the scanline count and frame number, and how many of the frame's CPU cycles the 6507 actually ran (the rest it spent waiting for the end of a scanline, WSYNC). The busy count is exact with the **Cycle exact** setting only.
 
