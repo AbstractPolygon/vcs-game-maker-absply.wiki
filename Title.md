@@ -118,6 +118,8 @@ On the Actions tab, the Title category has blocks for:
 
 "Title screen start" puts every color, held frame, picture background and background color changed by these blocks back to what the Title tab says. The title screen's variables share their slots with variables the game only uses while it runs, so the title screen costs the game almost no variables; the game's variables are cleared when the game starts.
 
+The Titlescreen Kernel moves the sprites' positions around while it draws. When a project has no block that sets or changes where a sprite is (the Player, Missile and Ball X/Y blocks, or a Fire block), gameplay starts with the players, missiles and ball back at the positions a new project begins with.
+
 Drawing a title screen takes over the whole frame itself (vsync/vblank/overscan included) - don't also draw backgrounds/sprites or call "Draw screen" in the same event as "Draw title screen".
 
 See the [Actions tab's Title category](Actions#title) for every Title block.
