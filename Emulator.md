@@ -25,7 +25,7 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 The **gear icon** (right of the keyboard mapping icon) opens **Emulator Settings**, kept as an app setting (not in the project file):
 
 - **Emulator** — 6502.ts or gopher2600. A project that uses a Keypad Controller always runs on gopher2600, because 6502.ts has no keypad; the dialog says so when that is the case.
-- **TV signal** — Off (raw pixels), Composite or S-Video, which blurs and blends colors the way a TV does.
+- **TV signal** — Off (raw pixels), Composite or S-Video.
 - **Phosphor glow**, **Scanlines** and **Gamma** — sliders for the lingering of bright pixels, the dark gaps between scanlines and the brightness curve. The effects cost nothing while they are all off.
 - **Scaling** — Sharp pixels, Smooth, or Quasi-integer (sharp, even pixels).
 - **Full screen resolution** — the tallest picture full screen draws (Native or 2160p, 1440p, 1080p, 720p); a lower one is lighter on the GPU and is scaled up to the display. **Full screen scaling** — same as the window, or Sharp pixels, Smooth or Quasi-integer.
