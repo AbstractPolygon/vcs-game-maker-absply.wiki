@@ -86,6 +86,10 @@ The piano roll is where you actually place notes for a pattern - a grid with pit
 - **Zoom** (fit / − / slider / +) — resizes the piano roll's step width. "Fit" scales it to the pattern's length.
 - Export/Import, Loop, Stop, Play — same pattern preview controls as above, duplicated here so they stay reachable while the Instruments section is expanded.
 
+## DPC+ music {#dpc-music}
+
+With the DPC+ kernel the Music tab's notes play on the sound chip's three voices (channels 0, 2 and 3) plus the TIA's channel 1. The piano roll only offers the notes the chip can play, instruments use the waveform drawn on their sound card, and arpeggio intervals are semitones. Percussion goes in the Hit row. An envelope on an arpeggio applies to the last step only.
+
 ## Using music from your blocks
 
 See the [Actions tab's Music category](Actions#music) for every music-related block: playing/stopping/pausing a song (by name or runtime ID), watching for a song or sequence chip finishing, and watching for a specific instrument's notes being played.

@@ -45,7 +45,7 @@ The **Sound Banks** button in the toolbar shows sounds and sound banks you can d
 - The **play button** on a card previews the sound, or every sound in a bank one after another. Click it again (it becomes a stop button) to stop. With the Sound tab's DIM option on, previews play at the DIM volume.
 - Click a card to open the **Import Sound Bank** popup for the open project: pick which sounds to import and, when some share a name with sounds already in the project, tick **Replace existing** to replace those (leave it off to add them as new sound effects). A single sound has no checkboxes, only Replace existing when its name is already taken.
 
-The sounds come from the `soundbanks` folder of VCS Game Maker's GitHub repository (and the folders inside it): `.vcssnd` files are single sounds, `.vcsbnk` files are banks. Like the examples, they are checked once each time the app starts, stored in your browser, and listed offline from the stored copies. The screen you were on is kept when you refresh the page.
+The sounds come from the `soundbanks` folder of the [vcs-game-maker-content](https://github.com/NickR-Git/vcs-game-maker-content) repository (and the folders inside it): `.vcssnd` files are single sounds, `.vcsbnk` files are banks. Like the examples, they are checked once each time the app starts, stored in your browser, and listed offline from the stored copies. The screen you were on is kept when you refresh the page.
 
 ## Example Projects
 
@@ -53,4 +53,4 @@ The **Example Projects** button in the toolbar shows a grid of example projects:
 
 Click an example card to open view details about the example project. **Open example** loads it, **Close** dismisses the popup.
 
-The examples come from the `examples` folder of VCS Game Maker's GitHub repository (there are none published at the moment, so the list is empty). Once each time the app starts, it checks that repo: new or changed `.vcsgm` files are downloaded and stored in your browser. The list works offline from the stored copies; the first start needs an internet connection.
+The examples come from the `examples` folder of the [vcs-game-maker-content](https://github.com/NickR-Git/vcs-game-maker-content) repository. Once each time the app starts, it checks that repo (the address is shown while it downloads): new or changed `.vcsgm` files are downloaded and stored in your browser. The list works offline from the stored copies; the first start needs an internet connection.
