@@ -73,7 +73,7 @@ With the DPC+ kernel a sound card plays on the DPC+ sound chip instead of the TI
 - **Waveform editor** — in place of the sound type, each card has a row of waveform type icons (sine, square, sawtooth, triangle, noise, pulse, buzzy, rough, the TIA types and custom) above a bar graph of the 32 samples. Drag the bars to draw a waveform. The **bars** dropdown (4, 8, 12, 16...) sets how many bars the graph uses, so longer sounds can have finer shapes.
 - **Frequency** — a piano-key selector instead of the TIA divider. Only the pitches the chip's frequency table holds can be played.
 - **Instrument, sound or percussion** — each card is one of the three kinds. Percussion sounds always go in the Hit row of the piano roll.
-- **Channels** — Ch0 voice 1, 2 and 3 are chip voices (up to three sounds at once, interleaving with music by priority per voice); **Channel 1 (TIA)** keeps the TIA sound types and has its own preview. The chip's output is shared out (volume 15 for one voice, 8 + 7 for two, 5 + 5 + 5 for three).
+- **Channels** — Ch0 voice 1, 2 and 3 are chip voices (up to three sounds at once, interleaving with music by priority per voice); **Channel 1 (TIA)** keeps the TIA sound types and previews separately. The chip's output is shared out (volume 15 for one voice, 8 + 7 for two, 5 + 5 + 5 for three).
 - **Preview** — plays the sound the way the chip does, at its 4-bit quality and pitches.
 - **Converting** — switching a project between kernels converts its sounds as closely as possible; a DPC+ sound that cannot be made a standard one shows a message. Sound banks remember the kernel they were made for and show it on their cards (a file without that is taken as Standard).
 
