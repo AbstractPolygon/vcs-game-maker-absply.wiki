@@ -24,6 +24,16 @@ Click **Reset to Defaults** to put every setting back to its default value in on
 
 **Playfield vertical resolution** — How many rows tall your playfield is, up to 32. Values that don't evenly divide 96 (3, 4, 6, 8, 12, 16, 24, 32) may leave a small gap at the bottom of the screen.
 
+## DPC+ kernel
+
+Setting the kernel to **DPC+** (an ARM coprocessor cartridge, run in the 6502.ts emulator) changes what the Options tab offers and how a project compiles:
+
+- **Superchip, per-row Player colors and the other standard-kernel playfield tricks are hidden.** The Superchip toggle keeps its setting (it comes back if you return to the standard kernel) but is ignored while DPC+ is on.
+- **Playfield resolution** is a separate setting from the standard kernel's, with a preset dropdown above it. DPC+ can draw many different row counts; the default matches the standard kernel without Superchip.
+- **Variables:** DPC+ has 9 extra variables (var0 to var8), and the memory of the sprites a project does not use is handed out as variables too. The Variable and Math categories get **Push**, **Pull** and **Stack position** blocks for DPC+'s 256-byte variable stack.
+- **Players 2 to 9:** the Player blocks (position, animation, size, color, Fire, Seek, Inertia, Bounce, Collided and Undo last move) offer Player 2 to 9 while DPC+ is on. Each one used costs 4 variables, and the highest one used decides how many of the other sprites' variables stay free.
+- **Not available:** the Title Screen Kernel, the Text Minikernel and custom score fonts are skipped on DPC+. Player rainbow colors and ROM noise only work on Player 0.
+
 ## Kernel Options
 
 **Use 16-bit random number generator** — Widens how long the random number sequence runs before it starts visibly repeating. Every Random block still reads the same underlying random value either way; this only affects how long it takes before that sequence starts to repeat. Costs one extra variable.

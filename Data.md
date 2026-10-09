@@ -41,6 +41,7 @@ Click the icon button next to a value to open a menu of every way that one cell 
 8. **Sound effect** — a dropdown of your Sound tab entries.
 9. **Song** — a dropdown of your Music tab's songs.
 10. **Text string** — a dropdown of your Text tab's entries.
+11. **Data table** — a dropdown of the names of your data tables, storing whichever one you pick's ID, so a cell can point at another table. Read it back with the "Data table ID" block to choose a table at runtime.
 
 These dropdown formats are a convenience for building tables that reference other parts of your project (e.g. "which background to show at each level") without having to look up and type an ID by hand.
 

@@ -32,6 +32,8 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 
 Standard Blockly variable blocks (get/set/change) for your named variables, created via the "Create variable" button in this category. Variable count is limited by available RAM - see the Options tab.
 
+With the DPC+ kernel, the Math category also has **Push [variable]**, **Pull [variable]** and **Stack position [n]** blocks for its 256-byte variable stack.
+
 ## Sprites
 
 Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by" block for their properties. Player 0/1 and Missile 0/1 are single combined block types with a dropdown to pick which one, recoloring to match (red for 0, blue for 1). The Ball keeps its own block type.
@@ -41,6 +43,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 - **Player 0/1 set Visibility to [n]** — shows or hides the player. Write-only.
 - **Player 0/1 Frame** — current animation frame. Read-only.
 - **Player 0/1 Width/quantity** — the width/quantity code the **Player set width/quantity** block last set, as a number from 0 to 7: 0 one copy, 1 two close copies, 2 two medium copies, 3 three close copies, 4 two wide copies, 5 double-size, 6 three medium copies, 7 quad-size. Read-only (a choice of the Player getter block, along with X, Y, Height, Color, Animation, Horizontal flip and Frame).
+- **Players 2 to 9 (DPC+ only)** — with the DPC+ kernel the Player dropdown also lists Players 2 to 9, which have X, Y, Height, Width/quantity, Horizontal flip, Frame, Animation, Visibility and Color, play animations, and can be used in Fire, Seek, Inertia, Bounce, Collided and Undo last move. A Player 2 to 9 starts on screen at a spot spread across the screen and has a fixed starting color; its color can only be set to a fixed color. Collision with Players 2 to 9 compares bounding boxes after the hardware says a virtual sprite was touched, so it is approximate; against the playfield it reports whether any of the virtual sprites touched it.
 - **Missile 0/1 / Ball [X / Y / Height]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes that property.
 - **Missile 0/1 set Width to [n]** — sets width (1/2/4/8 px) from a plugged-in value.
 - **Ball set Width to [n]** — sets the ball's width.
@@ -189,6 +192,7 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 - **Playfield collision column** / **Playfield collision row** — the pixel found by the last "Find playfield pixel" block that ran. Only meaningful right after it runs in the same frame.
 - **Background clear all pixels** — turns off every playfield pixel at once.
 - **Background rainbow colors, offset [n]** — gives every playfield row a different color, reading raw ROM bytes the same way the player rainbow colors block does. Leave the offset unplugged (or plug in the frame counter) for an automatically shimmering pattern, or plug in a number or variable to hold or scroll the pattern yourself. It needs **Playfield row colors** turned on in Options; without it the block does nothing.
+- **Background scroll colors [direction]** — scrolls only the playfield row colors and leaves the pixels where they are, with the same Up/Down/Up (2x)/Down (2x) directions and **stop at top/bottom edge** option as Background scroll. It needs per-row playfield colors turned on. With DPC+ the colors move a scanline at a time; the standard kernel moves them a whole playfield row at a time, since each playfield row has one color.
 - **Stop background rainbow colors** — stops it and puts the playfield rows back to the row colors of the background that is loaded (the colors set for it on the Background tab). The playfield pixels are left alone.
 - **Background scroll [direction]** — scrolls the background left, right, up, down, or up/down by 2 pixels. Down moves the background down and Up moves it up, whatever its height. Up/down can scroll through a background taller than the screen (set its height on the Background tab); "stop at top/bottom edge" stops on the first/last row, otherwise it wraps around. "scroll playfield colors" moves each row's color with its pixels (see the [Background page](Background)).
 - **Set background scroll to row [n]** — starts or jumps the scroll at row n of a background taller than the screen (0 = top, clamped to the last scrollable row).
