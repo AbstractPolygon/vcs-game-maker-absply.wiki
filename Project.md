@@ -42,6 +42,7 @@ Fill in the details about you and your game. These are saved as part of the proj
 
 The **Sound Banks** button in the toolbar shows sounds and sound banks you can download from GitHub and bring into the open project. Each card shows the sound's name (for a single sound, the name saved in its file) or the bank's file name, whether it is a sound or a bank, and for a bank how many sounds it holds and their names.
 
+- The **Search** field above the cards (next to the **Show** dropdown) narrows them down as you type: every word you enter has to appear in a card's name, developer, kernel or sound names.
 - The **play button** on a card previews the sound, or every sound in a bank one after another. Click it again (it becomes a stop button) to stop. With the Sound tab's DIM option on, previews play at the DIM volume.
 - Click a card to open the **Import Sound Bank** popup for the open project: pick which sounds to import and, when some share a name with sounds already in the project, tick **Replace existing** to replace those (leave it off to add them as new sound effects). A single sound has no checkboxes, only Replace existing when its name is already taken.
 
@@ -50,6 +51,8 @@ The sounds come from the `soundbanks` folder of the [vcs-game-maker-content](htt
 ## Example Projects
 
 The **Example Projects** button in the toolbar shows a grid of example projects: each card has a screenshot, the project's title, version and developer.
+
+The **Search** field above the cards narrows them down as you type: every word you enter has to appear in a card's name, title, developer, version, kernel or description.
 
 Click an example card to open view details about the example project. **Open example** loads it, **Close** dismisses the popup.
 
