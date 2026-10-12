@@ -5,7 +5,6 @@ The Actions tab is where you build your game's logic with <a href="https://devel
 ## Search
 
 - **Search** (the first category in the toolbox) — a search field for the block library. Type part of a block's name and the matching blocks appear in the flyout, ready to drag onto the workspace. **Ctrl+B** jumps straight to it.
-- **Copy and paste** — **Ctrl+C** / **Ctrl+X** / **Ctrl+V** (**Cmd** on Mac) copy, cut and paste the selected blocks. They also go on the system clipboard, so blocks copied in one browser window can be pasted into another, even when the two windows don't share storage (a different browser or profile, or the desktop app next to the web app). Pasting uses the browser's paste event, so you are never asked for clipboard permission.
 - **Search the workspace** — **Ctrl+F** (**Cmd+F** on Mac) opens a search box that finds and highlights blocks already placed on your workspace. **Escape** or the close button closes it.
 
 ## Logic
