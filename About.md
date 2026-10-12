@@ -7,14 +7,20 @@ VCS Game Maker is a no-code environment for building Atari 2600 games. Build you
 
 ## Contributors
 
-- **Haroldo de Oliveira Pinheiro** — Creator of VCS Game Maker · [github.com/haroldo-ok](https://github.com/haroldo-ok)
-- **Nick R. / AbstractPolygon** — Contributor · [abstractpolygon.com](https://abstractpolygon.com)
+- **Haroldo de Oliveira Pinheiro** — Creator of VCS Game Maker  
+  [github.com/haroldo-ok](https://github.com/haroldo-ok)
+- **Nick R. / AbstractPolygon** — Contributor  
+  [abstractpolygon.com](https://abstractpolygon.com)
 
 ## Supported Kernels/Minikernels
 
-- **Standard Kernel** — batari Basic's built-in playfield/sprite kernel · [github.com/batari-Basic/batari-Basic](https://github.com/batari-Basic/batari-Basic)
-- **DPC+ Kernel (Experimental)** — batari Basic's DPC+ kernel, for the Harmony/Melody cartridge format · [github.com/batari-Basic/batari-Basic](https://github.com/batari-Basic/batari-Basic)
-- **Titlescreen Kernel** — By RevEng · [forums.atariage.com](https://forums.atariage.com/topic/169819-the-titlescreen-kernel/)
-- **Text Minikernel** — Adapted from Karl G's Text Minikernel · [forums.atariage.com](https://forums.atariage.com/topic/287652-text-minikernel/)
+- **Standard Kernel** — batari Basic's built-in playfield/sprite kernel  
+  [github.com/batari-Basic/batari-Basic](https://github.com/batari-Basic/batari-Basic)
+- **DPC+ Kernel (Experimental)** — batari Basic's DPC+ kernel, for the Harmony/Melody cartridge format  
+  [github.com/batari-Basic/batari-Basic](https://github.com/batari-Basic/batari-Basic)
+- **Titlescreen Kernel** — By RevEng  
+  [forums.atariage.com](https://forums.atariage.com/topic/169819-the-titlescreen-kernel/)
+- **Text Minikernel** — Adapted from Karl G's Text Minikernel  
+  [forums.atariage.com](https://forums.atariage.com/topic/287652-text-minikernel/)
 
 Dependency updates are kept current automatically by [Dependabot](https://github.com/dependabot).
