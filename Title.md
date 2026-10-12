@@ -18,7 +18,7 @@ Click **Add a new title screen page** at the bottom to add a page. Each page has
 - **ID** — a permanent number, separate from the name or list position.
 - **Background color** — the page's background/playfield color, set via the swatch next to its name.
 - **Duplicate this title screen** — copies the page with all its graphics, as long as enough copies of each graphic type are left in the pool.
-- **Test this title screen in the emulator** (play icon) — compiles just this page into a small throwaway ROM and shows it in the emulator preview, without touching the real project's compiled ROM, "ROM up to date" status, or Generated Code tab content.
+- **Test this title screen in the emulator** (play icon) — compiles just this page into a small throwaway ROM and shows it in the emulator preview.
 - **Delete this page** — asks for confirmation. Only shown when there's more than one page.
 
 Click the chevron in the top-left corner to collapse a page down to just its name row. Drag the strip at the top of a page card to reorder pages in the list.
