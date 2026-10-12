@@ -1,4 +1,4 @@
-The collapsible panel on the right side of the app runs your compiled ROM live in a built-in emulator, and shows how much of the ROM's capacity your project is using. Two emulators are built in: [6502.ts](https://github.com/6502ts/6502.ts) (the default: fast, with screen effects and the debug info below) and [gopher2600](https://github.com/jetsetilly/gopher2600) (cycle-exact). The **Emulator Settings** button picks between them.
+The collapsible panel on the right side of the app runs your compiled ROM live in a built-in emulator, and shows how much of the ROM's capacity your project is using. Two emulators are built in: <a href="https://github.com/6502ts/6502.ts" target="_blank" rel="noopener">6502.ts</a> (the default: fast, with screen effects and the debug info below) and <a href="https://github.com/jetsetilly/gopher2600" target="_blank" rel="noopener">gopher2600</a> (cycle-exact). The **Emulator Settings** button picks between them.
 
 <img width="317" height="392" alt="image" src="images/3a2529bd-6709-4149-a201-a98eaf66b65e.png" />
 
@@ -56,7 +56,7 @@ The live emulator display itself. Below the screen are buttons representing the 
 ## ROM buttons
 
 - **Update ROM** / **ROM up to date** — compiles your current project into a ROM and loads it into the emulator. Shows "Update ROM" (highlighted) whenever your blocks have changed since the last build; "ROM up to date" once it's current.
-- **Test in Stella** — (desktop app only) launches your last-compiled ROM directly in the [Stella](https://stella-emu.github.io/) emulator, using a Stella install path configured elsewhere in the app. Disabled until a ROM has been compiled at least once.
+- **Test in Stella** — (desktop app only) launches your last-compiled ROM directly in the <a href="https://stella-emu.github.io/" target="_blank" rel="noopener">Stella</a> emulator, using a Stella install path configured elsewhere in the app. Disabled until a ROM has been compiled at least once.
 - **Save ROM** — saves the last-compiled ROM as a `.bin` or `.a26` file (the same raw ROM image either way; `.a26` is the usual name for an Atari 2600 ROM). In browsers with a save window that has a "Save as type" list (Chrome, Edge) you pick the type there; in others the button opens a small menu to pick `.bin` or `.a26`. The file is named after the Project tab's Title and Version (for example `My_Game_1-0-0`), or `compiled-rom` when there is no Title. Disabled until a ROM has been compiled at least once.
 
 ## ROM capacity

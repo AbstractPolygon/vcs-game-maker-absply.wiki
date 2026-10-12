@@ -1,4 +1,4 @@
-The Text tab defines named **text messages** that your game can display in place of the score, using the [Text minikernel](https://forums.atariage.com/topic/287652-text-minikernel/) — a five-line, 12-character-wide message display drawn with the same hardware area the score digits normally use.
+The Text tab defines named **text messages** that your game can display in place of the score, using the <a href="https://forums.atariage.com/topic/287652-text-minikernel/" target="_blank" rel="noopener">Text minikernel</a> — a five-line, 12-character-wide message display drawn with the same hardware area the score digits normally use.
 
 With the score hidden on the standard kernel, text starts closer to the playfield (the gap that was left for the score row is gone, and DPC+ uses the same spacing). On the standard kernel, text can also show on [Title](Title) screen pages: while a "Show text" message is active, a text row is drawn at the bottom of each title page that has room left after its graphics. DPC+ does not have the title screen kernel.
 

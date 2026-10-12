@@ -1,4 +1,4 @@
-The Actions tab is where you build your game's logic with [Blockly](https://developers.google.com/blockly) blocks, organized into categories down the left side (the "toolbox").
+The Actions tab is where you build your game's logic with <a href="https://developers.google.com/blockly" target="_blank" rel="noopener">Blockly</a> blocks, organized into categories down the left side (the "toolbox").
 
 <img alt="Desktop 2026-10-03 5-07-51 PM-164" src="https://github.com/user-attachments/assets/0f9e535b-a593-4358-a92f-95cc83e69951" />
 
