@@ -39,6 +39,7 @@ Fill in the details about you and your game. These are saved as part of the proj
 - **Project Description** — Free-form notes about your game.
 
 ## Sound Banks
+<img width="890" height="598" alt="image" src="https://github.com/user-attachments/assets/7bc63087-3f37-4139-bb90-f83e9bdad3d3" />
 
 The **Sound Banks** button in the toolbar shows sounds and sound banks you can download from GitHub and bring into the open project. Each card shows the sound's name (for a single sound, the name saved in its file) or the bank's file name, whether it is a sound or a bank, and for a bank how many sounds it holds and their names.
 
