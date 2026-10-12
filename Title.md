@@ -10,6 +10,8 @@ The Title tab holds one or more **title screen pages** — full-screen bitmap gr
 
 ## Pages
 
+<img width="716" height="275" alt="image" src="https://github.com/user-attachments/assets/2d3d545d-d3ef-42d0-8e4a-0bb227272330" />
+
 Click **Add a new title screen page** at the bottom to add a page. Each page has:
 
 - **Page name** — shown in the "Draw title screen" block's dropdown.
