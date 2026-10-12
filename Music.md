@@ -3,6 +3,7 @@
 The Music tab builds **songs**: a sequence of reusable **patterns**, each holding one or more **instrument tracks** of notes, played back using Sound tab presets as instruments.
 
 ## Toolbar
+<img width="364" height="34" alt="image" src="https://github.com/user-attachments/assets/5127d95e-741b-425f-9b4c-bb6a98b00bd7" />
 
 The toolbar above the song starts with two **song bank** icons (the same database icons as the Sound tab's sound bank):
 
