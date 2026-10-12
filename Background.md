@@ -25,7 +25,7 @@ Click the chevron in the top-left corner to collapse a background card. Drag the
 - **Copy this background's row colors only** / **Paste copied row colors only** — (only shown with per-row playfield colors enabled) copies just the color strip, leaving the pixel image alone.
 - **Delete this background** — asks for confirmation, then removes it. Only shown when there's more than one background in the project.
 
-The **Play** button on a background card (left of the delete button) previews just that background in the emulator, without building or changing your real ROM. The background's name is shown on the first line of the Text Minikernel.
+The **Play** button on a background card (left of the delete button) previews just that background in the emulator, without building or changing your ROM. The background's name is shown on the first line of the Text Minikernel.
 
 ## Per-row playfield colors
 
@@ -40,7 +40,7 @@ On the Actions tab, the Background category has blocks for:
 - **Background** / **Background set to [name]** — read or select which background is currently shown, picked from a dropdown of names.
 - **Background set [Background/Playfield] color to [color]** / **Get [Background/Playfield] color** — set or read the background or playfield color directly.
 - **Fade [Background/Playfield] color to [color] over [n] frames** — starts fading that color toward the given target, same hue, brightness automatically climbing or dropping from wherever it currently is. Only needs to be triggered once - the fade keeps running by itself every frame afterward, even from inside an "if" block that only briefly becomes true, until it reaches the target and stops.
-- **Fade playfield rows from [color] up/down to playfield colors over [n] frames** — starts every playfield row at the brightness of the chosen color (pick it with the color picker block) and fades each one up or down to its real row color from the editor, in four steps over roughly this many frames. Needs per-row playfield colors turned on (Options tab). Only needs to be triggered once; switching backgrounds cancels it.
+- **Fade playfield rows from [color] up/down to playfield colors over [n] frames** — starts every playfield row at the brightness of the chosen color (pick it with the color picker block) and fades each one up or down to its row color from the editor, in four steps over roughly this many frames. Needs per-row playfield colors turned on (Options tab). Only needs to be triggered once; switching backgrounds cancels it.
 - **When [Background/Playfield] color has finished fading** — runs the connected blocks once, the moment a matching fade reaches its target color.
 - **Is [Background/Playfield] color fade active?** — true from the moment a matching fade triggers until it reaches its target, false otherwise.
 - **Background get pixel at X [x] and Y [y]** — reads a single playfield pixel (usable in an "if" statement).
