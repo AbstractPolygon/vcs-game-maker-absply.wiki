@@ -4,8 +4,8 @@ The Title tab holds one or more **title screen pages** — full-screen bitmap gr
 
 ## Toolbar
 
-- **Quick color palette** — pick a color here to paint with it directly in a graphic's color strip. Shared with the Background and Sprites tabs' quick colors.
 - See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
+- **Quick color palette** — pick a color here to paint with it directly in a graphic's color strip. Shared with the Background and Sprites tabs' quick colors.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/application-export.svg?v=3" width="24" height="34" align="top" alt="application export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/application-import.svg?v=3" width="24" height="34" align="top" alt="application import icon">  
 **Export title screen** / **Import title screen** — saves the selected page, with all its graphics, to a `.vcstitle` file, or loads one from a file as a new page. Importing a page whose name matches an existing page replaces that page instead of adding a second one.
