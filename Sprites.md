@@ -28,7 +28,7 @@ Each animation holds one or more frames, each 8 pixels wide:
 
 ### Previewing an animation
 
-The **Play** button on an animation card (left of the delete button, like on Title screen cards) previews that animation in the emulator without building or changing your real ROM. The animation's name is shown on the first line of the Text Minikernel.
+The **Play** button on an animation card (left of the delete button, like on Title screen cards) previews that animation in the emulator without building or changing your ROM. The animation's name is shown on the first line of the Text Minikernel.
 
 Click **Add animation frame** (the **+** at the end of the frame list) to add a new frame. If a frame in that animation is selected, the new frame is a copy of it (pixels, row colors and duration) placed right after it; with none selected it is a copy of the last frame, added at the end.
 
