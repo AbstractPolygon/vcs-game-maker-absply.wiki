@@ -99,7 +99,7 @@ The piano roll's toolbar, left to right:
 - **Zoom** — **Fit** (scales the roll to the pattern's length), the current percentage, **Zoom out**, a slider (25% to 1600%) and **Zoom in**. They resize the piano roll's step width.
 - **Export pattern** (**Shift+E**) / **Import pattern** (**Shift+I**), **Loop**, **Stop** and **Play this pattern** (**Shift+Space**) — the same pattern controls as in the Pattern card, repeated here so they stay reachable while the Instruments section is expanded.
 
-## DPC+ music {#dpc-music}
+## DPC+ music
 
 With the DPC+ kernel the Music tab's notes play on the sound chip's three voices (channels 0, 2 and 3) plus the TIA's channel 1. The piano roll only offers the notes the chip can play, instruments use the waveform drawn on their sound card, and arpeggio intervals are semitones. Percussion goes in the Hit row. An envelope on an arpeggio applies to the last step only.
 
