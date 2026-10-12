@@ -21,10 +21,10 @@ This wiki documents what each tab in the app does.
 - **[Generated](Generated)** — the batari Basic source code the app has generated from your project.
 - **[Options](Options)** — project-wide settings: ROM size, kernel features, compiler tuning, and app preferences.
 - **[Project](Project)** — saving, loading, and starting projects, plus the project's title/version/description metadata.
+- **[About](About)** — what VCS Game Maker is, who develops it, and the kernels it uses.
 
 ## Other pages
 
 - **[Graphic Editor Toolbar](Graphic-Editor-Toolbar)** — the drawing tools shared by every pixel grid.
 - **[Emulator](Emulator)** — a collapsible emulator preview pane: playback controls and ROM capacity info.
 - **[Console](Console)** — the compile log/console pane along the bottom: build progress and error messages.
-- **[About](About)** — what VCS Game Maker is, who develops it, and the kernels it uses.
