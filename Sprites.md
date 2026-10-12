@@ -2,8 +2,8 @@ The Sprites tab defines a single, shared pool of **animations** — named sequen
 
 ## Toolbar
 
-- **Quick color palette** — only shown when either player's per-row sprite colors option is enabled (Options tab); saved with the project; pick a color here to paint with it directly in a frame's row-color strip. Shared with the Background tab's quick colors.
 - See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
+- **Quick color palette** — only shown when either player's per-row sprite colors option is enabled (Options tab); saved with the project; pick a color here to paint with it directly in a frame's row-color strip. Shared with the Background tab's quick colors.
 
 ## Animations
 
