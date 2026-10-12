@@ -43,11 +43,8 @@ Click the **+** button in the bottom-right corner to add a new song. Each card h
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/target.svg" width="18" height="22" align="top" alt="target icon">  
 **Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern automatically follows playback as the song moves through its sequence.
 
-&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon">  
-**Loop** — loops this song's preview playback until stopped.
-
-&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon">  
-**Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — preview this song directly in the browser. A playing song keeps going if you switch to another tab - come back and press **Stop** to end it. Space toggles between the two depending on whether the song is currently playing.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon">  
+**Loop** / **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — the playback controls for this song, previewed directly in the browser. **Loop** repeats the song's preview playback until stopped. A playing song keeps going if you switch to another tab - come back and press **Stop** to end it. Space toggles between Stop and Play depending on whether the song is currently playing.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg" width="18" height="22" align="top" alt="delete icon">  
 **Delete this song** — asks for confirmation. Only shown when there's more than one song.
