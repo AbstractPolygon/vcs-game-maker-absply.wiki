@@ -13,6 +13,7 @@ Only Custom and Squish Custom show the digit-drawing editors - every preset (inc
 
 - **Score background color** — the score row's background color, independent of the playfield. Click "Use background color" to instead always track the live background color, including any runtime changes from a "Background: set color" block, rather than a fixed color. Only takes effect when the Text Minikernel is in use elsewhere in the project (e.g. a "Show text" block) - the standard score bar's background is otherwise fixed at compile time regardless of this setting. With the DPC+ kernel the setting always takes effect, and a "Score set background color" block changes it while the game runs.
 - **Add score padding** (Custom/Squish Custom only) — 0, 1, or 2 extra scanlines of the score row's background color, drawn right after the score digits finish and before whatever draws next.
+- **5 score digits** — a switch next to the score fade option. On, the score shows five digits instead of six: the leftmost digit is left out (so scores up to 99999 show in full) and the five that remain are centered. It applies to the standard kernel, the DPC+ kernel and the Text Minikernel's score digits. On DPC+ the digits sit a few pixels left of the standard kernel's.
 
 ## Drawing custom digits
 

@@ -34,7 +34,7 @@ Working with a selection:
 
 - Switching to a drawing tool (Pencil, Eraser, Fill, Line, Rectangle, Oval) from a selection tool or Move also clears the selection. Switching between the selection tools and Move keeps it.
 - **Escape** — clears the current selection (and cancels an in-progress, not-yet-closed polygon).
-- **Delete** / **Backspace** — clears the pixels inside the current selection (the selection itself stays, so you can move or delete again). Does nothing with no selection.
+- **Delete** / **Backspace** — clears the pixels inside the current selection (the selection itself stays, so you can move or delete again). Does nothing with no selection, and never asks to delete the card the graphic belongs to.
 - Clicking anywhere outside the graphic's canvas (other than on this toolbar, so switching tools keeps your selection) deselects the selection tools too.
 
 ## Mirror and flip

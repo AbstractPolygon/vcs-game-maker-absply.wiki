@@ -50,7 +50,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 **Player 0/1-only blocks:**
 
-- **Player 0/1 Animation [name]** — looks up an animation by name for "...Animation set to."
+- **Animation [name]** — looks up an animation by name for "...Animation set to." It takes the color of the player block it is plugged into.
 - **Player 0/1 animation [Play/Pause]** — pauses or resumes animation playback.
 - **Player 0/1 set width/quantity to [option]** — sets NUSIZ: 1/2/3 copies, double, or quad size.
 - **Player 0/1 display ROM noise, offset [n] height [n] rows** — shows raw ROM bytes as the graphic (Yars' Revenge "neutral zone" effect).

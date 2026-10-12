@@ -15,6 +15,7 @@ Click the **+** button in the bottom-right corner to add a new background graphi
 - **Background name** — shown in the "Background" dropdown wherever you select it in your blocks.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
 - The pixel grid itself — 32 pixels wide, and as many rows tall as the playfield's current resolution: 12 rows by default (11 are visible at once; the 12th is the hidden row that scrolls into view with the playfield scroll blocks), or the Options tab's Superchip RAM "pfres" setting if that's enabled. Backgrounds saved with 11 rows get the extra blank row when opened here.
+- **pfres** (DPC+ kernel only, in the same row as the background name) — how many rows this background has on screen, 1 to 192. Left empty it uses the project's pfres from the Options tab. Every background can have a different row count: the playfield scroll, box, collision and sprite blocks all follow the background currently showing, and the card's aspect ratio follows its row count.
 
 Click the chevron in the top-left corner to collapse a background card. Drag the strip at the top of a card to reorder backgrounds in the list. After a reorder the backgrounds are renumbered 1, 2, 3... by their new position, and everything that referred to one by its ID is updated to the new ID: **Background** select blocks, the **Background** value block, a plain number plugged straight into **Background set to**, and Data table cells set to the Background format. A background number held in a variable or worked out by a calculation can't be followed, so check blocks that use one.
 
@@ -28,7 +29,7 @@ The **Play** button on a background card (left of the delete button) previews ju
 
 ## Per-row playfield colors
 
-If the Options tab's "per-row playfield colors" (pfcolors) setting is enabled, each background gets its color strip alongside the pixel grid, one color per row. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. Turning this option off doesn't delete any colors already picked, they're kept in case pfcolors is turned back on later. **Clear** resets both the pixels and the row colors back to their defaults.
+If the Options tab's "per-row playfield colors" (pfcolors) setting is enabled, each background gets its color strip alongside the pixel grid, one color per row. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. The Eraser tool sets a row's color back to white. Turning this option off doesn't delete any colors already picked, they're kept in case pfcolors is turned back on later. **Clear** resets both the pixels and the row colors back to their defaults.
 
 ## Using backgrounds from your blocks
 
