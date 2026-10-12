@@ -8,7 +8,7 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 ## Refresh emulator / Full screen / Screenshot
 
 - **Refresh emulator** reloads the whole app page - a fix for the rare case where the emulator preview itself disappears or gets stuck. You'll need to click **Update ROM** again afterward, since reloading the page clears the emulator's currently loaded ROM.
-- The **full screen icon** (left of the camera icon) shows the emulator picture full screen at its real proportions. Press Esc to leave.
+- The **full screen icon** (left of the camera icon) shows the emulator picture full screen. Press Esc to leave.
 - The **camera icon** (left of the keyboard mapping icon) saves what the emulator is showing as a PNG named `screenshot-<date>-<time>.png`. If no ROM has been run yet, it says there is no picture to capture.
 
 ## Keyboard mapping
@@ -51,7 +51,7 @@ While a ROM compiles, the emulator and its sound stop until the build finishes.
 ## The game screen
 <img width="436" height="455" alt="image" src="images/48d40639-3b53-4977-8042-f9b1a3b30d28.png" />
 
-The live emulator display itself. Below the screen are buttons representing the 2600's switches: **Power** (turns green while on), **Color/B&W**, **P1/P2 difficulty**, and **Select**/**Reset** (hold down to activate, same as the real switches).
+The live emulator display itself. Below the screen are buttons representing the 2600's switches: **Power** (turns green while on), **Color/B&W**, **P1/P2 difficulty**, and **Select**/**Reset**.
 
 ## ROM buttons
 
