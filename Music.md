@@ -9,19 +9,26 @@ The Music tab builds **songs**: a sequence of reusable **patterns**, each holdin
 
 The toolbar above the songs has these tools, left to right:
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/database-export.svg" width="18" height="22" align="top" alt="database export icon"> **Export song bank** — saves every song in the project, plus the Sound tab instruments they use, into a single `.vcsmus` file (the same database icon as the Sound tab's sound bank).
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/database-export.svg" width="18" height="22" align="top" alt="database export icon">  
+**Export song bank** — saves every song in the project, plus the Sound tab instruments they use, into a single `.vcsmus` file (the same database icon as the Sound tab's sound bank).
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/database-import.svg" width="18" height="22" align="top" alt="database import icon"> **Import song bank** — loads a song bank file. A song whose name matches one already in the project has its contents replaced (it keeps its ID, so blocks pointing at it still work); every other song in the file is added as a new song. Instruments are matched by name, like importing a single song.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/database-import.svg" width="18" height="22" align="top" alt="database import icon">  
+**Import song bank** — loads a song bank file. A song whose name matches one already in the project has its contents replaced (it keeps its ID, so blocks pointing at it still work); every other song in the file is added as a new song. Instruments are matched by name, like importing a single song.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg" width="18" height="22" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg" width="18" height="22" align="top" alt="import icon"> **Export song** / **Import song** — save or load the current song as a single `.vcsmus` file (older `.json` files still import).
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg" width="18" height="22" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg" width="18" height="22" align="top" alt="import icon">  
+**Export song** / **Import song** — save or load the current song as a single `.vcsmus` file (older `.json` files still import).
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/target.svg" width="18" height="22" align="top" alt="target icon"> **Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern follows playback as the song moves through its sequence.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/target.svg" width="18" height="22" align="top" alt="target icon">  
+**Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern follows playback as the song moves through its sequence.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon"> **Loop** — when on, the song's preview playback repeats until you stop it.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon">  
+**Loop** — when on, the song's preview playback repeats until you stop it.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon"> **Stop** (**Space**) — stops preview playback.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon">  
+**Stop** (**Space**) — stops preview playback.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon"> **Play the full pattern sequence** (**Space**) — plays the current song's whole sequence in the browser. While it plays, the button shows a speaker icon. Space toggles between Stop and Play.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon">  
+**Play the full pattern sequence** (**Space**) — plays the current song's whole sequence in the browser. While it plays, the button shows a speaker icon. Space toggles between Stop and Play.
 
 - **DIM** — the switch and volume slider described below.
 
@@ -36,15 +43,20 @@ Click the **+** button in the bottom-right corner to add a new song. Each card h
 - **Song name** / **Tempo (BPM)** — the song's name and default tempo.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg" width="18" height="22" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg" width="18" height="22" align="top" alt="import icon"> **Export** / **Import** — save or load a whole song as a `.vcsmus` file (older `.json` files still import).
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg" width="18" height="22" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg" width="18" height="22" align="top" alt="import icon">  
+**Export** / **Import** — save or load a whole song as a `.vcsmus` file (older `.json` files still import).
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/target.svg" width="18" height="22" align="top" alt="target icon"> **Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern automatically follows playback as the song moves through its sequence.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/target.svg" width="18" height="22" align="top" alt="target icon">  
+**Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern automatically follows playback as the song moves through its sequence.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon"> **Loop** — loops this song's preview playback until stopped.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon">  
+**Loop** — loops this song's preview playback until stopped.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon"> **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — preview this song directly in the browser. A playing song keeps going if you switch to another tab - come back and press **Stop** to end it. Space toggles between the two depending on whether the song is currently playing.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon">  
+**Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — preview this song directly in the browser. A playing song keeps going if you switch to another tab - come back and press **Stop** to end it. Space toggles between the two depending on whether the song is currently playing.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg" width="18" height="22" align="top" alt="delete icon"> **Delete this song** — asks for confirmation. Only shown when there's more than one song.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg" width="18" height="22" align="top" alt="delete icon">  
+**Delete this song** — asks for confirmation. Only shown when there's more than one song.
 
 Click the chevron in the top-left corner to collapse a song down to just its name/tempo row. Drag the strip at the top of a card to reorder songs in the list.
 
@@ -52,7 +64,8 @@ Click the chevron in the top-left corner to collapse a song down to just its nam
 
 The order patterns play in for this song - a row of chips, each referencing one pattern:
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/plus.svg" width="18" height="22" align="top" alt="plus icon"> **Add pattern** — appends a chip for one of this song's patterns to the sequence.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/plus.svg" width="18" height="22" align="top" alt="plus icon">  
+**Add pattern** — appends a chip for one of this song's patterns to the sequence.
 
 - Click a chip to make it the active pattern shown/edited below.
 - **×N** on a chip / dragging its right-edge handle — repeats that pattern that many times in a row before moving to the next chip, without needing N separate identical chips.
@@ -66,14 +79,17 @@ The active pattern (picked via the Sequence chips, or the name field below) show
 
 - **Pattern name** — a combobox: pick an existing pattern from this song, or type a new name to create one.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/plus.svg" width="18" height="22" align="top" alt="plus icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-duplicate.svg" width="18" height="22" align="top" alt="content duplicate icon"> **Add pattern** / **Duplicate this pattern** — create a new empty pattern, or a copy of the current one.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/plus.svg" width="18" height="22" align="top" alt="plus icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-duplicate.svg" width="18" height="22" align="top" alt="content duplicate icon">  
+**Add pattern** / **Duplicate this pattern** — create a new empty pattern, or a copy of the current one.
 
 - **Length (steps)** — how many steps long the pattern is.
 - **Use pattern tempo** checkbox + **Tempo (BPM)** — override the song's tempo just for this pattern.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg" width="18" height="22" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg" width="18" height="22" align="top" alt="import icon"> **Export** (**Shift+E**) / **Import** (**Shift+I**) (a `.vcsmus` file; older `.json` files still import), **Loop**, **Stop** / **Play this pattern** (**Shift+Space** toggles between these two) — save/load just this one pattern as a standalone file, plus preview controls scoped to it.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg" width="18" height="22" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg" width="18" height="22" align="top" alt="import icon">  
+**Export** (**Shift+E**) / **Import** (**Shift+I**) (a `.vcsmus` file; older `.json` files still import), **Loop**, **Stop** / **Play this pattern** (**Shift+Space** toggles between these two) — save/load just this one pattern as a standalone file, plus preview controls scoped to it.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg" width="18" height="22" align="top" alt="delete icon"> **Delete this pattern** — only shown when the song has more than one pattern.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg" width="18" height="22" align="top" alt="delete icon">  
+**Delete this pattern** — only shown when the song has more than one pattern.
 
 Click the chevron in the top-left corner to collapse a pattern down to just its name/length/tempo row. Whether the Pattern Editor is open or collapsed is one setting for the whole tab - it stays as you left it when you pick a different pattern, or add or duplicate a pattern or song - and it starts collapsed each new browser session.
 
@@ -86,15 +102,20 @@ Each pattern holds one or more instrument tracks - one row of notes per track, a
 - **Instrument** — which Sound tab preset this track plays. Only sounds tagged with the Instrument icon on the Sound tab show up in this dropdown.
 - **Channel** — which of the two sound channels (0 or 1) this track plays on.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eye.svg" width="18" height="22" align="top" alt="eye icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eye-off.svg" width="18" height="22" align="top" alt="eye off icon"> **Show/Hide in piano roll** (eye icon) — hides this track's notes from the piano roll view without muting or deleting them.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eye.svg" width="18" height="22" align="top" alt="eye icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eye-off.svg" width="18" height="22" align="top" alt="eye off icon">  
+**Show/Hide in piano roll** (eye icon) — hides this track's notes from the piano roll view without muting or deleting them.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/alpha-m-box.svg" width="18" height="22" align="top" alt="alpha m box icon"> **Mute** — silences this instrument during playback, for every pattern in this song.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/alpha-m-box.svg" width="18" height="22" align="top" alt="alpha m box icon">  
+**Mute** — silences this instrument during playback, for every pattern in this song.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/alpha-s-box.svg" width="18" height="22" align="top" alt="alpha s box icon"> **Solo** — silences every OTHER instrument in this song during playback.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/alpha-s-box.svg" width="18" height="22" align="top" alt="alpha s box icon">  
+**Solo** — silences every OTHER instrument in this song during playback.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg" width="18" height="22" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg" width="18" height="22" align="top" alt="content paste icon"> **Copy this instrument's notes** / **Paste copied notes onto this instrument** — copies a whole track's notes onto another track (in this or another pattern/song).
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg" width="18" height="22" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg" width="18" height="22" align="top" alt="content paste icon">  
+**Copy this instrument's notes** / **Paste copied notes onto this instrument** — copies a whole track's notes onto another track (in this or another pattern/song).
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg" width="18" height="22" align="top" alt="delete icon"> **Remove this instrument row** — only shown when the pattern has more than one track.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg" width="18" height="22" align="top" alt="delete icon">  
+**Remove this instrument row** — only shown when the pattern has more than one track.
 
 Click the chevron next to "Instruments" to collapse the whole section down to a row of instrument chips - click a chip to make that instrument the active one.
 
@@ -111,23 +132,31 @@ The piano roll is where you actually place notes for a pattern - a grid with pit
 
 The piano roll's toolbar, left to right:
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg" width="18" height="22" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg" width="18" height="22" align="top" alt="redo icon"> **Undo** / **Redo** — steps back and forward through this pattern's edit history (name, tempo, step count, tracks/notes). Each pattern keeps a separate history.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg" width="18" height="22" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg" width="18" height="22" align="top" alt="redo icon">  
+**Undo** / **Redo** — steps back and forward through this pattern's edit history (name, tempo, step count, tracks/notes). Each pattern keeps a separate history.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/cursor-move.svg" width="18" height="22" align="top" alt="cursor move icon"> **Move** (**V**) — drag a placed note to a different pitch or step. With a selection made, dragging moves all the selected notes together.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/cursor-move.svg" width="18" height="22" align="top" alt="cursor move icon">  
+**Move** (**V**) — drag a placed note to a different pitch or step. With a selection made, dragging moves all the selected notes together.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/pencil.svg" width="18" height="22" align="top" alt="pencil icon"> **Draw** (**B**) — click a cell to place a note.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/pencil.svg" width="18" height="22" align="top" alt="pencil icon">  
+**Draw** (**B**) — click a cell to place a note.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eraser.svg" width="18" height="22" align="top" alt="eraser icon"> **Erase** (**E**) — click a placed note to remove it.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eraser.svg" width="18" height="22" align="top" alt="eraser icon">  
+**Erase** (**E**) — click a placed note to remove it.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-rectangle.svg" width="18" height="22" align="top" alt="select rectangle icon"> **Rectangle select** (**M**) — drag a box to select several notes; use **Move** to drag them together.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-rectangle.svg" width="18" height="22" align="top" alt="select rectangle icon">  
+**Rectangle select** (**M**) — drag a box to select several notes; use **Move** to drag them together.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/magnet.svg" width="18" height="22" align="top" alt="magnet icon"> **Note duration snap** (magnet icon) — toggles whether placing and resizing notes snaps to the slice count below, or moves freely.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/magnet.svg" width="18" height="22" align="top" alt="magnet icon">  
+**Note duration snap** (magnet icon) — toggles whether placing and resizing notes snaps to the slice count below, or moves freely.
 
 - **Slices per step** (dropdown) — how many equal slices each step is divided into for snapping.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/backup-restore.svg" width="18" height="22" align="top" alt="backup restore icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/magnify-minus-outline.svg" width="18" height="22" align="top" alt="magnify minus outline icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/magnify-plus-outline.svg" width="18" height="22" align="top" alt="magnify plus outline icon"> **Zoom** — **Fit** (scales the roll to the pattern's length), the current percentage, **Zoom out**, a slider (25% to 1600%) and **Zoom in**. They resize the piano roll's step width.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/backup-restore.svg" width="18" height="22" align="top" alt="backup restore icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/magnify-minus-outline.svg" width="18" height="22" align="top" alt="magnify minus outline icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/magnify-plus-outline.svg" width="18" height="22" align="top" alt="magnify plus outline icon">  
+**Zoom** — **Fit** (scales the roll to the pattern's length), the current percentage, **Zoom out**, a slider (25% to 1600%) and **Zoom in**. They resize the piano roll's step width.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg" width="18" height="22" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg" width="18" height="22" align="top" alt="import icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon"> **Export pattern** (**Shift+E**) / **Import pattern** (**Shift+I**), **Loop**, **Stop** and **Play this pattern** (**Shift+Space**) — the same pattern controls as in the Pattern card, repeated here so they stay reachable while the Instruments section is expanded.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg" width="18" height="22" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg" width="18" height="22" align="top" alt="import icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon">  
+**Export pattern** (**Shift+E**) / **Import pattern** (**Shift+I**), **Loop**, **Stop** and **Play this pattern** (**Shift+Space**) — the same pattern controls as in the Pattern card, repeated here so they stay reachable while the Instruments section is expanded.
 
 ## DPC+ music
 
