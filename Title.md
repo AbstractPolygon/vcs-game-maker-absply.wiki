@@ -25,7 +25,7 @@ Click the chevron in the top-left corner to collapse a page down to just its nam
 
 ## Graphics
 
-Each page holds one or more stacked graphic cards, drawn top to bottom. Click **Add graphic** to add one, picking its kernel type:
+Each page holds one or more stacked graphic cards, drawn top to bottom in the order they'll be displayed in by the Titlescreen kernel. Click **Add graphic** to add one, picking its kernel type:
 
 - **48x1** — 48 pixels wide, 1 scanline per row (half-height pixels), a single color for the whole graphic.
 - **48x2** — 48 pixels wide, 2 scanlines per row (square-ish pixels), a separate color per row.
