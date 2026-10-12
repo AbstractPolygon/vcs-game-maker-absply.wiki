@@ -22,7 +22,7 @@ With Custom or Squish Custom selected:
 <img alt="image" src="images/646384f2-c775-4fbf-93d4-4884b44dd521.png" />
 
 - **Use extra glyphs (10-15)** — adds 6 more drawable glyph slots beyond the ten decimal digits. Costs 48 extra bytes of ROM space.
-- Each digit has a pixel grid (8 pixels wide). See the <a href="https://github.com/NickR-Git/vcs-game-maker-absply/wiki/Graphic-Editor-Toolbar" target="_blank" rel="noopener">Graphic Editor Toolbar</a> page for a description of graphic editing tool functionality.
+- Each digit has a pixel grid (8 pixels wide). See the [Graphic Editor Toolbar](https://github.com/NickR-Git/vcs-game-maker-absply/wiki/Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
 - **Reset to default digits** — replaces all ten (or sixteen, with extra glyphs enabled) digits with the built-in default font's shapes, as a starting point to edit from.
 
 ## Using the score from your blocks

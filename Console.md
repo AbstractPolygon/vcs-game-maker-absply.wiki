@@ -24,4 +24,4 @@ If a build fails, the log adds a red **Build failed** (or **Failed to generate b
 - A compiler error is annotated with the actual offending line of generated bBasic/assembly source, so you can see exactly what the compiler choked on, not just a bare line number.
 - This error message persists (even across a next build attempt failing differently) until a build actually succeeds, so it doesn't disappear before you've had a chance to read it.
 
-If you hit an error you can't make sense of, the exact wording here is the most useful thing to include when asking for help or filing a <a href="https://github.com/haroldo-ok/vcs-game-maker/issues" target="_blank" rel="noopener">bug report</a>.
+If you hit an error you can't make sense of, the exact wording here is the most useful thing to include when asking for help or filing a [bug report](https://github.com/haroldo-ok/vcs-game-maker/issues).
