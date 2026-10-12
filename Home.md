@@ -21,7 +21,7 @@ This wiki documents what each tab in the app does.
 - **[Generated](Generated)** — the batari Basic source code the app has generated from your project.
 - **[Options](Options)** — project-wide settings: ROM size, kernel features, compiler tuning, and app preferences.
 - **[Project](Project)** — saving, loading, and starting projects, plus the project's title/version/description metadata.
-- **[About](About)** — what VCS Game Maker is, who develops it, the kernels it uses, and its emulators ([6502.ts](https://github.com/6502ts/6502.ts) and [gopher2600](https://github.com/jetsetilly/gopher2600)).
+- **[About](About)** — what VCS Game Maker is, who develops it, and what it supports.
 
 ## Other pages
 
