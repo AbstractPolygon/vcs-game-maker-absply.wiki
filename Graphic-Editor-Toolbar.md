@@ -6,29 +6,49 @@ This tool row appears on every tab with an editable graphics component. Thin ver
 
 Sits at the left end of the row. What is in it depends on the tab, but every tab has these two:
 
-- **Zoom** — resizes the pixel grid.
-- **Grid toggle** (**'**) — shows/hides the pixel grid overlay.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/magnify-plus-outline.svg?v=3" width="24" height="34" align="top" alt="magnify plus outline icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/magnify-minus-outline.svg?v=3" width="24" height="34" align="top" alt="magnify minus outline icon">  
+**Zoom** — resizes the pixel grid.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/grid.svg?v=3" width="24" height="34" align="top" alt="grid icon">  
+**Grid toggle** (**'**) — shows/hides the pixel grid overlay.
 
 ## History
 
-- **Undo** / **Redo** — step backward/forward through this graphic's edit history.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="24" height="34" align="top" alt="redo icon">  
+**Undo** / **Redo** — step backward/forward through this graphic's edit history.
 
 ## Drawing tools
 
-- **Move** (**V**) — hold-drag a selection (see **Selection tools**) to relocate its pixels elsewhere on the canvas, leaving the vacated cells transparent.
-- **Eraser** (**E**) — erases pixels.
-- **Pencil** (**B**) — the default single-pixel draw tool.
-- **Fill** (**G**) — flood-fills the clicked cell's connected region. On a row color bar it fills the run of neighboring rows that have the clicked row's color.
-- **Line** (**L**) — drag to draw a straight line. Hold **Shift** to snap to 45° angles.
-- **Rectangle** (**R**) — drag to draw a rectangle outline. Hold **Shift** to constrain it to a square.
-- **Oval** (**O**) — drag to draw an oval outline. Hold **Shift** to constrain it to a circle.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/cursor-move.svg?v=3" width="24" height="34" align="top" alt="cursor move icon">  
+**Move** (**V**) — hold-drag a selection (see **Selection tools**) to relocate its pixels elsewhere on the canvas, leaving the vacated cells transparent.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eraser.svg?v=3" width="24" height="34" align="top" alt="eraser icon">  
+**Eraser** (**E**) — erases pixels.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/pencil.svg?v=3" width="24" height="34" align="top" alt="pencil icon">  
+**Pencil** (**B**) — the default single-pixel draw tool.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-color-fill.svg?v=3" width="24" height="34" align="top" alt="format color fill icon">  
+**Fill** (**G**) — flood-fills the clicked cell's connected region. On a row color bar it fills the run of neighboring rows that have the clicked row's color.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/line.svg?v=3" width="24" height="34" align="top" alt="line icon">  
+**Line** (**L**) — drag to draw a straight line. Hold **Shift** to snap to 45° angles.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/rectangle.svg?v=3" width="24" height="34" align="top" alt="rectangle icon">  
+**Rectangle** (**R**) — drag to draw a rectangle outline. Hold **Shift** to constrain it to a square.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/oval.svg?v=3" width="24" height="34" align="top" alt="oval icon">  
+**Oval** (**O**) — drag to draw an oval outline. Hold **Shift** to constrain it to a circle.
 
 Dragging Pencil, Eraser, Line, Rectangle, Oval, Move, or a selection tool off the canvas cancels that stroke instead of drawing it - nothing from the abandoned stroke is kept.
 
 ## Selection tools
 
-- **Rectangle select** (**M**) / **Circle select** (**C**) — drag to select a filled box or ellipse of cells. A plain click with no drag selects nothing. Hold **Shift** while dragging to add the new area to whatever's already selected, instead of replacing it.
-- **Polygon select** (**P**) — click to place each vertex, then double-click to close the shape and select everything inside it. Hold **Shift** (held when placing the first point) to add the closed shape to the existing selection instead of replacing it.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-rectangle.svg?v=3" width="24" height="34" align="top" alt="select rectangle icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-circle.svg?v=3" width="24" height="34" align="top" alt="select circle icon">  
+**Rectangle select** (**M**) / **Circle select** (**C**) — drag to select a filled box or ellipse of cells. A plain click with no drag selects nothing. Hold **Shift** while dragging to add the new area to whatever's already selected, instead of replacing it.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-polygon.svg?v=3" width="24" height="34" align="top" alt="select polygon icon">  
+**Polygon select** (**P**) — click to place each vertex, then double-click to close the shape and select everything inside it. Hold **Shift** (held when placing the first point) to add the closed shape to the existing selection instead of replacing it.
 
 Working with a selection:
 
@@ -39,19 +59,26 @@ Working with a selection:
 
 ## Mirror and flip
 
-- **Mirror draw horizontally** / **Mirror draw vertically** — two on/off buttons just left of Flip. With one on, whatever you draw on one side of the graphic is also drawn flipped on the other side (left/right for horizontal, top/bottom for vertical); with both on it is drawn in all four corners. It works with Pencil, Eraser, Line, Rectangle, Oval and Fill, and one **Undo** takes away a stroke and its mirror image together. The Move tool, imports, flips and resizes are not mirrored. The setting is shared by every graphic editor in the app and resets when the page is reloaded.
-- **Flip horizontally** (**Shift+H**) / **Flip vertically** (**Shift+V**) — mirrors the whole graphic, or only the selected pixels when a selection is active.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/reflect-horizontal.svg?v=3" width="24" height="34" align="top" alt="reflect horizontal icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/reflect-vertical.svg?v=3" width="24" height="34" align="top" alt="reflect vertical icon">  
+**Mirror draw horizontally** / **Mirror draw vertically** — two on/off buttons just left of Flip. With one on, whatever you draw on one side of the graphic is also drawn flipped on the other side (left/right for horizontal, top/bottom for vertical); with both on it is drawn in all four corners. It works with Pencil, Eraser, Line, Rectangle, Oval and Fill, and one **Undo** takes away a stroke and its mirror image together. The Move tool, imports, flips and resizes are not mirrored. The setting is shared by every graphic editor in the app and resets when the page is reloaded.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/flip-horizontal.svg?v=3" width="24" height="34" align="top" alt="flip horizontal icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/flip-vertical.svg?v=3" width="24" height="34" align="top" alt="flip vertical icon">  
+**Flip horizontally** (**Shift+H**) / **Flip vertically** (**Shift+V**) — mirrors the whole graphic, or only the selected pixels when a selection is active.
 
 ## Image files
 
-- **Export to image** (**Shift+E**) / **Import from image** (**Shift+I**) — saves the current frame as a PNG, or loads pixel data in from an image file. On the Sprites tab this section (with Import from Aseprite, below) sits at the left end of the toolbar, before **History**, instead of at the end.
-- **Import from Aseprite** (Sprites and Title tabs only) — imports a sprite strip image plus its Aseprite-exported `.json` sheet data. On the Sprites tab this creates a whole new animation for each frame tag defined in the `.json` (or one animation from all frames if there are no tags); on the Title tab it imports into the currently selected card and only supports a single animation (a `.json` with more than one frame tag is rejected). Either way, each frame's duration is converted from the `.json`'s milliseconds to game frames. A "Replace animations" switch (Sprites) or "Replace frames" switch (Title) controls whether the import lands alongside existing content or replaces it; on the Title tab, **Keep row and box colors** gives replacing frames the row colors and picture background of the frames they replace.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg?v=3" width="24" height="34" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg?v=3" width="24" height="34" align="top" alt="import icon">  
+**Export to image** (**Shift+E**) / **Import from image** (**Shift+I**) — saves the current frame as a PNG, or loads pixel data in from an image file. On the Sprites tab this section (with Import from Aseprite, below) sits at the left end of the toolbar, before **History**, instead of at the end.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/file-import-outline.svg?v=3" width="24" height="34" align="top" alt="file import outline icon">  
+**Import from Aseprite** (Sprites and Title tabs only) — imports a sprite strip image plus its Aseprite-exported `.json` sheet data. On the Sprites tab this creates a whole new animation for each frame tag defined in the `.json` (or one animation from all frames if there are no tags); on the Title tab it imports into the currently selected card and only supports a single animation (a `.json` with more than one frame tag is rejected). Either way, each frame's duration is converted from the `.json`'s milliseconds to game frames. A "Replace animations" switch (Sprites) or "Replace frames" switch (Title) controls whether the import lands alongside existing content or replaces it; on the Title tab, **Keep row and box colors** gives replacing frames the row colors and picture background of the frames they replace.
 
 ## Size
 
 Only on tabs where the graphic's row count can be changed.
 
-- **Set height** (**H**) — opens a menu to resize the graphic, optionally scaling its contents to fit (the row colors, where a graphic has them, are scaled along with the pixels) or applying the new height to every other frame in the same animation at once.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/human-male-height-variant.svg?v=3" width="24" height="34" align="top" alt="human male height variant icon">  
+**Set height** (**H**) — opens a menu to resize the graphic, optionally scaling its contents to fit (the row colors, where a graphic has them, are scaled along with the pixels) or applying the new height to every other frame in the same animation at once.
 
 ## Quick colors
 

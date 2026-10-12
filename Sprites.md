@@ -12,7 +12,9 @@ Click the **+** button in the bottom-right corner to add a new animation. Each c
 - **Animation name** — shown in the "Animation" dropdown wherever you select it in your blocks.
 - **ID** — a permanent number, separate from the name or list position.
 - **Preview scale (1x/2x/4x)** — stretches how wide the frame previews *render* on this tab only, to sanity-check what a NUSIZ-doubled/quadrupled player (the "set width/quantity" block, see below) would actually look like on real hardware. Doesn't touch the sprite's stored pixel data or change anything about the compiled game - purely a display aid.
-- **Delete this animation** — asks for confirmation. Only shown when there's more than one animation.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
+**Delete this animation** — asks for confirmation. Only shown when there's more than one animation.
 
 Click the chevron in the top-left corner to collapse an animation down to just its name row. Drag the strip at the top of a card to reorder animations in the list.
 
@@ -22,9 +24,15 @@ Each animation holds one or more frames, each 8 pixels wide:
 
 - **Duration** — how many game frames this pose is shown before advancing to the next one in the animation.
 - The pixel grid itself, resizable in height (up to 128 rows) via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool. The screen only shows about 96 rows, so a taller sprite can't be seen in full.
-- **Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data and, if per-row sprite colors are on, the row colors too.
-- **Copy this frame's row colors only** / **Paste copied row colors only** — (only shown with per-row sprite colors enabled) copies just the color strip, leaving the pixel image alone.
-- **Delete this frame** — only shown when the animation has more than one frame.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg?v=3" width="24" height="34" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg?v=3" width="24" height="34" align="top" alt="content paste icon">  
+**Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data and, if per-row sprite colors are on, the row colors too.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg?v=3" width="24" height="34" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg?v=3" width="24" height="34" align="top" alt="content paste icon">  
+**Copy this frame's row colors only** / **Paste copied row colors only** — (only shown with per-row sprite colors enabled) copies just the color strip, leaving the pixel image alone.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
+**Delete this frame** — only shown when the animation has more than one frame.
 
 ### Previewing an animation
 

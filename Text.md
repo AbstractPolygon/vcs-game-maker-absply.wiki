@@ -21,7 +21,10 @@ Click the **+** button in the bottom-right corner to add a new message. Each car
 - **Name** — shown in the "Show text"/"Scroll text" dropdowns wherever you display it in your blocks.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the message's name or its position in the list. Used with the "Show text ID"/"Scroll text ID" blocks (see below) when you want to choose which message to show at runtime instead of picking a fixed one at edit time. This number counts positions in ID order (the order messages were created), not the display order shown on this tab, so reordering cards below never changes what a stored ID number means.
 - **Text** — the message itself, up to 240 characters, with newlines (Enter) starting a new line. Longer than fits statically, or more than the visible lines: use the "Scroll text" blocks (horizontal) or the "Scroll text lines up/down" blocks (vertical) to move through it at runtime.
-- **Justify** — left, center, or right. Only affects static text, not scrolling.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-align-left.svg?v=3" width="24" height="34" align="top" alt="format align left icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-align-center.svg?v=3" width="24" height="34" align="top" alt="format align center icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-align-right.svg?v=3" width="24" height="34" align="top" alt="format align right icon">  
+**Justify** — left, center, or right. Only affects static text, not scrolling.
+
 - **Multiline** — word-wraps onto a second static line instead of just the first, when a message's text needs more room than one line and isn't being scrolled.
 
 Click the chevron in the top-left corner to collapse a text card. Drag the strip at the top of a card to reorder messages in the list — this only changes display order here, never the permanent ID.

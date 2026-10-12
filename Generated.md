@@ -8,8 +8,11 @@ The code shown here refreshes when you click "Update ROM" on the emulator panel 
 
 ## Toolbar
 
-- **Save Generated Code** — Downloads the currently shown source as a plain `.bas` text file.
-- **Copy Generated Code** — Copies the currently shown source to your clipboard. The button's tooltip briefly changes to "Copied!" (or "Copy failed" if your browser blocked clipboard access) to confirm it worked.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-save.svg?v=3" width="24" height="34" align="top" alt="content save icon">  
+**Save Generated Code** — Downloads the currently shown source as a plain `.bas` text file.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg?v=3" width="24" height="34" align="top" alt="content copy icon">  
+**Copy Generated Code** — Copies the currently shown source to your clipboard. The button's tooltip briefly changes to "Copied!" (or "Copy failed" if your browser blocked clipboard access) to confirm it worked.
 
 ## Searching the code
 

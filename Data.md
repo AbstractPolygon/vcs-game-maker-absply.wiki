@@ -22,8 +22,11 @@ Click the chevron in the top-left corner to collapse a table down to just its na
 
 Each table can hold up to 256 values, shown 0-255 each. Two buttons below the grid manage them:
 
-- **Add value** — appends a new value (0) to the end of the table.
-- **Subtract value** — removes whichever value cell you last clicked into, or the table's last value if you haven't clicked into one yet.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/plus.svg?v=3" width="24" height="34" align="top" alt="plus icon">  
+**Add value** — appends a new value (0) to the end of the table.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/minus.svg?v=3" width="24" height="34" align="top" alt="minus icon">  
+**Subtract value** — removes whichever value cell you last clicked into, or the table's last value if you haven't clicked into one yet.
 
 Drag a value's index label to reorder it within its table.
 
@@ -51,13 +54,26 @@ The toolbar under the tab's description acts on whichever table card is selected
 
 The buttons are:
 
-- **Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, notes, values, and value formats). Each table keeps a separate undo/redo history from every other table.
-- **Export to .CSV** — downloads this table's values as a single comma-separated row.
-- **Import from .CSV** — replaces this table's values with numbers read from a CSV file (comma or whitespace separated). A cell that isn't a valid number becomes 0 rather than stopping the import.
-- **Duplicate this table** — creates a brand new table with a copy of this one's values, columns, value formats and notes.
-- **Copy this table's contents** — copies this table's values, columns, and value formats.
-- **Paste copied contents onto this table** — overwrites *this* table's values/columns/formats with whatever was last copied.
-- **Delete this table** — asks for confirmation, then removes the table. Only shown when there's more than one table in the project (you can't delete your last remaining table).
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="24" height="34" align="top" alt="redo icon">  
+**Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, notes, values, and value formats). Each table keeps a separate undo/redo history from every other table.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg?v=3" width="24" height="34" align="top" alt="export icon">  
+**Export to .CSV** — downloads this table's values as a single comma-separated row.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg?v=3" width="24" height="34" align="top" alt="import icon">  
+**Import from .CSV** — replaces this table's values with numbers read from a CSV file (comma or whitespace separated). A cell that isn't a valid number becomes 0 rather than stopping the import.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-duplicate.svg?v=3" width="24" height="34" align="top" alt="content duplicate icon">  
+**Duplicate this table** — creates a brand new table with a copy of this one's values, columns, value formats and notes.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg?v=3" width="24" height="34" align="top" alt="content copy icon">  
+**Copy this table's contents** — copies this table's values, columns, and value formats.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg?v=3" width="24" height="34" align="top" alt="content paste icon">  
+**Paste copied contents onto this table** — overwrites *this* table's values/columns/formats with whatever was last copied.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
+**Delete this table** — asks for confirmation, then removes the table. Only shown when there's more than one table in the project (you can't delete your last remaining table).
 
 ## Using data tables from your blocks
 

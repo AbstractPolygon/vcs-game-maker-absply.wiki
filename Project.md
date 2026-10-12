@@ -8,18 +8,25 @@ Seven icon buttons sit in a toolbar at the top of the tab, with thin dividers af
 
 <img width="143" height="28" alt="image" src="https://github.com/user-attachments/assets/8d185957-ad28-4a65-b367-686559211498" />
 
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/joystick.svg?v=3" width="24" height="34" align="top" alt="joystick icon">  
 **Example Projects** (Atari joystick icon, first in the toolbar) — Shows the available [Example Projects](#example-projects).
 
-**Sound Banks** (piano icon, right of Example Projects) — Shows the available [Sound Banks](#sound-banks).
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/waveform.svg?v=3" width="24" height="34" align="top" alt="waveform icon">  
+**Sound Banks** (waveform icon, right of Example Projects) — Shows the available [Sound Banks](#sound-banks).
 
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/file-plus-outline.svg?v=3" width="24" height="34" align="top" alt="file plus outline icon">  
 **Create New Project** (blank page icon) — Clears everything and starts fresh, after a confirmation dialog.
 
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/folder-open.svg?v=3" width="24" height="34" align="top" alt="folder open icon">  
 **Open Project** (folder icon) — Opens an existing `.vcsgm` project file.
 
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-save.svg?v=3" width="24" height="34" align="top" alt="content save icon">  
 **Save** (floppy disk icon) — Writes your project back to whatever file it was last saved to or opened from, with no prompt. Each saved project also keeps the variables chosen for the emulator's debug info (see [Emulator](Emulator)) and includes a screenshot of the emulator (the same picture the camera button saves), taken after every successful build (if there is none yet, Save builds the project first, which takes a moment); it's how the project appears on an example card. The very first time you click Save in a session (or if the browser you're using can't remember a file at all — see below), there's nothing to write back to yet, so it falls through to the same picker **Save As...** uses. Every save after that goes straight back to the same file silently.
 
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-save-edit.svg?v=3" width="24" height="34" align="top" alt="content save edit icon">  
 **Save As...** (floppy disk with pencil icon) — Always prompts you for a location, even if Save already has a file to write to. Whatever you pick here becomes the new file Save writes back to afterward.
 
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/cog-outline.svg?v=3" width="24" height="34" align="top" alt="cog outline icon">  
 **Project Settings** (gear icon) — Shows the [Project Settings](#project-settings) section.
 
 > **Note on saving:** In Chrome, Edge, or another Chromium-based browser, Save and Save As... can write straight back to file on your computer. In Firefox, Safari, every save downloads a new file instead, a limitations of those browsers. The same download/file-input fallback also kicks in on a Chromium browser if VCSGM is embedded in a cross-origin iframe (e.g. on a site that embeds the app).

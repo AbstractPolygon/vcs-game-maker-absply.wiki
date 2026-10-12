@@ -6,7 +6,9 @@ The Title tab holds one or more **title screen pages** — full-screen bitmap gr
 
 - **Quick color palette** — pick a color here to paint with it directly in a graphic's color strip. Shared with the Background and Sprites tabs' quick colors.
 - See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
-- **Export title screen** / **Import title screen** — saves the selected page, with all its graphics, to a `.vcstitle` file, or loads one from a file as a new page. Importing a page whose name matches an existing page replaces that page instead of adding a second one.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/application-export.svg?v=3" width="24" height="34" align="top" alt="application export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/application-import.svg?v=3" width="24" height="34" align="top" alt="application import icon">  
+**Export title screen** / **Import title screen** — saves the selected page, with all its graphics, to a `.vcstitle` file, or loads one from a file as a new page. Importing a page whose name matches an existing page replaces that page instead of adding a second one.
 
 ## Pages
 
@@ -17,9 +19,15 @@ Click **Add a new title screen page** at the bottom to add a page. Each page has
 - **Page name** — shown in the "Draw title screen" block's dropdown.
 - **ID** — a permanent number, separate from the name or list position.
 - **Background color** — the page's background/playfield color, set via the swatch next to its name.
-- **Duplicate this title screen** — copies the page with all its graphics, as long as enough copies of each graphic type are left in the pool.
-- **Test this title screen in the emulator** (play icon) — compiles just this page into a small throwaway ROM and shows it in the emulator preview.
-- **Delete this page** — asks for confirmation. Only shown when there's more than one page.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-duplicate.svg?v=3" width="24" height="34" align="top" alt="content duplicate icon">  
+**Duplicate this title screen** — copies the page with all its graphics, as long as enough copies of each graphic type are left in the pool.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg?v=3" width="24" height="34" align="top" alt="play icon">  
+**Test this title screen in the emulator** (play icon) — compiles just this page into a small throwaway ROM and shows it in the emulator preview.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
+**Delete this page** — asks for confirmation. Only shown when there's more than one page.
 
 Click the chevron in the top-left corner to collapse a page down to just its name row. Drag the strip at the top of a page card to reorder pages in the list.
 
@@ -41,13 +49,25 @@ Each bitmap graphic holds one or more **frames** of animation:
 - The pixel grid itself, resizable in height via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool.
 - A color strip (48x2/96x2: one color per row; 48x1: a single color, shared across every frame on the card) - click a row's swatch to open the palette, or click-and-drag across rows to paint several at once. **Clear** resets both the pixels and the colors back to their defaults.
 - **Duration** — (only shown once a card has more than one frame) how many game frames this frame is shown before advancing to the next one. It cannot be lower than 1.
-- **Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data, row colors and picture background together.
-- **Copy this frame's row colors only** / **Paste copied row colors only onto this frame** (the copy and paste icons with a small "C", in the frame's top-right corner) — move just the row colors from one frame to another.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg?v=3" width="24" height="34" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg?v=3" width="24" height="34" align="top" alt="content paste icon">  
+**Copy this frame's image** / **Paste copied image onto this frame** — copies (or pastes) the pixel data, row colors and picture background together.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg?v=3" width="24" height="34" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg?v=3" width="24" height="34" align="top" alt="content paste icon">  
+**Copy this frame's row colors only** / **Paste copied row colors only onto this frame** (the copy and paste icons with a small "C", in the frame's top-right corner) — move just the row colors from one frame to another.
+
 - Drag a frame anywhere except the drawing, its fields and its buttons to put the frames in a new order.
-- **Delete this frame** — only shown when the card has more than one frame.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
+**Delete this frame** — only shown when the card has more than one frame.
+
 - **Window height (0 = no scrolling)** — sits above the frames; set it smaller than one frame's height to enable scrolling (see below).
-- **Duplicate this card** — adds a copy of the whole graphic, with all its frames.
-- **Delete this graphic** — asks for confirmation.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-duplicate.svg?v=3" width="24" height="34" align="top" alt="content duplicate icon">  
+**Duplicate this card** — adds a copy of the whole graphic, with all its frames.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
+**Delete this graphic** — asks for confirmation.
 
 Click **Add animation frame** (the **+** to the right of a card's frames) to add a new frame. With a frame selected it is a copy of that frame (including its Duration and picture background), placed right after it; otherwise it is a copy of the last frame, added at the end. Click the chevron in the top-left corner to collapse a graphic card. Drag the strip at the top of a card to reorder graphics within their page.
 
