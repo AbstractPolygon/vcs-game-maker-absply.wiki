@@ -30,13 +30,13 @@ Each page holds one or more stacked graphic cards, drawn top to bottom in the or
 - **48x1** — 48 pixels wide, 1 scanline per row (half-height pixels), a single color for the whole graphic.
 - **48x2** — 48 pixels wide, 2 scanlines per row (square-ish pixels), a separate color per row.
 - **96x2** — 96 pixels wide, 2 scanlines per row, a separate color per row.
-- **Player sprites** — draws up to 2 real Player 0/1 hardware sprites, reusing animations already drawn on the Sprites tab. See "Player sprites" below.
+- **Player sprites** — draws up to 2 Player 0/1 hardware sprites.
 - **Score** — draws the game's 6-digit score. See "Score" below.
 - **Space** — a blank spacer row with no image, for laying out gaps between graphics.
 
-The kernel supports 8 pre-built copies of each bitmap type (48x1/48x2/96x2). That pool of 8 is shared across every page in the project - once all 8 copies of a type are used up across all pages combined, no more graphics of that type can be added anywhere in the project. **Player sprites** and **Score** are each limited to a single card project-wide (not a pool of 8) - only one of each can exist across every page combined.
+The kernel supports 8 pre-built copies of each bitmap type (48x1/48x2/96x2). That pool of 8 is shared across every page in the project - once all 8 copies of a type are used up across all pages combined, no more graphics of that type can be added anywhere in the project. **Player sprites** and **Score** are currently limited to a single card project-wide - only one of each can exist across every page combined.
 
-Each bitmap graphic holds one or more **frames**, stacked and drawn top to bottom - just like a Sprites tab animation:
+Each bitmap graphic holds one or more **frames** of animation:
 
 - The pixel grid itself, resizable in height via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool.
 - A color strip (48x2/96x2: one color per row; 48x1: a single color, shared across every frame on the card) - click a row's swatch to open the palette, or click-and-drag across rows to paint several at once. **Clear** resets both the pixels and the colors back to their defaults.
