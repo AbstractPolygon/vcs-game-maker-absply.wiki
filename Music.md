@@ -22,7 +22,7 @@ The toolbar above the songs has these tools, left to right:
 **Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern follows playback as the song moves through its sequence.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon">  
-**Loop** / **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — the playback controls. **Loop**, when on, repeats the song's preview playback until you stop it. **Stop** ends preview playback. **Play** plays the current song's whole sequence in the browser, and the button shows a speaker icon while it plays. Space toggles between Stop and Play.
+**Loop** / **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — the playback controls. **Loop**, when on, repeats the song's preview playback until you stop it. **Stop** ends preview playback. **Play** plays the current song's sequence in the browser, and the button shows a speaker icon while it plays. Space toggles between Stop and Play.
 
 - **DIM** — the switch and volume slider described below.
 
@@ -82,7 +82,7 @@ The active pattern (picked via the Sequence chips, or the name field below) show
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg" width="18" height="22" align="top" alt="delete icon">  
 **Delete this pattern** — only shown when the song has more than one pattern.
 
-Click the chevron in the top-left corner to collapse a pattern down to just its name/length/tempo row. Whether the Pattern Editor is open or collapsed is one setting for the whole tab - it stays as you left it when you pick a different pattern, or add or duplicate a pattern or song - and it starts collapsed each new browser session.
+Click the chevron in the top-left corner to collapse a pattern down to just its name/length/tempo row. Whether the Pattern Editor is open or collapsed is one setting for the tab - it stays as you left it when you pick a different pattern, or add or duplicate a pattern or song - and it starts collapsed each new browser session.
 
 ## Instruments
 
@@ -103,12 +103,12 @@ Each pattern holds one or more instrument tracks - one row of notes per track, a
 **Solo** — silences every OTHER instrument in this song during playback.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg" width="18" height="22" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg" width="18" height="22" align="top" alt="content paste icon">  
-**Copy this instrument's notes** / **Paste copied notes onto this instrument** — copies a whole track's notes onto another track (in this or another pattern/song).
+**Copy this instrument's notes** / **Paste copied notes onto this instrument** — copies a track's notes onto another track (in this or another pattern/song).
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg" width="18" height="22" align="top" alt="delete icon">  
 **Remove this instrument row** — only shown when the pattern has more than one track.
 
-Click the chevron next to "Instruments" to collapse the whole section down to a row of instrument chips - click a chip to make that instrument the active one.
+Click the chevron next to "Instruments" to collapse the section down to a row of instrument chips - click a chip to make that instrument the active one.
 
 ## Piano roll
 
