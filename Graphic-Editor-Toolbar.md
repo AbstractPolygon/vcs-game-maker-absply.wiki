@@ -19,6 +19,9 @@ Sits at the left end of the row. What is in it depends on the tab, but every tab
 
 ## Drawing tools
 
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/color-swatch.svg?v=3" width="24" height="34" align="top" alt="color swatch icon">  
+**Color swatch** — sits just before Move and starts empty (a dashed box). Click it to pick a color from the palette. On a graphic with row colors, drawing gives the rows you draw on this color, and with Pencil or Fill selected, clicking or dragging across a row color bar paints those rows with it. The Eyedropper fills it from a graphic, and picking a color in the Quick colors bar sets it too.
+
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/cursor-move.svg?v=3" width="24" height="34" align="top" alt="cursor move icon">  
 **Move** (**V**) — hold-drag a selection (see **Selection tools**) to relocate its pixels elsewhere on the canvas, leaving the vacated cells transparent.
 
@@ -30,6 +33,9 @@ Sits at the left end of the row. What is in it depends on the tab, but every tab
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-color-fill.svg?v=3" width="24" height="34" align="top" alt="format color fill icon">  
 **Fill** (**G**) — flood-fills the clicked cell's connected region. On a row color bar it fills the run of neighboring rows that have the clicked row's color.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eyedropper.svg?v=3" width="24" height="34" align="top" alt="eyedropper icon">  
+**Eyedropper** (**I**) — click a graphic, or a row on a row color bar, to take its color and put it in the color swatch (before Move). On a graphic with row colors that is the clicked row's color; on a DPC+ background, an empty cell gives the color of its background row.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/line.svg?v=3" width="24" height="34" align="top" alt="line icon">  
 **Line** (**L**) — drag to draw a straight line. Hold **Shift** to snap to 45° angles.
