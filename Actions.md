@@ -110,7 +110,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
   | 14 | Up-Left |
   | 15 | Up (leaning left) |
 
-  **Check playfield while moving** (checkbox on the Fire block): a fast missile can jump over a thin playfield pixel between one frame and the next and never touch it, so no collision is detected. With the box ticked the object moves one pixel at a time, checks the playfield after each pixel, and stops on the first lit pixel it reaches. It then overlaps that pixel, so your usual **Collided [object] and Playfield** check fires as normal. It costs a little extra time every frame while the object is moving, so leave it off for slow shots.
+- **Check playfield while moving** (checkbox on the Fire block): a fast missile can jump over a thin playfield pixel between one frame and the next and never touch it, so no collision is detected. With the box ticked the object moves one pixel at a time, checks the playfield after each pixel, and stops on the first lit pixel it reaches. It then overlaps that pixel, so your usual **Collided [object] and Playfield** check fires as normal. It costs a little extra time every frame while the object is moving, so leave it off for slow shots.
 
 - **Fire angle of [Missile 0 / Missile 1 / Ball]** — the direction an object that a Fire block launched is travelling in (the same numbers as the Fire block's angle). It changes when **Bounce** turns the object around.
 - **Stop fired [object]** — stops a missile or ball that a Fire block launched, leaving it exactly where it is. Its height and visibility aren't touched (use **Missile set Height** to hide it), and a later Fire block launches it again. Does nothing to a player, or to an object no Fire block ever launched.
