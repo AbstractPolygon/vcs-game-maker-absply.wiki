@@ -21,14 +21,8 @@ The toolbar above the songs has these tools, left to right:
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/target.svg" width="18" height="22" align="top" alt="target icon">  
 **Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern follows playback as the song moves through its sequence.
 
-&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon">  
-**Loop** — when on, the song's preview playback repeats until you stop it.
-
-&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon">  
-**Stop** (**Space**) — stops preview playback.
-
-&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon">  
-**Play the full pattern sequence** (**Space**) — plays the current song's whole sequence in the browser. While it plays, the button shows a speaker icon. Space toggles between Stop and Play.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg" width="18" height="22" align="top" alt="repeat icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg" width="18" height="22" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg" width="18" height="22" align="top" alt="play icon">  
+**Loop** / **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — the playback controls. **Loop**, when on, repeats the song's preview playback until you stop it. **Stop** ends preview playback. **Play** plays the current song's whole sequence in the browser, and the button shows a speaker icon while it plays. Space toggles between Stop and Play.
 
 - **DIM** — the switch and volume slider described below.
 
