@@ -57,7 +57,7 @@ To import frames from a sprite strip image plus an Aseprite-exported `.json`, se
 
 ### Animation
 
-A graphic with more than one frame plays back automatically - each frame's **Duration** (in real game frames, same as a Sprites tab animation) controls how long it's shown before advancing to the next, looping back to the first once it reaches the end. No trigger block needed - it starts advancing the moment the page is drawn, and only moves while its page is the one being drawn.
+A graphic with more than one frame plays back automatically - each frame's **Duration** (in game frames, same as a Sprites tab animation) controls how long it's shown before advancing to the next, looping back to the first once it reaches the end. No trigger block needed - it starts advancing the moment the page is drawn, and only moves while its page is the one being drawn.
 
 Under **Window height**, a **Play animation once** switch (shown once a graphic has more than one frame, off by default) makes the graphic play through once and stay on its last frame instead of looping. The blocks below can still start it again.
 
@@ -82,7 +82,9 @@ When the frames of an animated graphic have different picture backgrounds, the b
 
 ## Player sprites
 
-A "Player sprites" card draws up to 2 real hardware sprites - pick a **Player 0 animation** and/or **Player 1 animation** from dropdowns of your already-drawn Sprites tab animations (both dropdowns offer the same shared pool; leave either at "None" to only draw one). Each also has:
+A "Player sprites" card draws up to 2 hardware sprites - pick **Player 0 animation** and/or **Player 1 animation** from a dropdown of your Sprite animations.
+
+Each also has:
 
 - **Fallback color** — used only when the chosen animation doesn't have per-row sprite colors turned on (Options tab).
 - **Window height** — how tall the card's draw region is, in scanlines (independent of either sprite's height).
