@@ -24,8 +24,6 @@ The toolbar above the songs has these tools, left to right:
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg?v=2" width="24" height="34" align="top" alt="repeat icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg?v=2" width="24" height="34" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg?v=2" width="24" height="34" align="top" alt="play icon">  
 **Loop** / **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — the playback controls. **Loop**, when on, repeats the song's preview playback until you stop it. **Stop** ends preview playback. **Play** plays the current song's sequence in the browser, and the button shows a speaker icon while it plays. Space toggles between Stop and Play.
 
-- **DIM** — the switch and volume slider described below.
-
 ## DIM
 
 Sits in the toolbar to the right of the Play button. Same DIM switch/percentage slider as the [Sound](Sound) tab - shared, project-wide setting (changing it here changes it on the Sound tab too). When on, every note plays at this percentage of its set volume instead of full volume.
