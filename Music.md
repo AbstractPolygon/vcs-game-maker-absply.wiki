@@ -8,7 +8,7 @@ The Music tab builds **songs**: a sequence of reusable **patterns**, each holdin
 The toolbar above the song starts with two **song bank** icons (the same database icons as the Sound tab's sound bank):
 
 - **Export song bank** — saves every song in the project, plus the instruments they use, into a single `.vcsmus` file.
-- **Import song bank** — loads a song bank file. A song whose name matches one already in the project has its contents replaced (it keeps its ID, so blocks pointing at it still work); every other song in the file is added as a new song. Instruments are matched by name, like importing a single song.
+- **Import song bank** — loads a song bank file. A song whose name matches one already in the project has its contents replaced. Other songs in the file are added as new songs. Instruments are matched by name.
 
 After those come the single-song Export/Import, the playback controls, and the DIM controls.
 
