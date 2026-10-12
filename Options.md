@@ -34,7 +34,8 @@ Setting the kernel to **DPC+** (an ARM coprocessor cartridge, run in the 6502.ts
 - **Players 2 to 9:** the Player blocks (position, animation, size, color, Fire, Seek, Inertia, Bounce, Collided and Undo last move) offer Player 2 to 9 while DPC+ is on. Each one used costs 4 variables, and the highest one used decides how many of the other sprites' variables stay free.
 - **Sound and music play on the DPC+ sound chip.** Channel 0 becomes three voices (Ch0 voice 1, 2 and 3, which the sound blocks list as channels 0, 2 and 3), and channel 1 stays a TIA channel. See [Sound](Sound#dpc-sound) and [Music](Music#dpc-music). The Use 16-bit random number generator setting is ignored (the chip's 32-bit generator is always used), and **Set random seed** seeds that generator. The sound routine hands the rebuilding of each voice's waveform to the ARM coprocessor.
 - **Text Minikernel:** works on DPC+, including the wrapped second row, the scroll cursor and custom text fonts. The main screen is shortened by the lines the text takes, and the hidden score is drawn in black.
-- **Not available:** the Title Screen Kernel and custom score fonts are skipped on DPC+. Player rainbow colors and ROM noise only work on Player 0.
+- **Title Screen Kernel:** works on DPC+. It uses the memory of the virtual sprites above player 1 as working space, so a project with a title screen has fewer freed sprite bytes to hand out as variables.
+- **Not available:** custom score fonts are skipped on DPC+. Player rainbow colors and ROM noise only work on Player 0.
 
 ## Kernel Options
 

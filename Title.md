@@ -4,7 +4,7 @@ The Title tab holds one or more **title screen pages** — full-screen bitmap gr
 
 - **Quick color palette** — pick a color here to paint with it directly in a graphic's color strip. Shared with the Background and Sprites tabs' quick colors.
 - See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
-- **Export title screen** / **Import title screen** — saves the selected page, with all its graphics, to a `.vcstitle` file, or loads one from a file as a new page.
+- **Export title screen** / **Import title screen** — saves the selected page, with all its graphics, to a `.vcstitle` file, or loads one from a file as a new page. Importing a page whose name matches an existing page replaces that page instead of adding a second one.
 
 ## Pages
 
@@ -113,10 +113,13 @@ On the Actions tab, the Title category has blocks for:
 - **Set title screen graphic [graphic] picture background to [behind the picture / off / the full width]** — switches the picture background of a 48-wide graphic.
 - **Set title screen graphic [graphic] picture background color to [n]** — changes its color.
 - **Set title screen background color to [n]** / **Reset title screen background color** — changes the background color of every page while the title screen shows, and goes back to the page colors.
-- **End title screen** — stops the Title Screen Kernel and shows the regular game screen from the next frame on, while staying in "Title screen update". Only works there; "Title screen start" turns the kernel back on.
+- **Fade title screen graphic [graphic] color to [color] over [n] frames** — fades the color of a 48x1 graphic, or the row colors of a 48x2 graphic, toward the chosen color over roughly that many frames. The fade tables only take ROM when a project uses this block.
+- **End title screen** — stops the Title Screen Kernel and shows the regular game screen from the next frame on, while staying in "Title screen update". Only works there; "Title screen start" turns the kernel back on. It can sit anywhere in a stack: the blocks after it still run that frame, and "Draw title screen" blocks do nothing once it has run.
 - **Set title screen player sprite frame to [n] then [loop / play once]** — changes which frame of a "Player sprites" card's chosen Player 0/1 animation shows (0 = the first frame), then carries on as chosen.
 
-"Title screen start" puts every color, held frame, picture background and background color changed by these blocks back to what the Title tab says. The title screen's variables share their slots with variables the game only uses while it runs, so the title screen costs the game almost no variables; the game's variables are cleared when the game starts.
+"Title screen start" puts every color, held frame, picture background and background color changed by these blocks back to what the Title tab says. The title screen's variables share their slots with variables the game only uses while it runs, so the title screen costs the game almost no variables; the game's variables are cleared when the game starts. This includes variables that only the blocks running after "End title screen" use (for example an "if state = 3" stack in "Title screen update" that the state only reaches once "End title screen" has run): those start from zero when "End title screen" runs. Graphics on different pages share variable slots with each other where they can.
+
+The Title Screen Kernel also works with the DPC+ kernel. On DPC+ it needs the memory of some virtual sprites for working bytes, so a project with a title screen has fewer of the freed sprite bytes available as variables (set the virtual sprites on the Options tab to 1 to free the most).
 
 The Titlescreen Kernel moves the sprites' positions around while it draws. When a project has no block that sets or changes where a sprite is (the Player, Missile and Ball X/Y blocks, or a Fire block), gameplay starts with the players, missiles and ball back at the positions a new project begins with.
 
