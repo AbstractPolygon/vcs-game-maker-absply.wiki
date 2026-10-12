@@ -50,11 +50,8 @@ Dragging Pencil, Eraser, Line, Rectangle, Oval, Move, or a selection tool off th
 
 ## Selection tools
 
-&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-rectangle.svg?v=3" width="24" height="34" align="top" alt="select rectangle icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-circle.svg?v=3" width="24" height="34" align="top" alt="select circle icon">  
-**Rectangle select** (**M**) / **Circle select** (**C**) — drag to select a filled box or ellipse of cells. A plain click with no drag selects nothing. Hold **Shift** while dragging to add the new area to whatever's already selected, instead of replacing it.
-
-&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-polygon.svg?v=3" width="24" height="34" align="top" alt="select polygon icon">  
-**Polygon select** (**P**) — click to place each vertex, then double-click to close the shape and select everything inside it. Hold **Shift** (held when placing the first point) to add the closed shape to the existing selection instead of replacing it.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-rectangle.svg?v=3" width="24" height="34" align="top" alt="select rectangle icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-circle.svg?v=3" width="24" height="34" align="top" alt="select circle icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/select-polygon.svg?v=3" width="24" height="34" align="top" alt="select polygon icon">  
+**Rectangle select** (**M**) / **Circle select** (**C**) / **Polygon select** (**P**) — the marquee selection tools, for choosing the cells that Move, Flip and Delete then act on. With Rectangle select or Circle select, drag to select a filled box or ellipse of cells; a plain click with no drag selects nothing. With Polygon select, click to place each vertex, then double-click to close the shape and select everything inside it. Hold **Shift** while dragging (for Polygon select, while placing the first point) to add the new area to whatever is already selected, instead of replacing it.
 
 Working with a selection:
 
