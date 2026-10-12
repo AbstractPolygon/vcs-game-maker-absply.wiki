@@ -7,12 +7,16 @@ The Music tab builds **songs**: a sequence of reusable **patterns**, each holdin
 ## Toolbar
 <img width="364" height="34" alt="image" src="https://github.com/user-attachments/assets/5127d95e-741b-425f-9b4c-bb6a98b00bd7" />
 
-The toolbar above the song starts with two **song bank** icons (the same database icons as the Sound tab's sound bank):
+The toolbar above the songs has these tools, left to right:
 
-- **Export song bank** — saves every song in the project, plus the instruments they use, into a single `.vcsmus` file.
-- **Import song bank** — loads a song bank file. A song whose name matches one already in the project has its contents replaced. Other songs in the file are added as new songs. Instruments are matched by name.
-
-After those come the single-song Export/Import, the playback controls, and the DIM controls.
+- **Export song bank** — saves every song in the project, plus the Sound tab instruments they use, into a single `.vcsmus` file (the same database icon as the Sound tab's sound bank).
+- **Import song bank** — loads a song bank file. A song whose name matches one already in the project has its contents replaced (it keeps its ID, so blocks pointing at it still work); every other song in the file is added as a new song. Instruments are matched by name, like importing a single song.
+- **Export song** / **Import song** — save or load the current song as a single `.vcsmus` file (older `.json` files still import).
+- **Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern follows playback as the song moves through its sequence.
+- **Loop** — when on, the song's preview playback repeats until you stop it.
+- **Stop** (**Space**) — stops preview playback.
+- **Play the full pattern sequence** (**Space**) — plays the current song's whole sequence in the browser. While it plays, the button shows a speaker icon. Space toggles between Stop and Play.
+- **DIM** — the switch and volume slider described below.
 
 ## DIM
 
@@ -83,11 +87,17 @@ The piano roll is where you actually place notes for a pattern - a grid with pit
 
 ### Toolbar
 
+The piano roll's toolbar, left to right:
+
 - **Undo** / **Redo** — steps back and forward through this pattern's edit history (name, tempo, step count, tracks/notes). Each pattern keeps a separate history.
-- **Note duration snap** (magnet icon) — toggles whether placing/resizing notes snaps to the slice count below, or moves freely.
-- **[N] slices** — how many equal slices each step is divided into for snapping.
-- **Zoom** (fit / − / slider / +) — resizes the piano roll's step width. "Fit" scales it to the pattern's length.
-- Export/Import, Loop, Stop, Play — same pattern preview controls as above, duplicated here so they stay reachable while the Instruments section is expanded.
+- **Move** (**V**) — drag a placed note to a different pitch or step. With a selection made, dragging moves all the selected notes together.
+- **Draw** (**B**) — click a cell to place a note.
+- **Erase** (**E**) — click a placed note to remove it.
+- **Rectangle select** (**M**) — drag a box to select several notes; use **Move** to drag them together.
+- **Note duration snap** (magnet icon) — toggles whether placing and resizing notes snaps to the slice count below, or moves freely.
+- **Slices per step** (dropdown) — how many equal slices each step is divided into for snapping.
+- **Zoom** — **Fit** (scales the roll to the pattern's length), the current percentage, **Zoom out**, a slider (25% to 1600%) and **Zoom in**. They resize the piano roll's step width.
+- **Export pattern** (**Shift+E**) / **Import pattern** (**Shift+I**), **Loop**, **Stop** and **Play this pattern** (**Shift+Space**) — the same pattern controls as in the Pattern card, repeated here so they stay reachable while the Instruments section is expanded.
 
 ## DPC+ music {#dpc-music}
 
