@@ -47,6 +47,7 @@ Tools and other keys on the [Graphic Editor Toolbar](Graphic-Editor-Toolbar):
 | **L** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/line.svg?v=3" width="20" height="20" align="absmiddle" alt="line icon"> Line |
 | **R** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/rectangle.svg?v=3" width="20" height="20" align="absmiddle" alt="rectangle icon"> Rectangle |
 | **O** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/oval.svg?v=3" width="20" height="20" align="absmiddle" alt="oval icon"> Oval |
+| Hold **Shift** while dragging | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/line.svg?v=3" width="20" height="20" align="absmiddle" alt="line icon"> <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/rectangle.svg?v=3" width="20" height="20" align="absmiddle" alt="rectangle icon"> <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/oval.svg?v=3" width="20" height="20" align="absmiddle" alt="oval icon"> Line snaps to 45 degrees, Rectangle becomes a square and Oval becomes a circle. |
 | **V** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/cursor-move.svg?v=3" width="20" height="20" align="absmiddle" alt="cursor move icon"> Move |
 | **M** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/select-rectangle.svg?v=3" width="20" height="20" align="absmiddle" alt="select rectangle icon"> Rectangle select |
 | **C** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/select-circle.svg?v=3" width="20" height="20" align="absmiddle" alt="select circle icon"> Circle select |
@@ -58,7 +59,6 @@ Tools and other keys on the [Graphic Editor Toolbar](Graphic-Editor-Toolbar):
 | **Shift+'** | Shows or hides the X,Y labels on the grid (Background tab). |
 | **Esc** | Clears the current selection, and cancels a polygon that is not finished yet. |
 | **Delete** / **Backspace** | Clears the pixels inside the current selection. |
-| Hold **Shift** while dragging | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/line.svg?v=3" width="20" height="20" align="absmiddle" alt="line icon"> <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/rectangle.svg?v=3" width="20" height="20" align="absmiddle" alt="rectangle icon"> <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/oval.svg?v=3" width="20" height="20" align="absmiddle" alt="oval icon"> Line snaps to 45 degrees, Rectangle becomes a square and Oval becomes a circle. |
 | **Alt+click** on a quick color | Removes that quick color from the bar. |
 
 ## Sound
