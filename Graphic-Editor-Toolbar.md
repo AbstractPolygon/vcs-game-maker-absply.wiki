@@ -15,7 +15,7 @@ Sits at the left end of the row. What is in it depends on the tab, but every tab
 ## History
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="24" height="34" align="top" alt="redo icon">  
-**Undo** / **Redo** (**Ctrl+Z** / **Ctrl+Shift+Z** or **Ctrl+Y**) — step backward/forward through this graphic's edit history.
+**Undo** (**Ctrl+Z**) / **Redo** (**Ctrl+Y**) — step backward/forward through this graphic's edit history.
 
 ## Drawing tools
 

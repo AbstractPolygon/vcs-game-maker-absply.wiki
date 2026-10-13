@@ -22,7 +22,7 @@ These work on every tab that has editable cards, graphics or tables (Title, Spri
 | Hotkey | What it does |
 |---|---|
 | **Ctrl+Z** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="20" height="20" align="absmiddle" alt="undo icon"> Undo the last edit of the selected graphic, table, message, sound envelope or pattern. It also puts back a card, frame or background that was dragged into a new order. |
-| **Ctrl+Shift+Z** or **Ctrl+Y** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="20" height="20" align="absmiddle" alt="redo icon"> Redo. |
+| **Ctrl+Y** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="20" height="20" align="absmiddle" alt="redo icon"> Redo. |
 | **Delete** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="20" height="20" align="absmiddle" alt="delete icon"> Opens the "Delete this...?" confirmation next to the mouse pointer for the selected card or frame (Title, Sprites, Background, Sound, Text and Data tabs). A graphic editor with pixels selected uses **Delete** to clear those pixels first. |
 
 ## Actions
@@ -32,7 +32,8 @@ These work on every tab that has editable cards, graphics or tables (Title, Spri
 | **Ctrl+B** | Jumps to the block search at the top of the toolbox. |
 | **Ctrl+F** (**Cmd+F** on a Mac) | Searches the blocks already placed on the workspace and highlights the matches. |
 | **Esc** | Closes the workspace search. |
-| **Ctrl+Z** / **Ctrl+Y** | Undo and redo block edits. |
+| **Ctrl+Z** | Undo block edits. |
+| **Ctrl+Y** | Redo block edits. |
 
 ## Graphic editors (Title, Sprites, Background and Score tabs)
 
@@ -70,7 +71,8 @@ Select a sound card first.
 | **Space** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/play.svg?v=3" width="20" height="20" align="absmiddle" alt="play icon"> Plays the selected sound (starts it again if it is already playing). |
 | **Shift+E** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/export.svg?v=3" width="20" height="20" align="absmiddle" alt="export icon"> Exports the selected sound. |
 | **Shift+I** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/import.svg?v=3" width="20" height="20" align="absmiddle" alt="import icon"> Imports a sound. |
-| **Ctrl+Z** / **Ctrl+Shift+Z** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="20" height="20" align="absmiddle" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="20" height="20" align="absmiddle" alt="redo icon"> Undo and redo the selected sound's envelope edits. |
+| **Ctrl+Z** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="20" height="20" align="absmiddle" alt="undo icon"> Undo the selected sound's envelope edits. |
+| **Ctrl+Y** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="20" height="20" align="absmiddle" alt="redo icon"> Redo the selected sound's envelope edits. |
 
 ## Music
 
@@ -83,13 +85,15 @@ Select a sound card first.
 | **B** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/pencil.svg?v=3" width="20" height="20" align="absmiddle" alt="pencil icon"> Piano roll: Draw tool. |
 | **E** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/eraser.svg?v=3" width="20" height="20" align="absmiddle" alt="eraser icon"> Piano roll: Erase tool. |
 | **M** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/select-rectangle.svg?v=3" width="20" height="20" align="absmiddle" alt="select rectangle icon"> Piano roll: Rectangle select tool. |
-| **Ctrl+Z** / **Ctrl+Shift+Z** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="20" height="20" align="absmiddle" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="20" height="20" align="absmiddle" alt="redo icon"> Undo and redo the current pattern's edits. |
+| **Ctrl+Z** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="20" height="20" align="absmiddle" alt="undo icon"> Undo the current pattern's edits. |
+| **Ctrl+Y** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="20" height="20" align="absmiddle" alt="redo icon"> Redo the current pattern's edits. |
 
 ## Text and Data
 
 | Hotkey | What it does |
 |---|---|
-| **Ctrl+Z** / **Ctrl+Shift+Z** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="20" height="20" align="absmiddle" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="20" height="20" align="absmiddle" alt="redo icon"> Undo and redo the selected message (Text) or table (Data). |
+| **Ctrl+Z** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="20" height="20" align="absmiddle" alt="undo icon"> Undo the selected message (Text) or table (Data). |
+| **Ctrl+Y** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="20" height="20" align="absmiddle" alt="redo icon"> Redo the selected message (Text) or table (Data). |
 | **Delete** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="20" height="20" align="absmiddle" alt="delete icon"> Opens the confirmation to delete the selected message or table. |
 
 ## Generated

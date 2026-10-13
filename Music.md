@@ -122,7 +122,7 @@ The piano roll is where you actually place notes for a pattern - a grid with pit
 The piano roll's toolbar, left to right:
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=2" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=2" width="24" height="34" align="top" alt="redo icon">  
-**Undo** / **Redo** (**Ctrl+Z** / **Ctrl+Shift+Z**) — steps back and forward through this pattern's edit history (name, tempo, step count, tracks/notes). Each pattern keeps a separate history.
+**Undo** (**Ctrl+Z**) / **Redo** (**Ctrl+Y**) — steps back and forward through this pattern's edit history (name, tempo, step count, tracks/notes). Each pattern keeps a separate history.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/cursor-move.svg?v=2" width="24" height="34" align="top" alt="cursor move icon">  
 **Move** (**V**) — drag a placed note to a different pitch or step. With a selection made, dragging moves all the selected notes together.
