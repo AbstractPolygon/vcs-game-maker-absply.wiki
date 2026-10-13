@@ -2,8 +2,6 @@
 
 Every keyboard shortcut in the app, tab by tab. On a Mac, use **Cmd** where a table says **Ctrl**.
 
-Single-key hotkeys (a letter, **Space**, **Delete** and so on) do nothing while you are typing in a text field, so typing a name or a number never changes tools or plays a sound.
-
 ## Where to look
 
 | Tab | Section |
