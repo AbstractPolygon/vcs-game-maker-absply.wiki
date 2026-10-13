@@ -314,7 +314,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/color_get.png?v=1" width="168" alt="Color">
 
-**Distance X/Y between [object] and [object]** — the always-positive X or Y distance between two objects.
+<a id="distance-between-objects"></a>**Distance X/Y between [object] and [object]** — the always-positive X or Y distance between two objects.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/distance_x_get.png?v=1" width="516" alt="↔ Distance X between Player 0 and Player 0">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/distance_y_get.png?v=1" width="516" alt="↕ Distance Y between Player 0 and Player 0">
