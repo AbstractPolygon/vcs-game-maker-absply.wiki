@@ -23,4 +23,14 @@ VCS Game Maker is a visual environment for building Atari 2600 games. Build your
 - **Text Minikernel** — Adapted from Karl G's Text Minikernel  
   [forums.atariage.com](https://forums.atariage.com/topic/287652-text-minikernel/)
 
+## Desktop app
+
+The same app also runs as a desktop program, built with Electron for Windows, macOS and Linux. The installers are attached to each release on the [Releases page](https://github.com/AbstractPolygon/vcs-game-maker-absply/releases):
+
+- **Windows** — a Setup `.exe` installer.
+- **macOS** — a `.dmg` or a `.zip`, each for Apple Silicon (`arm64`) and Intel (`x64`) Macs.
+- **Linux** — a `.deb` (Debian, Ubuntu) and an `.rpm` (Fedora, openSUSE).
+
+The installers are not signed, so Windows and macOS show a security warning the first time you open them. The desktop app has no menu bar on Windows and Linux. It adds the **Test in Stella** button and the **Stella installation location** option (see [Emulator](Emulator) and [Options](Options)); it is otherwise the same app.
+
 Dependency updates are kept current automatically by [Dependabot](https://github.com/dependabot).
