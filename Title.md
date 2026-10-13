@@ -24,7 +24,7 @@ Click **Add a new title screen page** at the bottom to add a page. Each page has
 **Duplicate this title screen** — copies the page with all its graphics, as long as enough copies of each graphic type are left in the pool.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg?v=3" width="24" height="34" align="top" alt="play icon">  
-**Test this title screen in the emulator** (play icon) — compiles just this page into a small throwaway ROM and shows it in the emulator preview.
+<a id="test-title-screen"></a>**Test this title screen in the emulator** (play icon) — compiles just this page into a small throwaway ROM and shows it in the emulator preview.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
 **Delete this page** — asks for confirmation. Only shown when there's more than one page.
@@ -128,7 +128,7 @@ Scrolling works alongside animation (above) on the same card - the card keeps cy
 
 On the Actions tab, the Title category has blocks for:
 
-- **Draw title screen** — draws the chosen page. Call this every frame for as long as you want it shown (e.g. from "Title screen update").
+- <a id="draw-title-screen"></a>**Draw title screen** — draws the chosen page. Call this every frame for as long as you want it shown (e.g. from "Title screen update").
 - **Set title screen scroll position of [graphic] to [n]** — scrolls a graphic that has scrolling enabled.
 - **Scroll title screen graphic [graphic] [Up/Down] by [n]** (with a **stop at edge** checkbox) — moves a scrolling graphic from its current position.
 - **When title screen scroll of [graphic] reaches the [Top/Bottom]** — runs once when a stop-at-edge scroll reaches that edge.
@@ -140,7 +140,7 @@ On the Actions tab, the Title category has blocks for:
 - **Set title screen graphic [graphic] picture background color to [n]** — changes its color.
 - **Set title screen background color to [n]** / **Reset title screen background color** — changes the background color of every page while the title screen shows, and goes back to the page colors.
 - **Fade title screen graphic [graphic] color to [color] over [n] frames** — fades the color of a 48x1 graphic, or the row colors of a 48x2 graphic, toward the chosen color over roughly that many frames. The fade tables only take ROM when a project uses this block.
-- **End title screen** — stops the Title Screen Kernel and shows the regular game screen from the next frame on, while staying in "Title screen update". Only works there; "Title screen start" turns the kernel back on. It can sit anywhere in a stack: the blocks after it still run that frame, and "Draw title screen" blocks do nothing once it has run.
+- <a id="end-title-screen"></a>**End title screen** — stops the Title Screen Kernel and shows the regular game screen from the next frame on, while staying in "Title screen update". Only works there; "Title screen start" turns the kernel back on. It can sit anywhere in a stack: the blocks after it still run that frame, and "Draw title screen" blocks do nothing once it has run.
 - **Set title screen player sprite frame to [n] then [loop / play once]** — changes which frame of a "Player sprites" card's chosen Player 0/1 animation shows (0 = the first frame), then carries on as chosen.
 
 "Title screen start" puts every color, held frame, picture background and background color changed by these blocks back to what the Title tab says. The title screen's variables share their slots with variables the game only uses while it runs, so the title screen costs the game almost no variables; the game's variables are cleared when the game starts. This includes variables that only the blocks running after "End title screen" use (for example an "if state = 3" stack in "Title screen update" that the state only reaches once "End title screen" has run): those start from zero when "End title screen" runs. Graphics on different pages share variable slots with each other where they can.

@@ -3,7 +3,7 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 <img width="317" height="392" alt="image" src="images/3a2529bd-6709-4149-a201-a98eaf66b65e.png" />
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/chevron-right.svg?v=3" width="24" height="34" align="top" alt="chevron right icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/chevron-left.svg?v=3" width="24" height="34" align="top" alt="chevron left icon">  
-**Show/Hide** (the chevron tab on its edge) — collapses the whole pane to free up more space for the block editor, or brings it back.
+<a id="resize-emulator-pane"></a>**Show/Hide** (the chevron tab on its edge) — collapses the whole pane to free up more space for the block editor, or brings it back.
 
 - Drag the pane's left edge to resize it.
 
@@ -16,7 +16,7 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 The **full screen icon** (left of the camera icon) shows the emulator picture full screen. Press Esc to leave.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/camera-outline.svg?v=3" width="24" height="34" align="top" alt="camera outline icon">  
-The **camera icon** (left of the keyboard mapping icon) saves what the emulator is showing as a PNG named `screenshot-<date>-<time>.png`. If no ROM has been run yet, it says there is no picture to capture.
+<a id="screenshot-button"></a>The **camera icon** (left of the keyboard mapping icon) saves what the emulator is showing as a PNG named `screenshot-<date>-<time>.png`. If no ROM has been run yet, it says there is no picture to capture.
 
 ## Keyboard mapping
 
@@ -49,7 +49,7 @@ With the 6502.ts emulator selected, two more icons sit left of the keyboard mapp
 <img width="612" height="445" alt="image" src="https://github.com/user-attachments/assets/574de8bd-717d-4bf8-b64c-7d9e1fcdd0ac" />
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/bug-outline.svg?v=3" width="24" height="34" align="top" alt="bug outline icon">  
-**Bug icon** — turns the debug overlay on or off. It is blue while on. The overlay sits at the top left of the screen (also in full screen) and shows the registers (PC, A, X, Y, S and the flags), the scanline count and frame number, and how many of the frame's CPU cycles the 6507 actually ran (the rest it spent waiting for the end of a scanline, WSYNC). The busy count is exact with the **Cycle exact** setting only.
+<a id="debug-overlay"></a>**Bug icon** — turns the debug overlay on or off. It is blue while on. The overlay sits at the top left of the screen (also in full screen) and shows the registers (PC, A, X, Y, S and the flags), the scanline count and frame number, and how many of the frame's CPU cycles the 6507 actually ran (the rest it spent waiting for the end of a scanline, WSYNC). The busy count is exact with the **Cycle exact** setting only.
 
 <img width="424" height="242" alt="image" src="https://github.com/user-attachments/assets/33df015e-a46b-4742-a36f-0f1344c6bed5" />
 
@@ -69,7 +69,7 @@ The live emulator display itself. Below the screen are buttons representing the 
 
 - **Update ROM** / **ROM up to date** — compiles your current project into a ROM and loads it into the emulator. Shows "Update ROM" (highlighted) whenever your blocks have changed since the last build; "ROM up to date" once it's current.
 - **Test in Stella** — (desktop app only) launches your last-compiled ROM directly in the [Stella](https://stella-emu.github.io/) emulator, using a Stella install path configured elsewhere in the app. Disabled until a ROM has been compiled at least once.
-- **Save ROM** — saves the last-compiled ROM as a `.bin` or `.a26` file (the same raw ROM image either way; `.a26` is the usual name for an Atari 2600 ROM). In browsers with a save window that has a "Save as type" list (Chrome, Edge) you pick the type there; in others the button opens a small menu to pick `.bin` or `.a26`. The file is named after the Project tab's Title and Version (for example `My_Game_1-0-0`), or `compiled-rom` when there is no Title. Disabled until a ROM has been compiled at least once.
+- <a id="save-rom"></a>**Save ROM** — saves the last-compiled ROM as a `.bin` or `.a26` file (the same raw ROM image either way; `.a26` is the usual name for an Atari 2600 ROM). In browsers with a save window that has a "Save as type" list (Chrome, Edge) you pick the type there; in others the button opens a small menu to pick `.bin` or `.a26`. The file is named after the Project tab's Title and Version (for example `My_Game_1-0-0`), or `compiled-rom` when there is no Title. Disabled until a ROM has been compiled at least once.
 
 ## ROM capacity
 

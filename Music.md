@@ -10,7 +10,7 @@ The Music tab builds **songs**: a sequence of reusable **patterns**, each holdin
 The toolbar above the songs has these tools, left to right:
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/database-export.svg?v=2" width="24" height="34" align="top" alt="database export icon">  
-**Export song bank** — saves every song in the project, plus the Sound tab instruments they use, into a single `.vcsmus` file (the same database icon as the Sound tab's sound bank).
+<a id="export-song-bank"></a>**Export song bank** — saves every song in the project, plus the Sound tab instruments they use, into a single `.vcsmus` file (the same database icon as the Sound tab's sound bank).
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/database-import.svg?v=2" width="24" height="34" align="top" alt="database import icon">  
 **Import song bank** — loads a song bank file. A song whose name matches one already in the project has its contents replaced (it keeps its ID, so blocks pointing at it still work); every other song in the file is added as a new song. Instruments are matched by name, like importing a single song.
@@ -19,7 +19,7 @@ The toolbar above the songs has these tools, left to right:
 **Export song** / **Import song** — save or load the current song as a single `.vcsmus` file (older `.json` files still import).
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/target.svg?v=2" width="24" height="34" align="top" alt="target icon">  
-**Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern follows playback as the song moves through its sequence.
+<a id="auto-switch-pattern"></a>**Auto-switch to whichever pattern is playing** (target icon) — when on, the visible pattern follows playback as the song moves through its sequence.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg?v=2" width="24" height="34" align="top" alt="repeat icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg?v=2" width="24" height="34" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg?v=2" width="24" height="34" align="top" alt="play icon">  
 **Loop** / **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — the playback controls. **Loop**, when on, repeats the song's preview playback until you stop it. **Stop** ends preview playback. **Play** plays the current song's sequence in the browser, and the button shows a speaker icon while it plays. Space toggles between Stop and Play.
@@ -72,10 +72,10 @@ The active pattern (picked via the Sequence chips, or the name field below) show
 **Add pattern** / **Duplicate this pattern** — create a new empty pattern, or a copy of the current one.
 
 - **Length (steps)** — how many steps long the pattern is.
-- **Use pattern tempo** checkbox + **Tempo (BPM)** — override the song's tempo just for this pattern.
+- <a id="pattern-tempo"></a>**Use pattern tempo** checkbox + **Tempo (BPM)** — override the song's tempo just for this pattern.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg?v=2" width="24" height="34" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg?v=2" width="24" height="34" align="top" alt="import icon">  
-**Export** (**Shift+E**) / **Import** (**Shift+I**) (a `.vcsmus` file; older `.json` files still import), **Loop**, **Stop** / **Play this pattern** (**Shift+Space** toggles between these two) — save/load just this one pattern as a standalone file, plus preview controls scoped to it.
+<a id="play-pattern"></a>**Export** (**Shift+E**) / **Import** (**Shift+I**) (a `.vcsmus` file; older `.json` files still import), **Loop**, **Stop** / **Play this pattern** (**Shift+Space** toggles between these two) — save/load just this one pattern as a standalone file, plus preview controls scoped to it.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=2" width="24" height="34" align="top" alt="delete icon">  
 **Delete this pattern** — only shown when the song has more than one pattern.
@@ -95,7 +95,7 @@ Each pattern holds one or more instrument tracks - one row of notes per track, a
 **Show/Hide in piano roll** (eye icon) — hides this track's notes from the piano roll view without muting or deleting them.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/alpha-m-box.svg?v=2" width="24" height="34" align="top" alt="alpha m box icon">  
-**Mute** — silences this instrument during playback, for every pattern in this song.
+<a id="mute-solo"></a>**Mute** — silences this instrument during playback, for every pattern in this song.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/alpha-s-box.svg?v=2" width="24" height="34" align="top" alt="alpha s box icon">  
 **Solo** — silences every OTHER instrument in this song during playback.
@@ -112,9 +112,9 @@ Click the chevron next to "Instruments" to collapse the section down to a row of
 
 The piano roll is where you actually place notes for a pattern - a grid with pitch running down the rows and time running across the columns (one column per step, per the pattern's Length setting). Every visible track's notes are drawn on this same shared grid, but only the currently active track (selected in Instruments above) can be edited here.
 
-- Click a cell to place or remove a note for the active track at that pitch/step.
+- <a id="piano-roll-notes"></a>Click a cell to place or remove a note for the active track at that pitch/step.
 - Drag a note's right-edge handle to change its duration.
-- The **Vol** row below the roll shows a volume bar per note - drag it to change that note's volume, as a percentage of the instrument's base volume, for just that note. Notes from other (visible, non-active) tracks show as faint "ghost" bars for reference.
+- <a id="volume-row"></a>The **Vol** row below the roll shows a volume bar per note - drag it to change that note's volume, as a percentage of the instrument's base volume, for just that note. Notes from other (visible, non-active) tracks show as faint "ghost" bars for reference.
 - Click a step number in the header to move the playhead there - seeks immediately if already playing, otherwise playback starts from there next.
 
 ### Toolbar

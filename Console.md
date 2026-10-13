@@ -2,7 +2,7 @@
 
 The panel across the bottom of the app is a live log of what's happened recently: each stage of your last ROM build, any error that stopped it, and confirmations for other app actions like saving or importing a project.
 
-- Drag the strip along its top edge to resize the pane taller or shorter.
+- <a id="resize-console"></a>Drag the strip along its top edge to resize the pane taller or shorter.
 - It scrolls independently of the rest of the app, so you can keep it open while working.
 
 ## What shows up here

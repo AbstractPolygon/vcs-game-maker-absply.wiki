@@ -11,7 +11,7 @@ A-Z, 0-9, and basic punctuation only. Unsupported characters and shorter text ar
 - **Text background color** — the Text Minikernel's background color. This is a single project-wide setting rather than a per-message one.
 - **Max characters to display at once** — how many of the 12 available character slots to actually use, for *static* (non-scrolling) messages only, regardless of a message's length or justify setting. The "Scroll text" blocks ignore this and always scroll through the full message using all 12 slots.
 - **Columns** — lays message cards out in multiple columns when there's room, instead of one full-width column.
-- **Show a scroll cursor** — draws blinking up/down arrows (and an "end of message" icon once there's nothing left to scroll to) alongside a message with more than 2 lines. When on, sets its blink speed (a power-of-2 number of frames, or Never for a steady, non-blinking cursor).
+- <a id="scroll-cursor-setting"></a>**Show a scroll cursor** — draws blinking up/down arrows (and an "end of message" icon once there's nothing left to scroll to) alongside a message with more than 2 lines. When on, sets its blink speed (a power-of-2 number of frames, or Never for a steady, non-blinking cursor).
 
 ## Messages
 <img width="564" height="185" alt="image" src="images/a1a5730e-f4eb-4866-a758-054fea94795e.png" />
@@ -20,7 +20,7 @@ Click the **+** button in the bottom-right corner to add a new message. Each car
 
 - **Name** — shown in the "Show text"/"Scroll text" dropdowns wherever you display it in your blocks.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the message's name or its position in the list. Used with the "Show text ID"/"Scroll text ID" blocks (see below) when you want to choose which message to show at runtime instead of picking a fixed one at edit time. This number counts positions in ID order (the order messages were created), not the display order shown on this tab, so reordering cards below never changes what a stored ID number means.
-- **Text** — the message itself, up to 240 characters, with newlines (Enter) starting a new line. Longer than fits statically, or more than the visible lines: use the "Scroll text" blocks (horizontal) or the "Scroll text lines up/down" blocks (vertical) to move through it at runtime.
+- <a id="message-text"></a>**Text** — the message itself, up to 240 characters, with newlines (Enter) starting a new line. Longer than fits statically, or more than the visible lines: use the "Scroll text" blocks (horizontal) or the "Scroll text lines up/down" blocks (vertical) to move through it at runtime.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-align-left.svg?v=3" width="24" height="34" align="top" alt="format align left icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-align-center.svg?v=3" width="24" height="34" align="top" alt="format align center icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-align-right.svg?v=3" width="24" height="34" align="top" alt="format align right icon">  
 **Justify** — left, center, or right. Only affects static text, not scrolling.
@@ -34,7 +34,7 @@ Click the chevron in the top-left corner to collapse a text card. Drag the strip
 On the Actions tab, the Text category has:
 
 - **Show text [name]** — displays a message defined on this tab, picked by name from a dropdown.
-- **Show text ID [n]** — same, but the message is chosen by a number expression (the message's position on this tab, 1 = the first message by ID, 2 = the second, and so on) instead of a fixed name — useful when the number is a variable or computed value, so the message shown can be picked at runtime.
+- <a id="show-text-id"></a>**Show text ID [n]** — same, but the message is chosen by a number expression (the message's position on this tab, 1 = the first message by ID, 2 = the second, and so on) instead of a fixed name — useful when the number is a variable or computed value, so the message shown can be picked at runtime.
 - **Show text [text]** — displays free-typed text directly, without needing a text card entry.
 - **Show text row [1/2] [name/ID/text]** — same as the three blocks above, but writes to just one row (1 or 2) instead; the other row is always left blank, since both rows are shown together. Only the message's first line is ever used (no word-wrap or scrolling) - use the plain "Show text" blocks instead for a message that needs more than one row.
 - **Clear text** — clears whatever message is currently shown.

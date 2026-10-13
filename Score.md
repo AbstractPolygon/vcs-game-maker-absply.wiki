@@ -13,7 +13,7 @@ Only Custom and Squish Custom show the digit-drawing editors - every preset (inc
 
 - **Score background color** — the score row's background color, independent of the playfield. Click "Use background color" to instead always track the live background color, including any runtime changes from a "Background: set color" block, rather than a fixed color. Only takes effect when the Text Minikernel is in use elsewhere in the project (e.g. a "Show text" block) - the standard score bar's background is otherwise fixed at compile time regardless of this setting. With the DPC+ kernel the setting always takes effect, and a "Score set background color" block changes it while the game runs.
 - **Add score padding** (Custom/Squish Custom only) — 0, 1, or 2 extra scanlines of the score row's background color, drawn right after the score digits finish and before whatever draws next.
-- **5 score digits** — a switch next to the score fade option. On, the score shows five digits instead of six: the leftmost digit is left out (so scores up to 99999 show in full) and the five that remain are centered. It applies to the standard kernel, the DPC+ kernel and the Text Minikernel's score digits. On DPC+ the digits sit a few pixels left of the standard kernel's.
+- <a id="five-score-digits"></a>**5 score digits** — a switch next to the score fade option. On, the score shows five digits instead of six: the leftmost digit is left out (so scores up to 99999 show in full) and the five that remain are centered. It applies to the standard kernel, the DPC+ kernel and the Text Minikernel's score digits. On DPC+ the digits sit a few pixels left of the standard kernel's.
 
 ## Drawing custom digits
 
@@ -21,7 +21,7 @@ With Custom or Squish Custom selected:
 
 <img alt="image" src="images/646384f2-c775-4fbf-93d4-4884b44dd521.png" />
 
-- **Use extra glyphs (10-15)** — adds 6 more drawable glyph slots beyond the ten decimal digits. Costs 48 extra bytes of ROM space.
+- <a id="extra-glyphs"></a>**Use extra glyphs (10-15)** — adds 6 more drawable glyph slots beyond the ten decimal digits. Costs 48 extra bytes of ROM space.
 - Each digit has a pixel grid (8 pixels wide). See the [Graphic Editor Toolbar](https://github.com/NickR-Git/vcs-game-maker-absply/wiki/Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/restore.svg?v=3" width="24" height="34" align="top" alt="restore icon">  
@@ -32,7 +32,7 @@ With Custom or Squish Custom selected:
 On the Actions tab, the Score category has blocks for reading and changing the score, its color, and the two optional playfield score bars:
 
 - **Score** / **Score set to [n]** / **Score change by [n]** — read, set, or add to the six-digit score.
-- **Score digit [1-6]** / **Score digit [1-6] set to [n]** / **Score digit [1-6] change by [n]** — read, set, or change a single digit directly (counting from the left), without affecting the others. Values 0-9 only - setting/changing a digit doesn't wrap or carry into its neighbor.
+- <a id="score-digit-blocks"></a>**Score digit [1-6]** / **Score digit [1-6] set to [n]** / **Score digit [1-6] change by [n]** — read, set, or change a single digit directly (counting from the left), without affecting the others. Values 0-9 only - setting/changing a digit doesn't wrap or carry into its neighbor.
 - **Score color** / **Score set color to [color]** / **Score change color by [n]** — read, set, or change the score's color.
 - **Fade Score color to [color] over [n] frames** — starts fading the score's color toward the given color, same hue as the target, brightness automatically climbing or dropping from wherever it currently is. Only needs to be triggered once - the fade keeps running by itself every frame afterward, even from inside an "if" block that only briefly becomes true, until it reaches the target and stops.
 - **When Score color has finished fading** — runs the connected blocks once, the moment a matching fade reaches its target color. Does nothing if no matching fade ever runs anywhere in the project.

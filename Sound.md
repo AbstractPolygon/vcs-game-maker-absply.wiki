@@ -7,7 +7,7 @@ The Sound tab defines named **sound effect presets** — reusable AUDC/AUDF/AUDV
 Two icons sit under the "Sound" title, same spot as the Project tab's Save/Open icons:
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/database-export.svg?v=3" width="24" height="34" align="top" alt="database export icon">  
-**Export bank** — saves every sound effect/instrument currently on this tab into a single `.vcsbnk` "sound bank" file, for sharing a whole set of sounds between projects or keeping an external backup.
+<a id="export-sound-bank"></a>**Export bank** — saves every sound effect/instrument currently on this tab into a single `.vcsbnk` "sound bank" file, for sharing a whole set of sounds between projects or keeping an external backup.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/database-import.svg?v=3" width="24" height="34" align="top" alt="database import icon">  
 **Import bank** — loads a previously exported sound bank file, then opens a picker listing every sound effect it contains (checked by default) so you can choose which ones to actually bring in. With **Replace existing** ticked, a sound effect you import whose name matches one already on this tab has its parameters replaced (its ID, and anything already referencing it - a "Play sound effect" block, a Music tab track - stay intact); a sound effect with no name match (or every sound, with Replace existing off) is added as a brand new card. The same popup is used by the Project tab's [Sound Banks](Project#sound-banks) screen. A `.vcssnd` file with a single sound opens it without the list.
@@ -35,12 +35,12 @@ Click the **+** button in the bottom-right corner to add a new sound. Each card 
 - **Sound name** — shown in the "Play sound effect" dropdown and the Music tab's instrument picker.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/piano.svg?v=3" width="24" height="34" align="top" alt="piano icon">  
-**Instrument tag** (piano icon) — purely a tag for this tab's Show filter above; doesn't gate or change anything else.
+<a id="instrument-tag"></a>**Instrument tag** (piano icon) — purely a tag for this tab's Show filter above; doesn't gate or change anything else.
 
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg?v=3" width="24" height="34" align="top" alt="play icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg?v=3" width="24" height="34" align="top" alt="stop icon">  
-**Play** (**Space**) / **Stop** — preview this sound effect directly in the browser. Space re-triggers the preview from the start even if it's already playing. Requires a sound card to be selected first.
+<a id="sound-preview"></a>**Play** (**Space**) / **Stop** — preview this sound effect directly in the browser. Space re-triggers the preview from the start even if it's already playing. Requires a sound card to be selected first.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg?v=3" width="24" height="34" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg?v=3" width="24" height="34" align="top" alt="import icon">  
 **Export** (**Shift+E**) / **Import** (**Shift+I**) — save or load a single sound effect preset as a standalone `.vcssnd` file (`.vcsbnk` and older `.json` files still import). Same selection requirement as Play.
@@ -94,6 +94,6 @@ With the DPC+ kernel a sound card plays on the DPC+ sound chip instead of the TI
 On the Actions tab, the Sound category has:
 
 - **Play sound effect [name] on [channel]** — plays a preset defined on this tab, on channel 0 or 1.
-- **Play sound [type] with frequency [n], volume [n] and duration [n] on [channel]** — plays a one-off sound directly, without needing an entry on this tab at all.
+- <a id="play-sound-type"></a>**Play sound [type] with frequency [n], volume [n] and duration [n] on [channel]** — plays a one-off sound directly, without needing an entry on this tab at all.
 
 See the [Actions tab's Sound category](Actions#sound) for every Sound block: playing a named preset on a channel, or playing a one-off sound directly by type/frequency/volume/duration.

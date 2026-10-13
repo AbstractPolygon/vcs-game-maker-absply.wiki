@@ -10,7 +10,7 @@ Click the **+** button in the bottom-right corner to add a new table.
 
 Every table has:
 
-- **Table name** — shown in the "Data table" dropdown wherever you read from it in your blocks. A table that no block reads is left out of the ROM entirely, so unused tables cost nothing.
+- <a id="unused-tables"></a>**Table name** — shown in the "Data table" dropdown wherever you read from it in your blocks. A table that no block reads is left out of the ROM entirely, so unused tables cost nothing.
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the table's name or its position in the list. Use this with the "Data table ID" block (see below) when you want to choose which table to read from at runtime instead of picking a fixed one at edit time.
 - **Columns** — purely a display setting for this tab, controlling how many value fields are shown per row before wrapping to the next one. It doesn't affect your compiled game at all.
 - **Notes** — a free-text box between the name/columns row and the values, for reminders (what each index means, which level it belongs to, and so on). Click a value cell (it gets a blue outline) and the box shows and edits *that value's* note; with no cell selected it is the note for the whole table. To deselect a cell, click it again, or click anywhere else on the card. Like Columns, notes are only for you: they never reach your compiled game. They're included in the table's undo/redo history and are copied when you duplicate the table or copy/paste its contents.
@@ -58,7 +58,7 @@ The buttons are:
 **Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, notes, values, and value formats). Each table keeps a separate undo/redo history from every other table.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg?v=3" width="24" height="34" align="top" alt="export icon">  
-**Export to .CSV** — downloads this table's values as a single comma-separated row.
+<a id="export-csv"></a>**Export to .CSV** — downloads this table's values as a single comma-separated row.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg?v=3" width="24" height="34" align="top" alt="import icon">  
 **Import from .CSV** — replaces this table's values with numbers read from a CSV file (comma or whitespace separated). A cell that isn't a valid number becomes 0 rather than stopping the import.
@@ -81,7 +81,7 @@ On the Actions tab, the Data category has blocks for reading values back out:
 
 - **Data table [name] at index** — reads one value, picking the table by name from a dropdown.
 - **Data table ID [n] at index** — same, but the table is chosen by typing its ID number instead of picking a name — useful when you want to compute which table to read from at runtime rather than hardcoding one.
-- **Data table [name] bit [0-7] at index** — reads a single true/false bit out of a value, letting one byte pack up to 8 flags. Also available with the ID-based table lookup.
+- <a id="data-table-bit"></a>**Data table [name] bit [0-7] at index** — reads a single true/false bit out of a value, letting one byte pack up to 8 flags. Also available with the ID-based table lookup.
 
 All of these are plain read-only lookups: nothing in your game logic can write back into a data table.
 

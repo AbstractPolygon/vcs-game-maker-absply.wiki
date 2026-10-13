@@ -11,11 +11,11 @@ Click **Reset to Defaults** to put every setting back to its default value in on
 
 **TV standard** — **NTSC** or **PAL60**. This sets the ROM's TV type, and the emulator preview follows it. PAL60 is a PAL console's color signal at the same 60 Hz timing as NTSC, so frame-based timing (durations, tempo) is identical either way. What changes is color and sound: the same color value is a different color on PAL, so a PAL60 build swaps each color you picked for the PAL color that looks closest to it (the pickers keep showing the NTSC palette, and your stored colors don't change). Colors a game computes while running, such as fades and rainbow colors, step through the PAL palette's hues instead. The Sound/Music previews use the slightly lower PAL audio clock (about 12 cents flat).
 
-**ROM size** — How large the finished cartridge is, from 2k up to 64k. Bigger sizes give you more room for code, graphics, and sound. If you turn on Superchip RAM (below), only ROM sizes of 8k and larger are offered, since Superchip requires a bankswitched ROM.
+<a id="rom-size"></a>**ROM size** — How large the finished cartridge is, from 2k up to 64k. Bigger sizes give you more room for code, graphics, and sound. If you turn on Superchip RAM (below), only ROM sizes of 8k and larger are offered, since Superchip requires a bankswitched ROM.
 
 **Show score at bottom of screen** — Turns the score display on or off. Turning it off skips the score-drawing code entirely, freeing up ROM space if you don't need a score.
 
-**Mute in-game audio** — Silences every sound effect and music channel, no matter what your Sound/Music blocks do. Handy for testing without having to temporarily remove sound blocks.
+<a id="mute-in-game-audio"></a>**Mute in-game audio** — Silences every sound effect and music channel, no matter what your Sound/Music blocks do. Handy for testing without having to temporarily remove sound blocks.
 
 **Enable Superchip RAM for higher-resolution playfields** — Adds Superchip RAM to the ROM and lets your playfield use more than the normal 11 rows. A few things come with this:
 - Requires an 8k or larger ROM (the app bumps this automatically if needed).
@@ -55,13 +55,13 @@ Setting the kernel to **DPC+** (an ARM coprocessor cartridge, run in the 6502.ts
 
 **Optimize for speed** — May increase speed, particularly of multiplication and division, at the cost of a larger compiled size.
 
-**Show remaining CPU cycles as the score** — A debugging aid: displays an estimate (accurate to roughly ±64 cycles) of how many machine cycles are left in the current frame, shown using the score digits. White means positive (cycles to spare); red means negative (over budget). Only measures up to about ±2000 cycles — a bigger deficit may show garbage or crash. Has no effect while a [Title](Title) screen is being shown - it only overlays the standard game kernel's score drawing, which a title screen never calls.
+<a id="show-cpu-cycles"></a>**Show remaining CPU cycles as the score** — A debugging aid: displays an estimate (accurate to roughly ±64 cycles) of how many machine cycles are left in the current frame, shown using the score digits. White means positive (cycles to spare); red means negative (over budget). Only measures up to about ±2000 cycles — a bigger deficit may show garbage or crash. Has no effect while a [Title](Title) screen is being shown - it only overlays the standard game kernel's score drawing, which a title screen never calls.
 
 ## VCSGM Options
 
 These are standing preferences for the app itself — unlike everything above, they are **not** part of your project file, so they don't change when you switch projects, and they don't get affected by "Reset to Defaults" the same way (some are, see below).
 
-**Load last open project on startup** — When off, the app always starts from an empty project instead of restoring whatever you had open last.
+<a id="load-last-project"></a>**Load last open project on startup** — When off, the app always starts from an empty project instead of restoring whatever you had open last.
 
 **Mute Blockly sounds** — Silences the click/delete/disconnect sounds you hear while editing blocks on the Actions tab. This doesn't affect your actual game's audio — see "Mute in-game audio" above for that.
 
@@ -80,7 +80,7 @@ These are standing preferences for the app itself — unlike everything above, t
 **Subdued Palette UI**
 <img alt="Desktop 2026-10-03 6-20-30 PM-26" src="https://github.com/user-attachments/assets/72d27125-b335-4989-9654-6cca84decf52" />
 
-**Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does.
+<a id="expert-mode"></a>**Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does.
 
 **Never show the left sidebar** — Keeps the left navigation sidebar closed at all times, giving the rest of the app that extra space. Only available with Expert mode on above (and turns back off automatically if you turn Expert mode back off).
 

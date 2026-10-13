@@ -4,8 +4,8 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 
 ## Search
 
-- **Search** (the first category in the toolbox) — a search field for the block library. Type part of a block's name and the matching blocks appear in the flyout, ready to drag onto the workspace. **Ctrl+B** jumps straight to it.
-- **Search the workspace** — **Ctrl+F** (**Cmd+F** on Mac) opens a search box that finds and highlights blocks already placed on your workspace. **Escape** or the close button closes it.
+- <a id="block-search"></a>**Search** (the first category in the toolbox) — a search field for the block library. Type part of a block's name and the matching blocks appear in the flyout, ready to drag onto the workspace. **Ctrl+B** jumps straight to it.
+- <a id="workspace-search"></a>**Search the workspace** — **Ctrl+F** (**Cmd+F** on Mac) opens a search box that finds and highlights blocks already placed on your workspace. **Escape** or the close button closes it.
 
 ## Logic
 
@@ -39,7 +39,7 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/controls_whileUntil.png?v=1" width="164" alt="repeat while ? do ?">
 
-**wait [n] frames** — pauses for the given number of video frames (about 60 per second) before continuing.
+<a id="wait-frames"></a>**wait [n] frames** — pauses for the given number of video frames (about 60 per second) before continuing.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/wait_frames.png?v=1" width="184" alt="wait 30 frames">
 
@@ -150,7 +150,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 **Missile 0/1 and Ball:**
 
-**Fire [Missile 0 / Missile 1 / Ball] from X [x] Y [y] at angle [angle] default [dir] speed [n]** — launches the object and moves it automatically until off-screen. One block covers all three objects through its dropdown (the block turns orange for the Ball).
+<a id="fire-block"></a>**Fire [Missile 0 / Missile 1 / Ball] from X [x] Y [y] at angle [angle] default [dir] speed [n]** — launches the object and moves it automatically until off-screen. One block covers all three objects through its dropdown (the block turns orange for the Ball).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_missile_fire.png?v=1" width="1372" alt="Fire Missile 0 from X 0 Y 0 at angle 0 default Up speed 1 false throttle movement false 16 directions false check playfield while moving">
 
@@ -196,7 +196,7 @@ The **angle** runs clockwise from Up. Plug in a number, a variable, or a "Joysti
 | 14 | Up-Left |
 | 15 | Up (leaning left) |
 
-**Check playfield while moving** (checkbox on the Fire block): a fast missile can jump over a thin playfield pixel between one frame and the next and never touch it, so no collision is detected. With the box ticked the object moves one pixel at a time, checks the playfield after each pixel, and stops on the first lit pixel it reaches. It then overlaps that pixel, so your usual **Collided [object] and Playfield** check fires as normal. It costs a little extra time every frame while the object is moving, so leave it off for slow shots.
+<a id="fire-check-playfield"></a>**Check playfield while moving** (checkbox on the Fire block): a fast missile can jump over a thin playfield pixel between one frame and the next and never touch it, so no collision is detected. With the box ticked the object moves one pixel at a time, checks the playfield after each pixel, and stops on the first lit pixel it reaches. It then overlaps that pixel, so your usual **Collided [object] and Playfield** check fires as normal. It costs a little extra time every frame while the object is moving, so leave it off for slow shots.
 
 **Fire angle of [Missile 0 / Missile 1 / Ball]** — the direction an object that a Fire block launched is travelling in (the same numbers as the Fire block's angle). It changes when **Bounce** turns the object around.
 
@@ -226,7 +226,7 @@ Velocity-based movement, independent of Fire - an object can use either or both 
 
 **Shared across all five:**
 
-**Bounce [object] [ ] off screen edges [ ] set angle manually [n]** — reflects the object off whatever it just collided with. Call it every frame the collision persists, not just once.
+<a id="bounce"></a>**Bounce [object] [ ] off screen edges [ ] set angle manually [n]** — reflects the object off whatever it just collided with. Call it every frame the collision persists, not just once.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_bounce.png?v=1" width="627" alt="Bounce Player 0 false off screen edges false set angle manually 0">
 
@@ -236,7 +236,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 **Set angle manually**: tick it to show a number input (0-7, or 0-15 when the Fire block uses 16 directions, clockwise from Up). A fired missile or ball then leaves the surface at that angle instead of the automatic reflection. It applies to collision bounces only, not to "off screen edges". Untick it and the reflection is automatic again.
 
-**Seek [Player 0/1 / Missile 0/1 / Ball] to X [x] Y [y] at speed [n]** — moves the object toward a target at up to "speed" px/frame per axis, stopping on arrival. "Throttle movement" (with "every X frames") paces the movement to that rate.
+<a id="seek"></a>**Seek [Player 0/1 / Missile 0/1 / Ball] to X [x] Y [y] at speed [n]** — moves the object toward a target at up to "speed" px/frame per axis, stopping on arrival. "Throttle movement" (with "every X frames") paces the movement to that rate.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_seek_to.png?v=1" width="676" alt="Seek Player 0 to X 0 Y 0 at speed 1 throttle movement false">
 
@@ -302,11 +302,11 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_get.png?v=1" width="400" alt="Collided Player 0 and Player 0">
 
-**Undo last move for [Player 0/1] if it collided with Playfield** — reverts the player's position if it collided with the playfield last frame. Place before whatever moves the player.
+<a id="undo-last-move"></a>**Undo last move for [Player 0/1] if it collided with Playfield** — reverts the player's position if it collided with the playfield last frame. Place before whatever moves the player.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_check_position.png?v=1" width="611" alt="Undo last move for Player 0 if it collided with Playfield">
 
-**Switch [Reset/Select/Color/Black-White]** — reads a console switch. A "was just switched on" mode is true for one frame each time a switch is turned on, so the blocks under it run once per press instead of every frame the switch is held.
+<a id="console-switch"></a>**Switch [Reset/Select/Color/Black-White]** — reads a console switch. A "was just switched on" mode is true for one frame each time a switch is turned on, so the blocks under it run once per press instead of every frame the switch is held.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_console_switch_get.png?v=1" width="304" alt="Switch Reset is on">
 
@@ -332,7 +332,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/random_range_get.png?v=1" width="173" alt="Random 0 to 1">
 
-**Set random seed to [n]** — reseeds the random generator (clamped 0-255), so runs don't repeat the same sequence.
+<a id="set-random-seed"></a>**Set random seed to [n]** — reseeds the random generator (clamped 0-255), so runs don't repeat the same sequence.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/random_seed_set.png?v=1" width="228" alt="Set random seed to 0">
 
@@ -342,7 +342,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 **[built-in variable]** — reads a built-in batari Basic variable directly: player0size, player1size, player0frame, player1frame, framecounter, CTRLPF, NUSIZ0, NUSIZ1, SWCHA, or SWCHB.
 
-**Joystick 0/1 Fire [pattern] [n] frames** — Reads the chosen joystick's Fire button press pattern - "frames" means something different depending on which pattern is picked (60 frames = 1 second), and is ignored entirely for "released" (hidden for that pattern - there's nothing to set): • tapped - true for exactly one frame, the instant Fire is released, but only if the press that just ended lasted no longer than "frames" (a quick press-and-release). • held - true on every frame Fire has been continuously held down for at least "frames" so far - stays true for as long as it's still held past that point, not just one frame. • released - true for exactly one frame, the instant Fire goes from held down to released. • double-tapped - true for exactly one frame, the instant Fire is released for the SECOND time within "frames" of the first release. Every release starts (or restarts) its new window; a release that doesn't land inside a still-open window from an earlier release just opens another window instead of triggering this. Doesn't care how long either individual press was held, only the gap between the two releases.
+<a id="joystick-fire-pattern"></a>**Joystick 0/1 Fire [pattern] [n] frames** — Reads the chosen joystick's Fire button press pattern - "frames" means something different depending on which pattern is picked (60 frames = 1 second), and is ignored entirely for "released" (hidden for that pattern - there's nothing to set): • tapped - true for exactly one frame, the instant Fire is released, but only if the press that just ended lasted no longer than "frames" (a quick press-and-release). • held - true on every frame Fire has been continuously held down for at least "frames" so far - stays true for as long as it's still held past that point, not just one frame. • released - true for exactly one frame, the instant Fire goes from held down to released. • double-tapped - true for exactly one frame, the instant Fire is released for the SECOND time within "frames" of the first release. Every release starts (or restarts) its new window; a release that doesn't land inside a still-open window from an earlier release just opens another window instead of triggering this. Doesn't care how long either individual press was held, only the gap between the two releases.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_joystick_fire_pattern.png?v=1" width="401" alt="Joystick 0 Fire tapped 20 frames">
 
@@ -494,7 +494,7 @@ If the direction is a Fire angle and **Bounce** has just turned the object aroun
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_edge_reached.png?v=1" width="440" alt="When background scroll reaches the Bottom ?">
 
-**Draw screen** — batari Basic's "drawscreen."
+<a id="draw-screen"></a>**Draw screen** — batari Basic's "drawscreen."
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/draw_screen.png?v=1" width="129" alt="Draw screen">
 
@@ -742,19 +742,19 @@ If the direction is a Fire angle and **Bounce** has just turned the object aroun
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_block.png?v=1" width="240" alt="On ▶ System start ?">
 
-**Change state to [Title screen / Gameplay / Gameover]** — changes the game's current state.
+<a id="change-state"></a>**Change state to [Title screen / Gameplay / Gameover]** — changes the game's current state.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_change_state.png?v=1" width="291" alt="Change state to Gameover">
 
-**On even frames** / **On odd frames** — runs different blocks depending on the current frame's parity.
+<a id="even-odd-frames"></a>**On even frames** / **On odd frames** — runs different blocks depending on the current frame's parity.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_frame_even_odd.png?v=1" width="156" alt="On even frames ? On odd frames ?">
 
-**Every [n] frames, plus [n]** — runs the connected blocks on a power-of-2 interval, with an optional offset.
+<a id="every-n-frames"></a>**Every [n] frames, plus [n]** — runs the connected blocks on a power-of-2 interval, with an optional offset.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_frame_every_n.png?v=1" width="246" alt="Every 2 frames, plus 0 ?">
 
-**Run once** — runs the connected blocks only the first time reached; skipped every time after.
+<a id="run-once"></a>**Run once** — runs the connected blocks only the first time reached; skipped every time after.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_run_once.png?v=1" width="132" alt="▶ Run once ?">
 
@@ -763,7 +763,7 @@ If the direction is a Fire angle and **Bounce** has just turned the object aroun
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/subroutine_define.png?v=1" width="236" alt="Subroutine mySubroutine ?">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/subroutine_call.png?v=1" width="288" alt="Call No subroutines defined">
 
-**Define function** / **function parameter** / **return [value]** / **call function (statement)** / **call function (value)** — defines and calls a reusable block that accepts arguments and can return a value.
+<a id="define-function"></a>**Define function** / **function parameter** / **return [value]** / **call function (statement)** / **call function (value)** — defines and calls a reusable block that accepts arguments and can return a value.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/function_define.png?v=1" width="201" alt="Function myFunction ?">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/function_param_get.png?v=1" width="226" alt="Function argument 1">  

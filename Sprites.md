@@ -7,7 +7,7 @@ The Sprites tab defines a single, shared pool of **animations** — named sequen
 
 ## Animations
 
-Click the **+** button in the bottom-right corner to add a new animation. Each card has:
+<a id="add-animation"></a>Click the **+** button in the bottom-right corner to add a new animation. Each card has:
 
 - **Animation name** — shown in the "Animation" dropdown wherever you select it in your blocks.
 - **ID** — a permanent number, separate from the name or list position.
@@ -22,7 +22,7 @@ Click the chevron in the top-left corner to collapse an animation down to just i
 
 Each animation holds one or more frames, each 8 pixels wide:
 
-- **Duration** — how many game frames this pose is shown before advancing to the next one in the animation.
+- <a id="frame-duration"></a>**Duration** — how many game frames this pose is shown before advancing to the next one in the animation.
 - The pixel grid itself, resizable in height (up to 128 rows) via the [Graphic Editor Toolbar](Graphic-Editor-Toolbar)'s "Set height" tool. The screen only shows about 96 rows, so a taller sprite can't be seen in full.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg?v=3" width="24" height="34" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg?v=3" width="24" height="34" align="top" alt="content paste icon">  
@@ -36,13 +36,13 @@ Each animation holds one or more frames, each 8 pixels wide:
 
 ### Previewing an animation
 
-The **Play** button on an animation card (left of the delete button, like on Title screen cards) previews that animation in the emulator without building or changing your ROM. The animation's name is shown on the first line of the Text Minikernel.
+<a id="preview-animation"></a>The **Play** button on an animation card (left of the delete button, like on Title screen cards) previews that animation in the emulator without building or changing your ROM. The animation's name is shown on the first line of the Text Minikernel.
 
 Click **Add animation frame** (the **+** at the end of the frame list) to add a new frame. If a frame in that animation is selected, the new frame is a copy of it (pixels, row colors and duration) placed right after it; with none selected it is a copy of the last frame, added at the end.
 
-To rearrange frames, drag the grab strip across the top of a frame (above its Duration field) onto another frame. A bar on the left or right of the frame you drag over shows where it will land.
+<a id="reorder-frames"></a>To rearrange frames, drag the grab strip across the top of a frame (above its Duration field) onto another frame. A bar on the left or right of the frame you drag over shows where it will land.
 
-**Import animation frames** (the image-stack icon, top-right of an animation card) picks several image files at once and imports each as a new frame, one image per frame. Files with a number in their name (e.g. `walk1.png`, `walk2.png`) are ordered by that number; otherwise they're used in whatever order they were selected in. A "Replace existing frames" switch in the popover controls whether the imported frames land alongside the animation's current frames or replace them outright.
+<a id="import-animation-frames"></a>**Import animation frames** (the image-stack icon, top-right of an animation card) picks several image files at once and imports each as a new frame, one image per frame. Files with a number in their name (e.g. `walk1.png`, `walk2.png`) are ordered by that number; otherwise they're used in whatever order they were selected in. A "Replace existing frames" switch in the popover controls whether the imported frames land alongside the animation's current frames or replace them outright.
 
 To import a whole sprite strip (one image containing every frame, plus an Aseprite-exported `.json` describing them) as one or more new animations at once, use **Import from Aseprite** in the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) above instead.
 
@@ -60,7 +60,7 @@ Both players start on the first animation in the list (animation 0) when the gam
 
 On the Actions tab, in the Sprites category, each block below is a single combined type with a Player 0/Player 1 dropdown (rather than a separate block per player) - it recolors to match whichever one is picked (red for Player 0, blue for Player 1):
 
-- **Player [0/1] [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — read, set, or change the player's position, color, current animation (by number - see "Animation [name]" below), or horizontal flip state. Setting Animation shows a **loop** checkbox (on by default) - see below.
+- <a id="player-blocks"></a>**Player [0/1] [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — read, set, or change the player's position, color, current animation (by number - see "Animation [name]" below), or horizontal flip state. Setting Animation shows a **loop** checkbox (on by default) - see below.
 - **Player [0/1] Height** — reads the pixel height of whichever frame is currently showing (read-only). Always up to date automatically, even mid-animation.
 - **Player [0/1] set Visibility to [n]** — show or hide the player. The Player getter block can read **Visibility** back (true while shown).
 - **Player [0/1] Frame** — reads which frame of the current animation is showing right now (read-only).
@@ -68,10 +68,10 @@ On the Actions tab, in the Sprites category, each block below is a single combin
 - **Player [0/1] current animation ID** — reads which animation is currently playing, as its numeric list position (read-only; the reverse of "Animation [name]" below).
 - **Animation [name]** — selects one of the shared pool's animations by name and reports its number, for plugging into either player's "set Animation to" block above (or a variable, to switch animations at runtime based on game logic). It has no player to pick, since every sprite reads from the same pool; plugged into a Player 0 or Player 1 block it takes that player's color.
 - **restart** (checkbox on the two one-step "set animation" blocks, before loop) — on (the default) plays the new animation from its first frame; off carries on from the current position in the animation that was playing.
-- **loop** (checkbox, on every way of setting an animation above) — on (the default) replays the animation from the start every time it ends. Off, the animation plays once and freezes on its last frame instead of looping.
+- <a id="animation-loop"></a>**loop** (checkbox, on every way of setting an animation above) — on (the default) replays the animation from the start every time it ends. Off, the animation plays once and freezes on its last frame instead of looping.
 - **When Player [0/1] animation has finished, do [...]** — runs its attached blocks once, the moment a non-looping animation (see "loop" above) reaches its last frame and stops. Never fires for a looping animation, which never actually stops.
 - **Player [0/1] animation [Play/Pause]** — pauses or resumes the current animation's frame advancement.
-- **Player [0/1] set width/quantity to [option]** — sets the standard batari Basic NUSIZ options: normal, 2-3 copies at various spacings, double-sized, or quad-sized.
+- <a id="player-width-quantity"></a>**Player [0/1] set width/quantity to [option]** — sets the standard batari Basic NUSIZ options: normal, 2-3 copies at various spacings, double-sized, or quad-sized.
 - **Player [0/1] display ROM noise, offset [n] height [n] rows** — makes the player display raw ROM bytes as its graphic instead of a drawn frame (the classic Yars' Revenge "neutral zone" effect). Leave offset unplugged for an automatically shimmering pattern. Keeps overriding the graphic every frame, even over a normal animation, until "stop ROM noise" is used. Doesn't affect width/quantity.
 - **Player [0/1] stop ROM noise** — switches back to showing normal animation frames.
 - **Player [0/1] rainbow colors, offset [n]** — gives the player a different color on every row, using the same "read raw ROM bytes" trick as ROM noise (works with either a normal frame or ROM noise as the graphic). This repurposes Missile 0/1's hardware circuitry, so that missile can no longer be used as a sprite while this is active - and for Player 0 specifically, paddle input becomes unavailable too.

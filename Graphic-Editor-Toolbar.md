@@ -38,7 +38,7 @@ Sits at the left end of the row. What is in it depends on the tab, but every tab
 **Eyedropper** (**I**) — click a graphic, or a row on a row color bar, to take its color and put it in the color swatch (before Move). On a graphic with row colors that is the clicked row's color; on a DPC+ background, an empty cell gives the color of its background row.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/line.svg?v=3" width="24" height="34" align="top" alt="line icon">  
-**Line** (**L**) — drag to draw a straight line. Hold **Shift** to snap to 45° angles.
+<a id="shape-tools"></a>**Line** (**L**) — drag to draw a straight line. Hold **Shift** to snap to 45° angles.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/rectangle.svg?v=3" width="24" height="34" align="top" alt="rectangle icon">  
 **Rectangle** (**R**) — drag to draw a rectangle outline. Hold **Shift** to constrain it to a square.
@@ -81,7 +81,7 @@ Working with a selection:
 Only on tabs where the graphic's row count can be changed.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/human-male-height-variant.svg?v=3" width="24" height="34" align="top" alt="human male height variant icon">  
-**Set height** (**H**) — opens a menu to resize the graphic, optionally scaling its contents to fit (the row colors, where a graphic has them, are scaled along with the pixels) or applying the new height to every other frame in the same animation at once.
+<a id="set-height"></a>**Set height** (**H**) — opens a menu to resize the graphic, optionally scaling its contents to fit (the row colors, where a graphic has them, are scaled along with the pixels) or applying the new height to every other frame in the same animation at once.
 
 ## Quick colors
 
