@@ -87,7 +87,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 **Players 2 to 9 (DPC+ only)** — with the DPC+ kernel the Player dropdown also lists Players 2 to 9, which have X, Y, Height, Width/quantity, Horizontal flip, Frame, Animation, Visibility and Color, play animations, and can be used in Fire, Seek, Inertia, Bounce, Collided and Undo last move. A Player 2 to 9 starts on screen at a spot spread across the screen and has a fixed starting color; its color can only be set to a fixed color. Collision with Players 2 to 9 compares bounding boxes after the hardware says a virtual sprite was touched, so it is approximate; against the playfield it reports whether any of the virtual sprites touched it.
 
-**Missile 0/1 / Ball [X / Y / Height]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes that property.
+**Missile 0/1 / Ball [X / Y / Height]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes that property. With the DPC+ kernel the Missile 0/1 blocks also have a **Color** option (read and set), because each missile has a separate color register there; on the standard kernel a missile is always drawn in its player's color. A Height of 0 hides a DPC+ missile, and a Height of 1 draws it on every other line.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_missile_get.png?v=1" width="241" alt="Missile 0 ↔ X">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_missile_set.png?v=1" width="324" alt="Missile 0 set ↔ X to 1">  
@@ -130,7 +130,7 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_rainbow_colors_stop.png?v=1" width="327" alt="Player 1 stop rainbow colors">
 
-**Fade Player 0/1 color to [color] over [n] frames** — fades the player's live color to a target.
+**Fade Player 0/1 color to [color] over [n] frames** — fades the player's live color to a target. With the DPC+ kernel the player's missile fades along with it.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_fade_to.png?v=1" width="659" alt="Fade Player 0 color to ( Color ) over 30 frames">
 
