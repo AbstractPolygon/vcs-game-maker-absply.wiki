@@ -40,17 +40,17 @@ The tools on the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) have a key eac
 
 | Hotkey | Tool |
 |---|---|
-| **B** | Pencil |
-| **E** | Eraser |
-| **G** | Fill |
-| **I** | Eyedropper |
-| **L** | Line |
-| **R** | Rectangle |
-| **O** | Oval |
-| **V** | Move |
-| **M** | Rectangle select |
-| **C** | Circle select |
-| **P** | Polygon select |
+| **B** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/pencil.svg?v=3" width="20" height="20" align="absmiddle" alt="pencil icon"> Pencil |
+| **E** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/eraser.svg?v=3" width="20" height="20" align="absmiddle" alt="eraser icon"> Eraser |
+| **G** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/format-color-fill.svg?v=3" width="20" height="20" align="absmiddle" alt="format color fill icon"> Fill |
+| **I** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/eyedropper.svg?v=3" width="20" height="20" align="absmiddle" alt="eyedropper icon"> Eyedropper |
+| **L** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/line.svg?v=3" width="20" height="20" align="absmiddle" alt="line icon"> Line |
+| **R** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/rectangle.svg?v=3" width="20" height="20" align="absmiddle" alt="rectangle icon"> Rectangle |
+| **O** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/oval.svg?v=3" width="20" height="20" align="absmiddle" alt="oval icon"> Oval |
+| **V** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/cursor-move.svg?v=3" width="20" height="20" align="absmiddle" alt="cursor move icon"> Move |
+| **M** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/select-rectangle.svg?v=3" width="20" height="20" align="absmiddle" alt="select rectangle icon"> Rectangle select |
+| **C** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/select-circle.svg?v=3" width="20" height="20" align="absmiddle" alt="select circle icon"> Circle select |
+| **P** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/select-polygon.svg?v=3" width="20" height="20" align="absmiddle" alt="select polygon icon"> Polygon select |
 
 More keys on the same toolbar:
 
