@@ -28,7 +28,7 @@ The Background tab holds **background graphics** — playfields your game displa
 **Copy this background's row colors only** / **Paste copied row colors only** — (only shown with per-row playfield colors enabled) copies just the color strip, leaving the pixel image alone.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
-**Delete this background** — asks for confirmation, then removes it. Only shown when there's more than one background in the project.
+**Delete this background** (or select it and press **Delete**) — asks for confirmation, then removes it. Only shown when there's more than one background in the project.
 
 <a id="preview-background"></a>The **Play** button on a background card (left of the delete button) previews just that background in the emulator, without building or changing your ROM. The background's name is shown on the first line of the Text Minikernel.
 

@@ -21,7 +21,7 @@ The **full screen icon** (left of the camera icon) shows the emulator picture fu
 ## Keyboard mapping
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/keyboard-outline.svg?v=3" width="24" height="34" align="top" alt="keyboard outline icon">  
-The **keyboard mapping icon** opens the keyboard mapping dialog, where you can rebind which keys drive each player's joystick directions/fire button and Keypad Controller digits.
+The **keyboard mapping icon** opens the keyboard mapping dialog, where you can rebind which keys drive each player's joystick directions/fire button and Keypad Controller digits. The default keys are listed on the [Hotkeys](Hotkeys#controller-keys) page.
 
 - Click a control, then press the new key on your keyboard to bind it - Escape cancels.
 - Rebinding a key clears it from wherever it was bound before, since two controls of the same type can't share one key.

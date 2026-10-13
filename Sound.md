@@ -76,7 +76,7 @@ Shapes this sound's volume over time (Attack/Decay/Sustain/Release) instead of p
 - The envelope graph lets you drag the Attack/Decay/Sustain/Release points directly instead of using the dropdowns.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/restore.svg?v=3" width="24" height="34" align="top" alt="restore icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="24" height="34" align="top" alt="redo icon">  
-**Reset envelope to default** / **Undo** / **Redo** — reset the shape, or step back and forward through this sound effect's envelope edit history.
+**Reset envelope to default** / **Undo** / **Redo** (**Ctrl+Z** / **Ctrl+Shift+Z**) — reset the shape, or step back and forward through this sound effect's envelope edit history.
 
 ## DPC+ sounds {#dpc-sound}
 

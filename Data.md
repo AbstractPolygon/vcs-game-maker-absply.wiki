@@ -55,7 +55,7 @@ The toolbar under the tab's description acts on whichever table card is selected
 The buttons are:
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="24" height="34" align="top" alt="redo icon">  
-**Undo** / **Redo** — steps back and forward through this table's edit history (name, columns, notes, values, and value formats). Each table keeps a separate undo/redo history from every other table.
+**Undo** / **Redo** (**Ctrl+Z** / **Ctrl+Shift+Z** or **Ctrl+Y**) — steps back and forward through this table's edit history (name, columns, notes, values, and value formats). Each table keeps a separate undo/redo history from every other table.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg?v=3" width="24" height="34" align="top" alt="export icon">  
 <a id="export-csv"></a>**Export to .CSV** — downloads this table's values as a single comma-separated row.
@@ -73,7 +73,7 @@ The buttons are:
 **Paste copied contents onto this table** — overwrites *this* table's values/columns/formats with whatever was last copied.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
-**Delete this table** — asks for confirmation, then removes the table. Only shown when there's more than one table in the project (you can't delete your last remaining table).
+**Delete this table** (or select it and press **Delete**) — asks for confirmation, then removes the table. Only shown when there's more than one table in the project (you can't delete your last remaining table).
 
 ## Using data tables from your blocks
 

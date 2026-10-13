@@ -1,6 +1,6 @@
 <img alt="image" src="https://github.com/user-attachments/assets/26a0b25e-434e-41e7-9dae-42b8cf05e2a3" />
 
-This tool row appears on every tab with an editable graphics component. Thin vertical dividers split it into sections, listed here from left to right. A tab can add extra controls to some of them, and the Sprites tab moves **Image files** to the left end of the row, before **History**.
+This tool row appears on every tab with an editable graphics component. Every tool with a hotkey shows it in brackets, and the [Hotkeys](Hotkeys) page lists them all. Thin vertical dividers split it into sections, listed here from left to right. A tab can add extra controls to some of them, and the Sprites tab moves **Image files** to the left end of the row, before **History**.
 
 ## View
 
@@ -15,7 +15,7 @@ Sits at the left end of the row. What is in it depends on the tab, but every tab
 ## History
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="24" height="34" align="top" alt="redo icon">  
-**Undo** / **Redo** — step backward/forward through this graphic's edit history.
+**Undo** / **Redo** (**Ctrl+Z** / **Ctrl+Shift+Z** or **Ctrl+Y**) — step backward/forward through this graphic's edit history.
 
 ## Drawing tools
 

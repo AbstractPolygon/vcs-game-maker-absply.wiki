@@ -26,5 +26,6 @@ This wiki documents what each tab in the app does.
 ## Other pages
 
 - **[Graphic Editor Toolbar](Graphic-Editor-Toolbar)** — the drawing tools shared by every pixel grid.
+- **[Hotkeys](Hotkeys)** — every keyboard shortcut in the app, tab by tab.
 - **[Emulator](Emulator)** — a collapsible emulator preview pane: playback controls and ROM capacity info.
 - **[Console](Console)** — the compile log/console pane along the bottom: build progress and error messages.

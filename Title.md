@@ -27,7 +27,7 @@ Click **Add a new title screen page** at the bottom to add a page. Each page has
 <a id="test-title-screen"></a>**Test this title screen in the emulator** (play icon) — compiles just this page into a small throwaway ROM and shows it in the emulator preview.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
-**Delete this page** — asks for confirmation. Only shown when there's more than one page.
+**Delete this page** (or select it and press **Delete**) — asks for confirmation. Only shown when there's more than one page.
 
 Click the chevron in the top-left corner to collapse a page down to just its name row. Drag the strip at the top of a page card to reorder pages in the list.
 
@@ -59,7 +59,7 @@ Each bitmap graphic holds one or more **frames** of animation:
 - Drag a frame anywhere except the drawing, its fields and its buttons to put the frames in a new order.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
-**Delete this frame** — only shown when the card has more than one frame.
+**Delete this frame** (or select it and press **Delete**) — only shown when the card has more than one frame.
 
 - **Window height (0 = no scrolling)** — sits above the frames; set it smaller than one frame's height to enable scrolling (see below).
 
@@ -67,7 +67,7 @@ Each bitmap graphic holds one or more **frames** of animation:
 **Duplicate this card** — adds a copy of the whole graphic, with all its frames.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
-**Delete this graphic** — asks for confirmation.
+**Delete this graphic** (or select it and press **Delete**) — asks for confirmation.
 
 Click **Add animation frame** (the **+** to the right of a card's frames) to add a new frame. With a frame selected it is a copy of that frame (including its Duration and picture background), placed right after it; otherwise it is a copy of the last frame, added at the end. Click the chevron in the top-left corner to collapse a graphic card. Drag the strip at the top of a card to reorder graphics within their page.
 

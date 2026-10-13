@@ -14,7 +14,7 @@ The Sprites tab defines a single, shared pool of **animations** — named sequen
 - **Preview scale (1x/2x/4x)** — stretches how wide the frame previews *render* on this tab only, to sanity-check what a NUSIZ-doubled/quadrupled player (the "set width/quantity" block, see below) would actually look like on real hardware. Doesn't touch the sprite's stored pixel data or change anything about the compiled game - purely a display aid.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
-**Delete this animation** — asks for confirmation. Only shown when there's more than one animation.
+**Delete this animation** (or select it and press **Delete**) — asks for confirmation. Only shown when there's more than one animation.
 
 Click the chevron in the top-left corner to collapse an animation down to just its name row. Drag the strip at the top of a card to reorder animations in the list.
 
@@ -32,7 +32,7 @@ Each animation holds one or more frames, each 8 pixels wide:
 **Copy this frame's row colors only** / **Paste copied row colors only** — (only shown with per-row sprite colors enabled) copies just the color strip, leaving the pixel image alone.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
-**Delete this frame** — only shown when the animation has more than one frame.
+**Delete this frame** (or select it and press **Delete**) — only shown when the animation has more than one frame.
 
 ### Previewing an animation
 
