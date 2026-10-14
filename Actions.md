@@ -797,6 +797,6 @@ If the direction is a Fire angle and **Bounce** has just turned the object aroun
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/label_goto.png?v=1" width="306" alt="Go to label No labels defined">
 
-## Examples
+## Prefabs
 
-Pre-built drag-in example blocks meant as starting points to learn from or build on.
+Pre-built drag-in example blocks (this category was called Examples in earlier versions) meant as starting points to learn from or build on.

@@ -77,15 +77,17 @@ These are standing preferences for the app itself — unlike everything above, t
 **Dark Mode & Subdued Palette UI**
 <img alt="Desktop 2026-10-03 6-20-33 PM-536" src="https://github.com/user-attachments/assets/835450e5-a37d-4a9b-b319-0ef7dfe05e69" />
 
-**Subdued Palette** — Mutes colors throughout the app to half their normal saturation for a calmer, less colorful look.
+**Subdued Palette** — Mutes colors for a calmer, less colorful look. With Dark Mode on as well, the text in the Actions toolbox is a softer grey instead of bright white.
 
 **Subdued Palette UI**
 <img alt="Desktop 2026-10-03 6-20-30 PM-26" src="https://github.com/user-attachments/assets/72d27125-b335-4989-9654-6cca84decf52" />
 
-<a id="colorblind-mode"></a>**Colorblind Mode** — Makes the icons (and their names) in the left and top toolbars black instead of a different color for each tab, or white in Dark Mode (a softer grey when Subdued Palette is on too). The sidebar's colored side bars stay as they are.
+<a id="greyscale"></a><a id="colorblind-mode"></a>**Greyscale** — Makes the icons (and their names) in the left and top toolbars black instead of a different color for each, or white in Dark Mode (a softer grey when Subdued Palette is on too). The sidebar's colored side bars stay as they are.
+
+**Never show top toolbar** — Always hides the top app toolbar and the logo corner above the left toolbar, so the left toolbar and the emulator pane start at the top of the window. Works with Expert mode on or off. It is not available while the left toolbar is hidden: only one of the two toolbars can be hidden at a time.
+
+**Never show left toolbar** — Always hides the left toolbar, giving the rest of the app that extra space. Works with Expert mode on or off, and is not available while the top toolbar is hidden. The left toolbar is otherwise always shown, whatever the width of the window.
 
 <a id="expert-mode"></a>**Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does, and takes the names away from the top toolbar and the left sidebar, which then show just the icons (the sidebar goes to its icon-only width).
-
-**Never show the left sidebar** — Keeps the left navigation sidebar closed at all times, giving the rest of the app that extra space. Only available with Expert mode on above (and turns back off automatically if you turn Expert mode back off).
 
 **Stella installation location** *(desktop app only)* — Points the app at your local install of the [Stella](https://stella-emu.github.io/) emulator, so the emulator preview's "Test in Stella" button can launch it directly with your compiled ROM. You need to install Stella yourself first; this setting only tells the app where to find it. Click **Browse...** to pick the executable. Not available in the browser version.
