@@ -7,7 +7,10 @@ The Background tab holds **background graphics** — playfields your game displa
 ## Toolbar
 
 - See the [Graphic Editor Toolbar](Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
-- **XY toggle** (**Shift+'**) — shows/hides X,Y coordinate labels on the grid overlay. Only available while the pixel grid itself is on.
+
+&#8203;<img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/xy-labels.svg?v=3" width="24" height="34" align="top" alt="X,Y labels icon">  
+**XY toggle** (**Shift+'**) — shows/hides X,Y coordinate labels on the grid overlay. Only available while the pixel grid itself is on.
+
 - **Quick color palette** — only shown when per-row playfield colors are enabled (see below); pick a color here to paint with it directly in a background's row-color strip. The palette is saved with the project and comes back when you open it (a new project starts with an empty one).
 
 ## Each background

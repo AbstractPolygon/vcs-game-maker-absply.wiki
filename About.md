@@ -30,6 +30,7 @@ The same app also runs as a desktop program, built with Electron for Windows, ma
 - **Windows** — a Setup `.exe` installer.
 - **macOS** — a `.dmg` or a `.zip`, each for Apple Silicon (`arm64`) and Intel (`x64`) Macs.
 - **Linux** — a `.deb` (Debian, Ubuntu) and an `.rpm` (Fedora, openSUSE).
+- **Web** — `VCS-Game-Maker-web-<version>.zip`, the whole site to put on any web server.
 
 The installers are not signed, so Windows and macOS show a security warning the first time you open them. The desktop app has no menu bar on Windows and Linux. It adds the **Test in Stella** button and the **Stella installation location** option (see [Emulator](Emulator) and [Options](Options)); it is otherwise the same app.
 

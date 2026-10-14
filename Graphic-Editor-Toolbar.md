@@ -85,4 +85,5 @@ Only on tabs where the graphic's row count can be changed.
 
 ## Quick colors
 
-On the Sprites, Background and Title tabs, a divider under the row separates it from the **Quick colors** bar, a shortlist of palette colors for painting row colors. Click a swatch to arm it, then click or drag across the row color strip. Drag swatches to reorder them, Alt-click to remove one, and use the chevron to collapse the bar.
+&#8203;<img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/chevron-down.svg?v=3" width="24" height="34" align="top" alt="chevron down icon"> <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/plus.svg?v=3" width="24" height="34" align="top" alt="plus icon">  
+On the Sprites, Background and Title tabs, a divider under the row separates it from the **Quick colors** bar, a shortlist of palette colors for painting row colors. Click a swatch to arm it, then click or drag across the row color strip. Drag swatches to reorder them, Alt-click to remove one, use the plus button to add a color, and use the chevron to collapse the bar.
