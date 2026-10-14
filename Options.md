@@ -69,7 +69,7 @@ These are standing preferences for the app itself — unlike everything above, t
 
 **Show detailed comments in generated code** — Adds a short explanatory comment next to each reserved variable and data table on the Generated tab, describing what it's for.
 
-<a id="dark-mode"></a>**Dark Mode** — Dark theme. Combines with Subdued Palette below. Pixel editors, color swatches and the emulator screen always keep their true colors.
+<a id="dark-mode"></a>**Dark Mode** — Dark theme. Combines with Subdued Palette below. Pixel editors, color swatches and the emulator screen always keep their true colors. The block search field in the Actions toolbox types in a light grey.
 
 **Dark Mode UI**
 <img alt="Desktop 2026-10-03 6-20-25 PM-254" src="https://github.com/user-attachments/assets/aaeb7de5-c2b3-4909-84e8-4d39c77f3e60" />
