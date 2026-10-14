@@ -1,6 +1,6 @@
 The Score tab controls the standard six-digit score display: which font it uses and its background color. Drawing custom digits also happens here, when a custom font is selected.
 
-<img alt="Desktop 2026-08-27 11-05-04 PM-785" src="images/ff844b5e-e927-4249-96f1-45f6739b3664.png" />
+<img alt="Desktop 2026-08-27 11-05-04 PM-785" src="images/ff844b5e-e927-4249-96f1-45f6739b3664.png" width="800" />
 
 ## Score font
 
@@ -19,7 +19,7 @@ Only Custom and Squish Custom show the digit-drawing editors - every preset (inc
 
 With Custom or Squish Custom selected:
 
-<img alt="image" src="images/646384f2-c775-4fbf-93d4-4884b44dd521.png" />
+<img alt="image" src="images/646384f2-c775-4fbf-93d4-4884b44dd521.png" width="800" />
 
 - <a id="extra-glyphs"></a>**Use extra glyphs (10-15)** — adds 6 more drawable glyph slots beyond the ten decimal digits. Costs 48 extra bytes of ROM space.
 - Each digit has a pixel grid (8 pixels wide). See the [Graphic Editor Toolbar](https://github.com/NickR-Git/vcs-game-maker-absply/wiki/Graphic-Editor-Toolbar) page for a description of graphic editing tool functionality.
@@ -42,7 +42,7 @@ On the Actions tab, the Score category has blocks for reading and changing the s
 
 Two independent playfield score bars ("1" and "2"), colored using the score's color:
 
-<img alt="image" src="images/d87e9349-941d-425b-9e0d-c0998fa69082.png" />
+<img alt="image" src="images/d87e9349-941d-425b-9e0d-c0998fa69082.png" width="721" />
 
 - **Score Bar [1/2]** / **Score Bar [1/2] set to [n]** / **Score Bar [1/2] change by [n]** — read, set, or change a bar's raw binary pattern directly (`%00000000` to `%11111111` - each 1 bit lights a pixel of the bar). Setting or changing a bar enables it.
 - **Score Bar [1/2] set health to [0-8]** / **Score Bar [1/2] change health by [n]** — treats the bar as a health bar: a solid block of the given width, growing outward from the score (0 = empty, 8 = full). A literal negative change shrinks it; a variable amount can only grow it, since the bar has no separate stored "current value" to read a sign from.

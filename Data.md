@@ -1,6 +1,6 @@
 The Data tab holds **data tables** — fixed lists of byte values (0-255 each) that your game logic can read from at runtime. A data table is read-only from inside your blocks: you set its values up front here on the Data tab, and your game reads them back by index, but never writes to them.
 
-<img alt="Desktop 2026-10-03 5-10-54 PM-104" src="https://github.com/user-attachments/assets/7329e7ae-4571-42ab-88f3-e6555c8b493e" />
+<img alt="Desktop 2026-10-03 5-10-54 PM-104" src="https://github.com/user-attachments/assets/7329e7ae-4571-42ab-88f3-e6555c8b493e" width="800" />
 
 Data tables are useful for anything that's really a lookup table: level layouts, dialogue sequences, enemy spawn patterns, animation timing, or packing several true/false flags into a single byte.
 

@@ -2,7 +2,7 @@ The Text tab defines named **text messages** that your game can display in place
 
 With the score hidden on the standard kernel, text starts closer to the playfield (the gap that was left for the score row is gone, and DPC+ uses the same spacing). On the standard kernel, text can also show on [Title](Title) screen pages: while a "Show text" message is active, a text row is drawn at the bottom of each title page that has room left after its graphics. DPC+ does not have the title screen kernel.
 
-<img alt="Desktop 2026-08-27 11-03-18 PM-630" src="images/7e217289-cff0-4f81-bb98-ff79ba8ae214.png" />
+<img alt="Desktop 2026-08-27 11-03-18 PM-630" src="images/7e217289-cff0-4f81-bb98-ff79ba8ae214.png" width="800" />
 
 A-Z, 0-9, and basic punctuation only. Unsupported characters and shorter text are padded with spaces.
 

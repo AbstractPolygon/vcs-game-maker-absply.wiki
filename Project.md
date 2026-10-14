@@ -1,6 +1,6 @@
 The Project tab is where you save, load, and start projects, browse example projects, and fill in your game's title, version, and description.
 
-<img alt="Desktop 2026-09-26 9-23-05 PM-169" src="https://github.com/user-attachments/assets/698e2375-aa38-4be9-9623-cede71fc553b" />
+<img alt="Desktop 2026-09-26 9-23-05 PM-169" src="https://github.com/user-attachments/assets/698e2375-aa38-4be9-9623-cede71fc553b" width="800" />
 
 ## Actions
 

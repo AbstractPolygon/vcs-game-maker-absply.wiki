@@ -1,6 +1,6 @@
 The Generated tab shows the actual batari Basic source code the app has built from you've added to your Actions, Player 0/Player 1, Background, Score, Data, Text, Sound, and Music tabs. This is a read-only preview of the code that gets compiled into your ROM.
 
-<img alt="Desktop 2026-08-27 11-53-25 PM-573" src="images/f42a365f-0cc4-476c-b871-8b231839702c.png" />
+<img alt="Desktop 2026-08-27 11-53-25 PM-573" src="images/f42a365f-0cc4-476c-b871-8b231839702c.png" width="800" />
 
 ## When it updates
 

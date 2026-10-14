@@ -72,15 +72,15 @@ These are standing preferences for the app itself — unlike everything above, t
 <a id="dark-mode"></a>**Dark Mode** — Dark theme. Combines with Subdued Palette below. Pixel editors, color swatches and the emulator screen always keep their true colors. The block search field in the Actions toolbox types in a light grey.
 
 **Dark Mode UI**
-<img alt="Desktop 2026-10-03 6-20-25 PM-254" src="https://github.com/user-attachments/assets/aaeb7de5-c2b3-4909-84e8-4d39c77f3e60" />
+<img alt="Desktop 2026-10-03 6-20-25 PM-254" src="https://github.com/user-attachments/assets/aaeb7de5-c2b3-4909-84e8-4d39c77f3e60" width="800" />
 
 **Dark Mode & Subdued Palette UI**
-<img alt="Desktop 2026-10-03 6-20-33 PM-536" src="https://github.com/user-attachments/assets/835450e5-a37d-4a9b-b319-0ef7dfe05e69" />
+<img alt="Desktop 2026-10-03 6-20-33 PM-536" src="https://github.com/user-attachments/assets/835450e5-a37d-4a9b-b319-0ef7dfe05e69" width="800" />
 
 **Subdued Palette** — Mutes colors for a calmer, less colorful look. With Dark Mode on as well, the text in the Actions toolbox is a softer grey instead of bright white.
 
 **Subdued Palette UI**
-<img alt="Desktop 2026-10-03 6-20-30 PM-26" src="https://github.com/user-attachments/assets/72d27125-b335-4989-9654-6cca84decf52" />
+<img alt="Desktop 2026-10-03 6-20-30 PM-26" src="https://github.com/user-attachments/assets/72d27125-b335-4989-9654-6cca84decf52" width="800" />
 
 <a id="greyscale"></a><a id="colorblind-mode"></a>**Greyscale** — Makes the icons (and their names) in the left and top toolbars black instead of a different color for each, or white in Dark Mode (a softer grey when Subdued Palette is on too). The sidebar's colored side bars stay as they are.
 

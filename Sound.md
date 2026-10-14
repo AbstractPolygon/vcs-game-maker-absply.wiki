@@ -1,6 +1,6 @@
 The Sound tab defines named **sound effect presets** — reusable AUDC/AUDF/AUDV/duration combinations your game can trigger with the "Play sound effect" block, or use as instruments on the Music tab.
 
-<img alt="Desktop 2026-08-27 11-46-16 PM-372" src="images/49fa1047-75d4-4f9b-8bc6-5045450392e0.png" />
+<img alt="Desktop 2026-08-27 11-46-16 PM-372" src="images/49fa1047-75d4-4f9b-8bc6-5045450392e0.png" width="800" />
 
 ## Sound bank
 

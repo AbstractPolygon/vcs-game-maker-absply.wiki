@@ -1,6 +1,6 @@
 The Actions tab is where you build your game's logic with [Blockly](https://developers.google.com/blockly) blocks, organized into categories down the left side (the "toolbox").
 
-<img alt="Desktop 2026-10-03 5-07-51 PM-164" src="https://github.com/user-attachments/assets/0f9e535b-a593-4358-a92f-95cc83e69951" />
+<img alt="Desktop 2026-10-03 5-07-51 PM-164" src="https://github.com/user-attachments/assets/0f9e535b-a593-4358-a92f-95cc83e69951" width="800" />
 
 ## Search
 
@@ -160,7 +160,7 @@ The **angle** runs clockwise from Up. Plug in a number, a variable, or a "Joysti
 
 **8 directions** (the default):
 
-![The eight directions, numbered 0 to 7 clockwise from Up](images/angles-8-directions.png)
+<img alt="The eight directions, numbered 0 to 7 clockwise from Up" src="images/angles-8-directions.png" width="400">
 
 | Angle | Direction |
 |---|---|
@@ -175,7 +175,7 @@ The **angle** runs clockwise from Up. Plug in a number, a variable, or a "Joysti
 
 **16 directions:** the even angles are the eight directions above (doubled), and each odd angle sits halfway between its neighbors, moving at the block's speed along its main direction and at half that speed along the other (at speed 1 that is one pixel every other frame):
 
-![The sixteen directions, numbered 0 to 15 clockwise from Up; the bold numbers are the eight main directions](images/angles-16-directions.png)
+<img alt="The sixteen directions, numbered 0 to 15 clockwise from Up; the bold numbers are the eight main directions" src="images/angles-16-directions.png" width="400">
 
 | Angle | Direction |
 |---|---|
