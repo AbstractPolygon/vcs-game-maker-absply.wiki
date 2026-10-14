@@ -63,13 +63,13 @@ These are standing preferences for the app itself — unlike everything above, t
 
 <a id="load-last-project"></a>**Load last open project on startup** — When off, the app always starts from an empty project instead of restoring whatever you had open last.
 
-**Show Tips at startup** — On by default. Each time the app starts, a tip about using it pops up, with a link to the wiki page and entry it is about (the 99 tips are listed in the app's `src/data/tips.json`). The arrows at the bottom of the popup step through the other tips, and the **Don't show again** checkbox turns this switch off, then shows a notice with a link that takes you back here to turn it on again.
+**Show Tips at startup** — On by default. Each time the app starts, a tip about using it pops up, with a link to the wiki page and entry it is about (the 100 tips are listed in the app's `src/data/tips.json`). The arrows at the bottom of the popup step through the other tips, and the **Don't show again** checkbox turns this switch off, then shows a notice with a link that takes you back here to turn it on again.
 
 **Mute Blockly sounds** — Silences the click/delete/disconnect sounds you hear while editing blocks on the Actions tab. This doesn't affect your actual game's audio — see "Mute in-game audio" above for that.
 
 **Show detailed comments in generated code** — Adds a short explanatory comment next to each reserved variable and data table on the Generated tab, describing what it's for.
 
-**Dark Mode** — Dark theme. Combines with Subdued Palette below. Pixel editors, color swatches and the emulator screen always keep their true colors.
+<a id="dark-mode"></a>**Dark Mode** — Dark theme. Combines with Subdued Palette below. Pixel editors, color swatches and the emulator screen always keep their true colors.
 
 **Dark Mode UI**
 <img alt="Desktop 2026-10-03 6-20-25 PM-254" src="https://github.com/user-attachments/assets/aaeb7de5-c2b3-4909-84e8-4d39c77f3e60" />
@@ -82,7 +82,9 @@ These are standing preferences for the app itself — unlike everything above, t
 **Subdued Palette UI**
 <img alt="Desktop 2026-10-03 6-20-30 PM-26" src="https://github.com/user-attachments/assets/72d27125-b335-4989-9654-6cca84decf52" />
 
-<a id="expert-mode"></a>**Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does.
+<a id="colorblind-mode"></a>**Colorblind Mode** — Makes the icons (and their names) in the left and top toolbars black instead of a different color for each tab, or white in Dark Mode (a softer grey when Subdued Palette is on too). The sidebar's colored side bars stay as they are.
+
+<a id="expert-mode"></a>**Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does, and takes the names away from the top toolbar and the left sidebar, which then show just the icons (the sidebar goes to its icon-only width).
 
 **Never show the left sidebar** — Keeps the left navigation sidebar closed at all times, giving the rest of the app that extra space. Only available with Expert mode on above (and turns back off automatically if you turn Expert mode back off).
 

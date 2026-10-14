@@ -206,6 +206,8 @@ The **angle** runs clockwise from Up. Plug in a number, a variable, or a "Joysti
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_fire_stop.png?v=1" width="276" alt="⏹ Stop fired Player 0">
 
+**Fired [object] has gone off screen** — true once an object a Fire block launched has left the screen and stopped there (it is then hidden in the top left corner, so it never shows up on the other side), and it stays true until a Fire block launches it again. It is not true when Stop fired or a collision stopped the object. Use it as the condition of an If block. With DPC+ the bottom edge is line 212.
+
 **Set fired [Missile 0 / Missile 1 / Ball] speed to [n]** — changes the speed, in pixels per frame, of an object a Fire block launched, while it is moving. The Fire block sets the speed it starts at; this changes it afterward, from the next frame, and the direction stays the same. The speed is held to 0-7. 0 holds the object still without cancelling the Fire, so setting the speed back above 0 moves it again (use **Stop fired** to cancel it). Does nothing to an object no Fire block launched. An object whose Fire blocks all use the same plain number for the speed normally doesn't keep a speed variable; using this block gives it one.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_fire_speed_set.png?v=1" width="372" alt="Set fired Missile 0 speed to 1">
@@ -302,7 +304,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_get.png?v=1" width="400" alt="Collided Player 0 and Player 0">
 
-<a id="undo-last-move"></a>**Undo last move for [Player 0/1] if it collided with Playfield** — reverts the player's position if it collided with the playfield last frame. Place before whatever moves the player.
+<a id="undo-last-move"></a>**Undo last move for [Player 0/1] if it collided with Playfield, going back [1 frame / 2 frames]** — reverts the player's position if it collided with the playfield last frame. Going back 2 frames puts the player where it was two frames ago instead of one (it takes two more variables). Place before whatever moves the player.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_check_position.png?v=1" width="611" alt="Undo last move for Player 0 if it collided with Playfield">
 
@@ -339,6 +341,10 @@ Straight up, down, left or right movement flips just that direction. At an angle
 **bit [0-7] of [variable]** — checks whether a single bit of a variable is set.
 
 **set bit [0-7] of [variable] to [value]** — sets a single bit of a variable.
+
+**[first / last] 4 bits of [variable]** — a number from 0 to 15: the first 4 bits are bits 0 to 3 (the variable AND 15), the last 4 bits are bits 4 to 7 (the variable divided by 16).
+
+**set [first / last] 4 bits of [variable] to [number]** — sets one half of a variable to a number from 0 to 15 and leaves the other half alone. Only the lowest 4 bits of the number are used.
 
 **[built-in variable]** — reads a built-in batari Basic variable directly: player0size, player1size, player0frame, player1frame, framecounter, CTRLPF, NUSIZ0, NUSIZ1, SWCHA, or SWCHB.
 
@@ -381,25 +387,25 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_edge_reached.png?v=1" width="767" alt="When title screen scroll of No scrolling graphics configured reaches the Top ?">
 
-## Background
+## Playfield
 
 **Sprite priority [Sprites above playfield / Playfield above sprites]** — whether the playfield/ball draw in front of or behind sprites.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_priority_set.png?v=1" width="510" alt="Sprite priority Sprites above playfield (default)">
 
-**Background [name]** — looks up a background by name and reports its number, for "Background set to."
+**Playfield [name]** — looks up a background by name and reports its number, for "Background set to."
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set_select.png?v=1" width="203" alt="Background BG1">
 
-**Background set to [selection]** — updates the currently displayed background.
+**Playfield set to [selection]** — updates the currently displayed background.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set.png?v=1" width="409" alt="Background set to ( Background BG1)">
 
-**Background [name]** (statement form) — sets the displayed background directly, without a separate select+set pair.
+**Playfield [name]** (statement form) — sets the displayed background directly, without a separate select+set pair.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_select.png?v=1" width="211" alt="Background BG1">
 
-**Background set [Background/Playfield] color to [color]** — sets the background or playfield color.
+**Playfield set [Background/Playfield] color to [color]** — sets the background or playfield color.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set_color.png?v=1" width="454" alt="Background set Background color to 20">
 
@@ -419,27 +425,27 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fade_active.png?v=1" width="399" alt="Is Background color fade active?">
 
-**Background get pixel at X [x] and Y [y]** — reads a single playfield pixel (if-statement only).
+**Playfield get pixel at X [x] and Y [y]** — reads a single playfield pixel (if-statement only).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_get_pixel.png?v=1" width="433" alt="Background get pixel at X 0 and Y 1">
 
-**Background area from X [x1] Y [y1] to X [x2] Y [y2] is clear** — true when every playfield pixel in the rectangle between the two corners is off, for example to see whether all the bricks in a block have been cleared. X is the column (0-31) and Y the row, the same numbers as **Background get pixel**. The corners can be given in either order, and any part of the rectangle outside the playfield is ignored. It reads the pixels one by one (and stops at the first lit one), so a big area takes a while: use it now and then, such as when a brick is cleared, not on every frame. It uses one variable and can't be used inside a custom function.
+**Playfield area from X [x1] Y [y1] to X [x2] Y [y2] is clear** — true when every playfield pixel in the rectangle between the two corners is off, for example to see whether all the bricks in a block have been cleared. X is the column (0-31) and Y the row, the same numbers as **Playfield get pixel**. The corners can be given in either order, and any part of the rectangle outside the playfield is ignored. It reads the pixels one by one (and stops at the first lit one), so a big area takes a while: use it now and then, such as when a brick is cleared, not on every frame. It uses one variable and can't be used inside a custom function.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_area_clear.png?v=1" width="605" alt="Background area from X 0 Y 0 to X 3 Y 3 is clear">
 
-**Background [Set/Clear/Flip] pixel at X [x] and Y [y]** — changes a single playfield pixel.
+**Playfield [Set/Clear/Flip] pixel at X [x] and Y [y]** — changes a single playfield pixel.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_change_pixel.png?v=1" width="466" alt="Background Set pixel at X 0 and Y 1">
 
-**Background [Set/Clear/Flip] [Horizontally/Vertically] [n] pixels at X [x] and Y [y]** — draws a horizontal or vertical line of pixels.
+**Playfield [Set/Clear/Flip] [Horizontally/Vertically] [n] pixels at X [x] and Y [y]** — draws a horizontal or vertical line of pixels.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_change_hv_line.png?v=1" width="662" alt="Background Horizontally Set 4 pixels at X 0 and Y 1">
 
-**Background [Set/Clear/Flip] line from X [x1] Y [y1] to X [x2] Y [y2]** — draws a straight line at any angle between two points.
+**Playfield [Set/Clear/Flip] line from X [x1] Y [y1] to X [x2] Y [y2]** — draws a straight line at any angle between two points.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_draw_line.png?v=1" width="593" alt="Background Set line from X 0 Y 0 to X 4 Y 4">
 
-**Background playfield height (rows)** — the playfield's row count (Superchip pfres if enabled, otherwise 11).
+**Playfield height (rows)** — the playfield's row count (Superchip pfres if enabled, otherwise 11).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_get_resolution.png?v=1" width="368" alt="Background playfield height (rows)">
 
@@ -459,38 +465,38 @@ The direction is the way the sprite is travelling: 0-7 clockwise from Up (0 Up, 
 
 A sprite's position doesn't always land exactly on a pixel, and a missile or ball can be wider than one pixel and taller than one row unit. So the block tries these cells in order and keeps the first lit one: the cells the sprite touches, the cells directly above or below it, the cells beside it in the direction it is moving, and last the diagonal one. A pixel directly above, beside or a little below a sprite moving at an angle is found without needing anything else lit around it.
 
-If the direction is a Fire angle and **Bounce** has just turned the object around, the block uses the direction from before the bounce, so the pixel that was hit is still found. Combine it with **Background [Set/Clear/Flip] pixel** to, for example, shoot holes in a wall (see the Shoot the Wall example on the Project tab). Projects made before this version may contain an older "moving right / moving down" version of the block; it still works, but takes two true/false inputs instead of one direction, and the new block replaces it in the toolbox.
+If the direction is a Fire angle and **Bounce** has just turned the object around, the block uses the direction from before the bounce, so the pixel that was hit is still found. Combine it with **Playfield [Set/Clear/Flip] pixel** to, for example, shoot holes in a wall (see the Shoot the Wall example on the Project tab). Projects made before this version may contain an older "moving right / moving down" version of the block; it still works, but takes two true/false inputs instead of one direction, and the new block replaces it in the toolbox.
 
 **Playfield collision column** / **Playfield collision row** — the pixel found by the last "Find playfield pixel" block that ran. Only meaningful right after it runs in the same frame.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_collision_pixel_column.png?v=1" width="298" alt="Playfield collision column">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_collision_pixel_row.png?v=1" width="272" alt="Playfield collision row">
 
-**Background clear all pixels** — turns off every playfield pixel at once.
+**Playfield clear all pixels** — turns off every playfield pixel at once.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_clear.png?v=1" width="299" alt="Background clear all pixels">
 
-**Background rainbow colors, offset [n]** — gives every playfield row a different color, reading raw ROM bytes the same way the player rainbow colors block does. Leave the offset unplugged (or plug in the frame counter) for an automatically shimmering pattern, or plug in a number or variable to hold or scroll the pattern yourself. It needs **Playfield row colors** turned on in Options; without it the block does nothing.
+**Playfield rainbow colors, offset [n]** — gives every playfield row a different color, reading raw ROM bytes the same way the player rainbow colors block does. Leave the offset unplugged (or plug in the frame counter) for an automatically shimmering pattern, or plug in a number or variable to hold or scroll the pattern yourself. It needs **Playfield row colors** turned on in Options; without it the block does nothing.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_rainbow_colors.png?v=1" width="396" alt="Background rainbow colors, offset 0">
 
-**Background scroll colors [direction]** — scrolls only the playfield row colors and leaves the pixels where they are, with the same Up/Down/Up (2x)/Down (2x) directions and **stop at top/bottom edge** option as Background scroll. It needs per-row playfield colors turned on. With DPC+ the colors move a scanline at a time; the standard kernel moves them a whole playfield row at a time, since each playfield row has one color.
+**Playfield scroll colors [direction]** — scrolls only the playfield row colors and leaves the pixels where they are, with the same Up/Down/Up (2x)/Down (2x) directions and **stop at top/bottom edge** option as Background scroll. It needs per-row playfield colors turned on. With DPC+ the colors move a scanline at a time; the standard kernel moves them a whole playfield row at a time, since each playfield row has one color.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_colors.png?v=1" width="958" alt="Background scroll colors ↑ Up false stop at top/bottom edge true playfield colors true background colors">
 
-**Stop background rainbow colors** — stops it and puts the playfield rows back to the row colors of the background that is loaded (the colors set for it on the Background tab). The playfield pixels are left alone.
+**Stop playfield rainbow colors** — stops it and puts the playfield rows back to the row colors of the background that is loaded (the colors set for it on the Background tab). The playfield pixels are left alone.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_rainbow_colors_stop.png?v=1" width="325" alt="Stop background rainbow colors">
 
-**Background scroll [direction]** — scrolls the background left, right, up, down, or up/down by 2 pixels. Down moves the background down and Up moves it up, whatever its height. Up/down can scroll through a background taller than the screen (set its height on the Background tab); "stop at top/bottom edge" stops on the first/last row, otherwise it wraps around. "scroll playfield colors" moves each row's color with its pixels (see the [Background page](Background)).
+**Playfield scroll [direction]** — scrolls the background left, right, up, down, or up/down by 2 pixels. Down moves the background down and Up moves it up, whatever its height. Up/down can scroll through a background taller than the screen (set its height on the Background tab); "stop at top/bottom edge" stops on the first/last row, otherwise it wraps around. "scroll playfield colors" moves each row's color with its pixels (see the [Background page](Background)).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll.png?v=1" width="1020" alt="Background scroll ↑ Up false stop at top/bottom edge false scroll playfield colors false scroll background colors">
 
-**Set background scroll to row [n]** — starts or jumps the scroll at row n of a background taller than the screen (0 = top, clamped to the last scrollable row).
+**Set playfield scroll to row [n]** — starts or jumps the scroll at row n of a background taller than the screen (0 = top, clamped to the last scrollable row).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_set_row.png?v=1" width="353" alt="Set background scroll to row 0">
 
-**When background scroll reaches the [Top/Bottom]** — runs its blocks once each time Up/Down scrolling lands on the top or bottom row.
+**When playfield scroll reaches the [Top/Bottom]** — runs its blocks once each time Up/Down scrolling lands on the top or bottom row.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_edge_reached.png?v=1" width="440" alt="When background scroll reaches the Bottom ?">
 
@@ -502,7 +508,7 @@ If the direction is a Fire angle and **Bounce** has just turned the object aroun
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fade_rows_from.png?v=1" width="892" alt="Fade Playfield rows from color ( Color ) up/down to row colors over 30 frames">
 
-**Background scroll position** — How many rows Up/Down scrolling has moved the currently shown background from its top row (0 = top). Only updated by "Background scroll" blocks using Up/Down/Up (2x)/Down (2x) - Left/Right don't affect it. Resets to 0 whenever a different background is switched to.
+**Playfield scroll position** — How many rows Up/Down scrolling has moved the currently shown background from its top row (0 = top). Only updated by "Background scroll" blocks using Up/Down/Up (2x)/Down (2x) - Left/Right don't affect it. Resets to 0 whenever a different background is switched to.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_position.png?v=1" width="298" alt="Background scroll position">
 

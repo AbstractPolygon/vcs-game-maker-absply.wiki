@@ -9,10 +9,12 @@ VCS Game Maker is a visual environment for building Atari 2600 games. Build your
 This wiki documents what each tab in the app does.
 ## Tabs
 
+The top toolbar shows each tab's name under its icon, and the left sidebar can be dragged between a wide size (names beside the icons) and a narrow one (names under the icons). Expert mode takes the names away and leaves just the icons.
+
 - **[Actions](Actions)** — every Blockly block available for building your game's logic, organized by toolbox category.
 - **[Title](Title)** — full-screen bitmap title screen pages, drawn with the Titlescreen Kernel.
 - **[Sprites](Sprites)** — the shared pool of Player 0/Player 1 sprite animations.
-- **[Background](Background)** — playfield graphics your game can display.
+- **[Playfield](Background)** — playfield graphics your game can display (this tab was called Background in earlier versions).
 - **[Sound](Sound)** — sound effect presets your game can play, or use as Music tab instruments.
 - **[Music](Music)** — songs, patterns, and instrument tracks your game can play.
 - **[Score](Score)** — the six-digit score display's font and background color.
