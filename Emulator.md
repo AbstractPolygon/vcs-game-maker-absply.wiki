@@ -6,7 +6,7 @@ The collapsible panel on the right side of the app runs your compiled ROM live i
 <a id="resize-emulator-pane"></a>**Show/Hide** (the chevron tab on its edge) — collapses the whole pane to free up more space for the block editor, or brings it back.
 
 - Drag the pane's left edge to resize it.
-- When the pane is too narrow for the tool icons next to the **Refresh emulator** button, all of them move to a line below it, centered.
+- When the pane is too narrow for the tool icons next to the **Refresh emulator** button, all of them move to a line below it, and the button and the icons are both centered.
 
 ## Refresh emulator / Full screen / Screenshot
 
