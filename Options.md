@@ -84,9 +84,9 @@ These are standing preferences for the app itself — unlike everything above, t
 
 <a id="high-contrast"></a><a id="greyscale"></a><a id="colorblind-mode"></a>**High Contrast** — Makes the icons (and their names) in the left and top toolbars black instead of a different color for each, or white in Dark Mode (a softer gray when Subdued Palette is on too). The sidebar's colored side bars stay as they are.
 
-**Never show top toolbar** — Always hides the top app toolbar and the logo corner above the left toolbar, so the left toolbar and the emulator pane start at the top of the window. Works with Expert mode on or off. It is not available while the left toolbar is hidden: only one of the two toolbars can be hidden at a time.
+**Hide top toolbar** — Always hides the top app toolbar and the logo corner above the left toolbar, so the left toolbar and the emulator pane start at the top of the window. The logo and the version move to the top of the left toolbar: the round logo when the toolbar is narrow, the full logo when it is wide. Works with Expert mode on or off. It is not available while the left toolbar is hidden: only one of the two toolbars can be hidden at a time.
 
-**Never show left toolbar** — Always hides the left toolbar, giving the rest of the app that extra space. Works with Expert mode on or off, and is not available while the top toolbar is hidden. The left toolbar is otherwise always shown, whatever the width of the window.
+**Hide left toolbar** — Always hides the left toolbar, giving the rest of the app that extra space. Works with Expert mode on or off, and is not available while the top toolbar is hidden. The left toolbar is otherwise always shown, whatever the width of the window.
 
 <a id="expert-mode"></a>**Expert mode** — Hides the small explanatory hint text under fields and switches throughout the app, for a more compact layout once you already know what everything does, and takes the names away from the top toolbar and the left toolbar, along with the color bars beside the left toolbar's icons. The left toolbar then shows just the icons (it goes to its icon-only width).
 
