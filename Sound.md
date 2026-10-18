@@ -40,7 +40,7 @@ Click the **+** button in the bottom-right corner to add a new sound. Each card 
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg?v=3" width="24" height="34" align="top" alt="play icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg?v=3" width="24" height="34" align="top" alt="stop icon">  
-<a id="sound-preview"></a>**Play** (**Space**) / **Stop** — preview this sound effect directly in the browser. Space re-triggers the preview from the start even if it's already playing. Requires a sound card to be selected first.
+<a id="sound-preview"></a>**Play** (**Space**) / **Stop** — preview this sound effect directly in the browser. Space re-triggers the preview from the start even if it's already playing. Requires a sound card to be selected first. The **Loop** button before Stop (the same icon as on the Music tab) makes the preview play again each time it ends, until you press Stop.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg?v=3" width="24" height="34" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg?v=3" width="24" height="34" align="top" alt="import icon">  
 **Export** (**Shift+E**) / **Import** (**Shift+I**) — save or load a single sound effect preset as a standalone `.vcssnd` file (`.vcsbnk` and older `.json` files still import). Same selection requirement as Play.
@@ -57,7 +57,7 @@ Click the chevron in the top-left corner to collapse a sound effect down to just
 ### Arpeggio
 <img width="317" height="43" alt="image" src="images/581239a6-dd25-4579-b147-c2291cfe00e3.png" />
 
-Always applies to every note played with this instrument on the Music tab - rapidly flips between the note's pitch and a second nearby pitch to fake a chord.
+Always applies to every note played with this instrument on the Music tab, and when the sound is played from a block - rapidly flips between the note's pitch and a second nearby pitch to fake a chord.
 
 - **Speed** — how often it flips pitch, as a fraction of the song/pattern's tempo.
 - **Interval** — the fixed pitch jump between the note's pitch and the alternating pitch.
@@ -68,15 +68,33 @@ Always applies to every note played with this instrument on the Music tab - rapi
 
 Shapes this sound's volume over time (Attack/Decay/Sustain/Release) instead of playing at a fixed volume until it ends. Applies both to direct playback here and to Music tab instrument use.
 
-- **Attack** — frames to ramp up from silence to full volume.
-- **Decay** — frames to ramp down from full volume to the Sustain level.
-- **Sustain length** — how many frames the Sustain hold itself lasts before Release begins. 0 skips straight from Decay into Release.
+- **Attack** — frames to ramp up from silence to full volume (up to 64).
+- **Decay** — frames to ramp down from full volume to the Sustain level (up to 64).
+- **Sustain length** — how many frames the Sustain hold itself lasts before Release begins (up to 64). 0 skips straight from Decay into Release.
 - **Sustain Volume** — the volume level (percent of full volume) held after Attack/Decay, until Release begins.
-- **Release** — frames to ramp down from the Sustain level to silence, ending exactly when the sound ends.
+- **Release** — frames to ramp down from the Sustain level to silence, ending exactly when the sound ends (up to 64).
+- **Staircase** — plays the envelope in steps instead of gliding. **Step** makes the volume levels multiples of that number (2 gives 2, 4, 6 ...), and **Hold** is how many frames each level lasts. Each stretch plays the level the envelope reaches at its end, so a 64 frame Attack to volume 14 with a Step of 2 held for 8 frames climbs 2, 4, 6 ... 14 with 8 frames on each (the hum of Yars' Revenge). The envelope graph draws the steps.
+- A project can have up to 254 different volume shapes (envelopes and staircases together, across the Sound and Music tabs); two sounds with the same settings share one. The total of the four stages is held to 255 frames.
 - The envelope graph lets you drag the Attack/Decay/Sustain/Release points directly instead of using the dropdowns.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/restore.svg?v=3" width="24" height="34" align="top" alt="restore icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="24" height="34" align="top" alt="redo icon">  
 **Reset envelope to default** / **Undo** (**Ctrl+Z**) / **Redo** (**Ctrl+Y**) — reset the shape, or step back and forward through this sound effect's envelope edit history.
+
+### Frequency sweep
+
+Moves the pitch while the sound plays. Switch **Frequency sweep** on and set where it goes:
+
+- **End frequency** — the frequency (0 to 31) the sweep ends on, shown with its note where the sound type has one. A higher number is a lower pitch.
+- **Step** — how far the frequency moves each time it steps (1 to 8).
+- **Every** — how many frames pass between steps (1, 2, 3, 4, 6 or 8).
+- **Wrap** — the frequencies run from 0 to 31 and then start over. Off: the sweep takes the short way to the end frequency (30 to 20 plays 30, 29 ... 20). On: it takes the long way, past the end of the range (30 to 20 plays 30, 31, 0, 1 ... 20).
+- **Repeat** — when the sweep reaches the end frequency it starts over from the card's frequency. Off: it stays on the end frequency.
+
+A sweep plays when the sound is played from a block and on the Music tab (a note of an instrument with a sweep sweeps from the note's pitch). A sound with a changing pitch can be up to 255 frames long.
+
+### Frequency envelope
+
+Shapes the pitch over time like the volume Envelope shapes the volume. Switch **Frequency envelope** on, set the **Amount** (-31 to 31: how far the frequency moves at the peak; a positive number is a lower pitch) and the same Attack, Decay, Decay End, Sustain length, Release Start and Release as the volume envelope. The graph below it works the same way, with **Reset**, **Undo** and **Redo** (they share the volume envelope's history). The envelope's height is the part of the Amount the pitch has moved. The sweep, the frequency envelope and the arpeggio can all be on at once.
 
 ## DPC+ sounds {#dpc-sound}
 
@@ -87,13 +105,16 @@ With the DPC+ kernel a sound card plays on the DPC+ sound chip instead of the TI
 - **Instrument, sound or percussion** — each card is one of the three kinds. Percussion sounds always go in the Hit row of the piano roll.
 - **Channels** — Ch0 voice 1, 2 and 3 are chip voices (up to three sounds at once, interleaving with music by priority per voice); **Channel 1 (TIA)** keeps the TIA sound types and previews separately. The chip's output is shared out (volume 15 for one voice, 8 + 7 for two, 5 + 5 + 5 for three).
 - **Preview** — plays the sound the way the chip does, at its 4-bit quality and pitches.
+- **Sweep, frequency envelope and arpeggio** — work in semitones here. The sweep goes from the card's **Note** to an **End note** (pick any key of the piano), **Step** semitones at a time every few frames, once or repeating (there is no Wrap). The frequency envelope's **Amount** is a number of semitones, and the arpeggio's interval is too. Each frame's pitch is an entry of the chip's frequency table; a whole number of semitones from a piano key is another piano key, so it costs no extra entries.
 - **Converting** — switching a project between kernels converts its sounds as closely as possible; a DPC+ sound that cannot be made a standard one shows a message. Sound banks remember the kernel they were made for and show it on their cards (a file without that is taken as Standard).
 
 ## Using sounds from your blocks
 
 On the Actions tab, the Sound category has:
 
-- **Play sound effect [name] on [channel]** — plays a preset defined on this tab, on channel 0 or 1.
-- <a id="play-sound-type"></a>**Play sound [type] with frequency [n], volume [n] and duration [n] on [channel]** — plays a one-off sound directly, without needing an entry on this tab at all.
+- **Play sound effect [name] on [channel] [loop]** — plays a preset defined on this tab, on channel 0 or 1. With **loop** ticked the sound starts over every time it ends, until another sound is played on the channel or a **Stop sound** block ends it.
+- <a id="play-sound-type"></a>**Play sound [type] with frequency [n], volume [n] and duration [n] on [channel] [loop]** — plays a one-off sound directly, without needing an entry on this tab at all, and loops the same way.
+- **Stop sound on [channel]** — silences whatever sound is playing on the channel, a loop included. Music on the channel carries on with its next note.
+- **Set max sound volume to [0-15]** — the loudest volume any sound or music note can play at, on every channel, until it is set again (15 is no limit). It follows the game, so sounds can get quieter while something happens.
 
-See the [Actions tab's Sound category](Actions#sound) for every Sound block: playing a named preset on a channel, or playing a one-off sound directly by type/frequency/volume/duration.
+See the [Actions tab's Sound category](Actions#sound) for every Sound block.

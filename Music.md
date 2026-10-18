@@ -116,6 +116,8 @@ The piano roll is where you actually place notes for a pattern - a grid with pit
 - Drag a note's right-edge handle to change its duration.
 - <a id="volume-row"></a>The **Vol** row below the roll shows a volume bar per note - drag it to change that note's volume, as a percentage of the instrument's base volume, for just that note. Notes from other (visible, non-active) tracks show as faint "ghost" bars for reference.
 - Click a step number in the header to move the playhead there - seeks immediately if already playing, otherwise playback starts from there next.
+- <a id="frequency-rows"></a>Under the **Hit** row are **Freq 0** to **Freq 31** rows, one for each frequency of the sound chip (the lowest number is the highest pitch). A note on one plays that frequency with the instrument's sound type, so noise and the other sound types with no in-tune notes can be played at any frequency, and a sound type with in-tune notes can also play frequencies between its notes. The **Hit** row stays: it plays the frequency set for the sound. Percussion sounds only have the Hit row, and the DPC+ chip's channels have no Freq rows (their pitch is a piano key).
+- Everything set on the instrument's Sound tab card plays here: its volume **Envelope** (with the **Staircase** option), **Frequency sweep** (from the note's pitch), **Frequency envelope** and **Arpeggio**. A sweep or envelope that changes the pitch or volume every few frames takes one note event for each stretch of frames with the same pitch and volume. A note placed on top of a sweeping note cuts it short, plays, and the sweep carries on afterwards.
 
 ### Toolbar
 

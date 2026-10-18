@@ -37,7 +37,7 @@ The Playfield tab (called Background in earlier versions) holds **background gra
 
 ## Per-row playfield colors
 
-If the Options tab's "per-row playfield colors" (pfcolors) setting is enabled, each background gets its color strip alongside the pixel grid, one color per row. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. The Eraser tool sets a row's color back to white. Turning this option off doesn't delete any colors already picked, they're kept in case pfcolors is turned back on later. **Clear** resets both the pixels and the row colors back to their defaults.
+If the Options tab's "per-row playfield colors" (pfcolors) setting is enabled, each background gets its color strip alongside the pixel grid, one color per row. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. The Eraser tool sets a row's color back to white. Turning this option off doesn't delete any colors already picked, they're kept in case pfcolors is turned back on later. On DPC+, **Enable per-row background colors** (Options tab) adds a second strip on the right for the color behind the playfield pixels on each row; rows nobody colored are black, so the pixels are easy to see, and the Eraser and **Clear** put those rows back to black. **Clear** resets both the pixels and the row colors back to their defaults.
 
 ## Using backgrounds from your blocks
 

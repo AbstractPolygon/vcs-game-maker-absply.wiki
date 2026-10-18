@@ -280,6 +280,10 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_scroll_with_playfield_get.png?v=1" width="443" alt="Is Player 0 scrolling with playfield?">
 
+**Jump [sprite] jump speed [n] gravity [n] max fall speed [n] multi-jump [checkbox] up to [n] jumps** — A platformer jump with gravity, for Players 0 and 1, Players 2 to 9 on DPC+, Missile 0, Missile 1 and the Ball. Put it inside an **if** block (with **Joystick 0 Fire**, say): each time that runs the sprite jumps, and from then on, every frame, the sprite is pulled down by gravity and stops on top of a lit playfield pixel (and under one above it). A new press is needed for each jump; with multi-jump on it can jump again in the air, up to the number of jumps set (at most 4). The numbers are sockets for number, math or variable blocks: jump speed and max fall speed are 1 to 16 pixels a frame, gravity is 1 to 16 eighths of a pixel a frame. The sprite is put exactly on top of the pixels (never overlapping them), and a sprite standing on a pixel does not move at all, so it does not jitter. Walking off an edge makes the sprite fall and counts as a jump used. Left and right are moved by the other blocks. The code is written in assembly and keeps its numbers, speed and state in five bytes a sprite.
+
+**Is [sprite] jumping / falling / on the ground?** — True while a sprite moved by the Jump block is going up, coming down, or standing on a playfield pixel. Use it in an if block, to change the animation for each, for example.
+
 ## Input
 
 **Joystick 0/1 [Up/Up-Right/Right/Down-Right/Down/Down-Left/Left/Up-Left/Fire/Difficulty A/Difficulty B]** — reads a joystick direction, the fire button, or a difficulty switch. A diagonal is true while both of its directions are pushed. (A diagonal inside a **not** block doesn't build, because batari Basic doesn't accept `!(a && b)`; compare the 8-way direction block below to a number instead.)
@@ -689,11 +693,15 @@ If the direction is a Fire angle and **Bounce** has just turned the object aroun
 
 ## Sound
 
-**Play sound effect [name] on [channel]** — plays a Sound tab preset on channel 0 or 1.
+**Play sound effect [name] on [channel] [loop]** — plays a Sound tab preset on channel 0 or 1. With **loop** ticked (off by default) the sound starts over every time it ends, until another sound is played on the channel or a **Stop sound on** block ends it. The preset's frequency sweep, frequency envelope, arpeggio and volume envelope all play.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_play.png?v=1" width="354" alt="Play sound effect Kick on Ch0">
 
-**Play sound [type] with frequency [n], volume [n] and duration [n] on [channel]** — plays a one-off sound directly, no Sound tab entry needed.
+**Play sound [type] with frequency [n], volume [n] and duration [n] on [channel] [loop]** — plays a one-off sound directly, no Sound tab entry needed. **loop** works as on the block above.
+
+**Stop sound on [channel]** — silences whatever sound is playing on the channel, a loop included. Music on the channel carries on with its next note.
+
+**Set max sound volume to [0-15]** — the loudest volume any sound or music note can play at, on every channel, until it is set again. 15 is no limit; the value can be a variable, so sounds can get quieter while something happens.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/simple_sound_set.png?v=1" width="515" alt="Play sound 0/11 No sound (silent). with frequency 31 , volume 15 and duration 20 on Ch0">
 
