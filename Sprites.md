@@ -20,7 +20,7 @@ The Sprites tab defines a single, shared pool of **animations** — named sequen
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
 **Delete this animation** (or select it and press **Delete**) — asks for confirmation. Only shown when there's more than one animation.
 
-Click the chevron in the top-left corner to collapse an animation down to just its name row. Drag the strip at the top of a card to reorder animations in the list.
+Click the chevron in the top-left corner to collapse an animation down to just its name row. Drag the strip at the top of a card to reorder animations in the list. Putting animations in another order, or deleting one, changes the blocks on the Actions tab that name an animation (set animation to, the animation value block and a plain number given to a Player's Animation or set animation to ID), so they keep the same animation.
 
 ## Frames
 

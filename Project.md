@@ -52,8 +52,10 @@ The **Sound Banks** button in the toolbar shows sounds and sound banks you can d
 <img width="890" height="598" alt="image" src="https://github.com/user-attachments/assets/7bc63087-3f37-4139-bb90-f83e9bdad3d3" />
 
 - The **Search** field above the cards (next to the **Show** dropdown) narrows them down as you type: every word you enter has to appear in a card's name, developer, kernel or sound names.
-- The **play button** on a card previews the sound, or every sound in a bank one after another. Click it again (it becomes a stop button) to stop. With the Sound tab's DIM option on, previews play at the DIM volume.
+- The **play button** on a card previews the sound, or every sound in a bank one after another (a sound with a DPC+ waveform is played the way the DPC+ chip plays it, so every waveform of a bank sounds like itself). Click it again (it becomes a stop button) to stop. With the Sound tab's DIM option on, previews play at the DIM volume.
 - Click a card to open the **Import Sound Bank** popup for the open project: pick which sounds to import and, when some share a name with sounds already in the project, tick **Replace existing** to replace those (leave it off to add them as new sound effects). A single sound has no checkboxes, only Replace existing when its name is already taken.
+
+Sounds and banks that were exported by a newer version of the app than the one you are running are not listed. (Every exported file records the version of the app that made it: sounds, banks, songs, song banks, patterns, title screens and projects.)
 
 The sounds come from the `soundbanks` folder of the [vcs-game-maker-content](https://github.com/AbstractPolygon/vcs-game-maker-content) repository (and the folders inside it): `.vcssnd` files are single sounds, `.vcsbnk` files are banks. Like the examples, they are checked once each time the app starts, stored in your browser, and listed offline from the stored copies. The screen you were on is kept when you refresh the page.
 
@@ -64,5 +66,7 @@ The **Example Projects** button in the toolbar shows a grid of example projects:
 The **Search** field above the cards narrows them down as you type: every word you enter has to appear in a card's name, title, developer, version, kernel or description.
 
 Click an example card to open view details about the example project. **Open example** loads it, **Close** dismisses the popup.
+
+Examples saved by a newer version of the app than the one you are running are not listed.
 
 The examples come from the `examples` folder of the [vcs-game-maker-content](https://github.com/AbstractPolygon/vcs-game-maker-content) repository. Once each time the app starts, it checks that repo (the address is shown while it downloads): new or changed `.vcsgm` files are downloaded and stored in your browser. The list works offline from the stored copies; the first start needs an internet connection.

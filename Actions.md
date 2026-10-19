@@ -248,7 +248,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_seek_arrived.png?v=1" width="425" alt="Player 0 arrived at its seek target">
 
-**Player 0/1 set animation to [name]** — Sets the chosen player's active animation by name, in one step. "restart" on (the default) plays the new animation from its first frame; off carries on from the current position in the animation that was playing. "loop" on (the default) replays it from the start every time it ends; off plays it once and leaves it on its last frame (see "Player animation has finished" to react to that moment).
+**Player 0/1 set animation to [name]** — Sets the chosen player's active animation by name, in one step. "restart" on (the default) plays the new animation from its first frame, or from the frame you pick in **at frame [n]** next to it (1, the default, is the first frame; the animation then plays on from that frame); off carries on from the current position in the animation that was playing. "loop" on (the default) replays it from the start every time it ends; off plays it once and leaves it on its last frame (see "Player animation has finished" to react to that moment).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation.png?v=1" width="593" alt="Player 0 set animation to Paddle true restart true loop">
 
@@ -260,7 +260,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_animation_id_get.png?v=1" width="373" alt="Player 0 current animation ID">
 
-**When Player 0/1 animation has finished** — Runs the connected blocks once, the moment a non-looping animation (see the "loop" checkbox on the Set Animation blocks) reaches its last frame and stops. Never fires for a looping animation (the default), which never actually stops.
+**When Player 0/1 animation has finished** — Runs the connected blocks once, on the single frame the animation ends on: the moment a non-looping animation (see the "loop" checkbox on the Set Animation blocks) reaches its last frame and stops. Never fires for a looping animation (the default), which never actually stops.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_animation_finished.png?v=1" width="426" alt="When Player 0 animation has finished ?">
 
@@ -306,7 +306,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_keypad_id_get.png?v=1" width="316" alt="Key ID pressed on Keypad 0">
 
-**Collided [object] and [object]** — checks whether two objects collided (Player 0/1, Missile 0/1, Ball, Playfield).
+**Collided [object] and [object] [ ] use box** — checks whether two objects collided (Player 0/1, Missile 0/1, Ball, Playfield). With **use box** ticked, a player and the Playfield are tested with the player's whole box (its full width and height, whatever pixels are lit in it) instead of the hardware flag; the answer is as of the end of the last frame. With the DPC+ kernel the dropdowns also list Players 2 to 9. The hardware flag of DPC+ Player 1 stands for all the virtual sprites (Players 1 to 9) at once, so a project that uses any of Players 2 to 9 compares Player 1 (and Players 2 to 9) by their boxes: for the Playfield with the box test, for another player or a missile or the ball with the boxes (and the hardware flag of the missile or the ball), again as of the end of the last frame.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_get.png?v=1" width="400" alt="Collided Player 0 and Player 0">
 
@@ -360,7 +360,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/nibble_set.png?v=2" width="437" alt="set first 4 bits of player0size to 0">
 
-**[built-in variable]** — reads a built-in batari Basic variable directly: player0size, player1size, player0frame, player1frame, framecounter, CTRLPF, NUSIZ0, NUSIZ1, SWCHA, or SWCHB.
+**[built-in variable]** — reads a built-in batari Basic variable directly: player0size, player1size, player0frame, player1frame, framecounter, CTRLPF, NUSIZ0, NUSIZ1, SWCHA, or SWCHB. The list also has the variables the blocks of the open project make, such as the Jump block's state, speed and fraction for a player (platState, platSpeed, platFrac), a Seek block's target and speed, and the timer of Clear text after.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/system_variable_get.png?v=2" width="184" alt="player0size">
 
@@ -506,7 +506,7 @@ If the direction is a Fire angle and **Bounce** has just turned the object aroun
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_colors.png?v=2" width="950" alt="Playfield scroll colors ↑ Up false stop at top/bottom edge true playfield colors true background colors">
 
-**Playfield offset [alternate rows left and right / all left / all right / all up / all down] [whole playfield]** — moves the pixels of the playfield by one pixel in the chosen direction each time it runs, wrapping round, so the holes in a wall drift along (the shield in Yars' Revenge). A pixel that leaves the end of a row carries on at the start of the next row, and one that leaves the last row comes back on the first; all up and all down wrap the top and the bottom. Alternate rows left and right moves one row left, the next right and so on, so the pixels run along the rows like a belt. Untick **whole playfield** to move just an area: **from X [0/8/16/24] Y [row]** to **X [7/15/23/31] Y [row]** (the edges are whole bytes of the playfield, so the width is a multiple of eight pixels, and the rows are counted from 0 like Playfield get pixel). Run it every few frames for a slower drift. Only pixels move; per-row colors stay where they are. It needs no variables and works with the standard kernel (with or without Superchip RAM) and DPC+.
+**Playfield offset [alternate rows left and right / alternate rows right and left / all left / all right / all up / all down] [whole playfield]** — moves the pixels of the playfield by one pixel in the chosen direction each time it runs, wrapping round, so the holes in a wall drift along (the shield in Yars' Revenge). A pixel that leaves the end of a row carries on at the start of the next row, and one that leaves the last row comes back on the first; all up and all down wrap the top and the bottom. Alternate rows left and right moves one row left, the next right and so on, so the pixels run along the rows like a belt; alternate rows right and left starts the other way round (the first row goes right, the next left). Untick **whole playfield** to move just an area: **from X [column] Y [row]** to **X [column] Y [row]** (the columns are any of the playfield's columns 0 to 31 and the rows are counted from 0 like Playfield get pixel; the four numbers can be variables or any math block, and a pixel that leaves one edge of the area goes in at the other edge of the next row). Run it every few frames for a slower drift. Only pixels move; per-row colors stay where they are. It works with the standard kernel (with or without Superchip RAM) and DPC+. With DPC+ the coprocessor does the work, for any area and any direction: a 2 row alternate offset every 4 frames costs about 4 scanlines of the frame instead of 16.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_offset.png?v=2" width="660" alt="Playfield offset alternate rows left and right true whole playfield">
 
@@ -644,6 +644,8 @@ If the direction is a Fire angle and **Bounce** has just turned the object aroun
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_row.png?v=1" width="276" alt="Show text row 1 ID 1">
 
 **Clear text** — clears the currently displayed message.
+
+**Clear text after [n] frames** — put it after any block that shows text (by name, by ID, scrolling, several lines, one row, typed text): the message is cleared once n frames (1 to 255; 60 is about a second) have passed. It clears whatever text is shown then, so run it again after showing another message to give that one its time.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_clear.png?v=1" width="149" alt="Clear text">
 

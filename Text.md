@@ -38,6 +38,7 @@ On the Actions tab, the Text category has:
 - **Show text [text]** — displays free-typed text directly, without needing a text card entry.
 - **Show text row [1/2] [name/ID/text]** — same as the three blocks above, but writes to just one row (1 or 2) instead; the other row is always left blank, since both rows are shown together. Only the message's first line is ever used (no word-wrap or scrolling) - use the plain "Show text" blocks instead for a message that needs more than one row.
 - **Clear text** — clears whatever message is currently shown.
+- **Clear text after [n] frames** — put it after a block that shows text: the message is cleared when n frames (1 to 255; 60 is about a second) have passed.
 
 Any of these automatically scrolls back and forth if the message is longer than this tab's max display width.
 
