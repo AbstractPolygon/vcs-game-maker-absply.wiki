@@ -17,7 +17,7 @@ Every keyboard shortcut in the app, tab by tab. On a Mac, use **Cmd** where a ta
 
 ## Undo, redo and delete
 
-These work on every tab that has editable cards, graphics or tables (Title, Sprites, Background, Sound, Music, Text, Data and Score).
+These work on every tab that has editable cards, graphics or tables (Title, Sprites, Background, Sound, Music, Text, Data and Score). How many steps back Undo goes is the [Undo steps](Options#undo-steps) option (default 99).
 
 | Hotkey | What it does |
 |---|---|

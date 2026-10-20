@@ -37,7 +37,7 @@ Click the **+** button in the bottom-right corner to add a new sound. Each card 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/piano.svg?v=3" width="24" height="34" align="top" alt="piano icon">  
 <a id="instrument-tag"></a>**Instrument tag** (piano icon) — purely a tag for this tab's Show filter above; doesn't gate or change anything else.
 
-- **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
+- **ID** (the badge in the card's top-left) — the sound's number: its position in the list (1 = first). Dragging a card to another place, deleting one or copying one numbers the sounds again, and everything that uses a sound follows it: the Sound blocks, the instrument of Music tab tracks, a number typed into "When a note is played by instrument ID", and Data table cells set to the Sound format; what names a deleted one is set to nothing. A number held in a variable or worked out by a calculation can't be followed, so check blocks that use one.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg?v=3" width="24" height="34" align="top" alt="play icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg?v=3" width="24" height="34" align="top" alt="stop icon">  
 <a id="sound-preview"></a>**Play** (**Space**) / **Stop** — preview this sound effect directly in the browser. Space re-triggers the preview from the start even if it's already playing. Requires a sound card to be selected first. The **Loop** button before Stop (the same icon as on the Music tab) makes the preview play again each time it ends, until you press Stop.

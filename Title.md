@@ -17,7 +17,7 @@ The Title tab holds one or more **title screen pages** — full-screen bitmap gr
 Click **Add a new title screen page** at the bottom to add a page. Each page has:
 
 - **Page name** — shown in the "Draw title screen" block's dropdown.
-- **ID** — a permanent number, separate from the name or list position.
+- **ID** — the page's number: its position in the list (1 = first). Dragging a page to another place, deleting one or copying one numbers the pages again, and everything that names a page follows it: the Title screen blocks, the graphic references that name the page, and Data table cells set to the Title screen format. The graphics in a page are numbered the same way within it, so the blocks that name a graphic follow it too; what names a deleted one is set to nothing. A number held in a variable or worked out by a calculation can't be followed, so check blocks that use one.
 - **Background color** — the page's background/playfield color, set via the swatch next to its name.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-duplicate.svg?v=3" width="24" height="34" align="top" alt="content duplicate icon">  

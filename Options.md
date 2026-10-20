@@ -61,6 +61,8 @@ Setting the kernel to **DPC+** (an ARM coprocessor cartridge, run in the 6502.ts
 
 These are standing preferences for the app itself — unlike everything above, they are **not** part of your project file, so they don't change when you switch projects, and they don't get affected by "Reset to Defaults" the same way (some are, see below).
 
+<a id="undo-steps"></a>**Undo steps** — How many steps back Undo can go, across all tabs. From 1 to 999, default 99. Each Undo takes one off the count of steps that can still be undone, and each Redo adds one back.
+
 <a id="load-last-project"></a>**Load last open project on startup** — When off, the app always starts from an empty project instead of restoring whatever you had open last.
 
 **Show Tips at startup** — On by default. Each time the app starts, a tip about using it pops up, with a link to the wiki page and entry it is about (the 100 tips are listed in the app's `src/data/tips.json`). The arrows at the bottom of the popup step through the other tips, and the **Don't show again** checkbox turns this switch off, then shows a notice with a link that takes you back here to turn it on again.

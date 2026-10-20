@@ -15,7 +15,7 @@ Sits at the left end of the row. What is in it depends on the tab, but every tab
 ## History
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="24" height="34" align="top" alt="redo icon">  
-**Undo** (**Ctrl+Z**) / **Redo** (**Ctrl+Y**) — step backward/forward through this graphic's edit history.
+**Undo** (**Ctrl+Z**) / **Redo** (**Ctrl+Y**) — step backward/forward through this graphic's edit history: every drawing tool, Clear (the reset of the row colors comes back as a separate step), pastes, Set height, importing an image, the row color strip and, on the Title tab, the colors and picture background boxes of a graphic. The picture is saved to the project as soon as you undo or redo. How many steps back it remembers is the [Undo steps](Options#undo-steps) option (default 99).
 
 ## Drawing tools
 
