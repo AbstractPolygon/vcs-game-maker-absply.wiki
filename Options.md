@@ -65,11 +65,13 @@ These are standing preferences for the app itself — unlike everything above, t
 
 <a id="load-last-project"></a>**Load last open project on startup** — When off, the app always starts from an empty project instead of restoring whatever you had open last.
 
+<a id="notify-new-versions"></a>**Notify me of new versions** — On by default, and only in the desktop app (the web version is always the newest). When the app starts it looks at the releases page, and when a newer version is out it shows a popup with that version's release notes and a link that downloads the file made for your system (Windows, macOS or Linux, Intel/AMD or ARM). **Skip this version** keeps it from asking about that version again. Turn the switch off to stop the check.
+
 **Show Tips at startup** — On by default. Each time the app starts, a tip about using it pops up, with a link to the wiki page and entry it is about (the 100 tips are listed in the app's `src/data/tips.json`). The arrows at the bottom of the popup step through the other tips, and the **Don't show again** checkbox turns this switch off, then shows a notice with a link that takes you back here to turn it on again.
 
 **Mute Blockly sounds** — Silences the click/delete/disconnect sounds you hear while editing blocks on the Actions tab. This doesn't affect your actual game's audio — see "Mute in-game audio" above for that.
 
-**Show detailed comments in generated code** — Adds a short explanatory comment next to each reserved variable and data table on the Generated tab, describing what it's for.
+**Show detailed comments in generated code** — Off by default. Adds a short explanatory comment next to each reserved variable and data table on the Generated tab, describing what it's for.
 
 <a id="dark-mode"></a>**Dark Mode** — Dark theme. Combines with Subdued Palette below. Pixel editors, color swatches and the emulator screen always keep their true colors. The block search field in the Actions toolbox types in a light gray.
 

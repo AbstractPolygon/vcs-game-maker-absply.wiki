@@ -104,11 +104,16 @@ When the frames of an animated graphic have different picture backgrounds, the b
 
 A "Player sprites" card draws up to 2 hardware sprites - pick **Player 0 animation** and/or **Player 1 animation** from a dropdown of your Sprite animations.
 
-Each also has:
+The card has two settings for both players, at the top:
 
-- **Fallback color** — used only when the chosen animation doesn't have per-row sprite colors turned on (Options tab).
 - **Window height** — how tall the card's draw region is, in scanlines (independent of either sprite's height).
 - **Scanlines per pixel row** — 1 (sharper, half-height pixels) or 2 (roughly square pixels).
+
+Each player also has:
+
+- **Start X** and **Start Y** — where the sprite starts when the title screen starts. Start Y counts down from the top of the card's window: 0 is its top line and the window height is its bottom. Leave a field empty to keep the position the sprite has (the blocks in Title screen start decide). These are set after the blocks of Title screen start, and a **Player 0/1 set X/Y** block in Title screen update can move the sprite from then on.
+- **Width** — 1x, 2x or 4x (the TIA can only stretch a sprite to these).
+- **Fallback color** — used only when the chosen animation doesn't have per-row sprite colors turned on (Options tab).
 
 An animation with more than one frame plays by itself, using each frame's duration. An animation with one frame stays where it is. Position each sprite with the ordinary **Player 0/1 set X/Y** blocks (Actions tab) - it's the same hardware sprite, just drawn by the title screen kernel instead of the normal game kernel while a title screen is showing. Jump to a frame, and choose whether it then loops or plays once, with **Set title screen player sprite frame to** (see below).
 
