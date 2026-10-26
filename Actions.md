@@ -312,6 +312,8 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_get.png?v=1" width="400" alt="Collided Player 0 and Player 0">
 
+<a id="sprite-overlap"></a>**Sprite [object] and [object] overlap [starts / stops]** — true for exactly one frame: the frame in which the two sprites begin to overlap (**starts**), or stop overlapping (**stops**). Use it in an if block to react to the moment of contact or of leaving, once, instead of on every frame the sprites touch. Pick the two sprites in the dropdowns (Player 0/1, Missile 0/1, Ball; with the DPC+ kernel also Players 2 to 9). The sprites overlap when their boxes touch: a player's box is its whole width and height, including the right half of a 16 pixel wide player and the copies of a player with copies. The answer is as of the end of the last frame. Use one block for each pair of sprites; each block takes two bits of memory, which are shared with other blocks of its kind. It is in the Input group of the block list, next to Collided.
+
 <a id="undo-last-move"></a>**Undo last move for [Player 0/1] if it collided with Playfield, going back [1 frame / 2 frames]** — reverts the player's position if it collided with the playfield last frame. Going back 2 frames puts the player where it was two frames ago instead of one (it takes two more variables). Place before whatever moves the player.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_check_position.png?v=2" width="805" alt="Undo last move for Player 0 if it collided with Playfield, going back 1 frame">
