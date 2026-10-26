@@ -473,7 +473,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_get_resolution.png?v=2" width="272" alt="Playfield height (rows)">
 
-**Convert playfield [X/Y] [n] to [single-wide sprite/double/quad-wide sprite]** — converts a playfield column/row to the matching sprite coordinate. With DPC+ and groups of columns that have different rows (Playfield tab), the optional **column** socket says which group's rows a Y conversion uses.
+**Convert playfield [X/Y] [n] to [single-wide sprite/double/quad-wide sprite]** — converts a playfield column/row to the matching sprite coordinate. With DPC+ and playfield columns that have different rows (Playfield tab), the optional **column** socket (an X from 0 to 31) says which playfield column's rows a Y conversion uses.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_pixel_to_sprite.png?v=2" width="513" alt="Convert playfield X 0 to single-wide sprite">
 
