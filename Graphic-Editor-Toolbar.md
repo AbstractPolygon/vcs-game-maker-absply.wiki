@@ -12,6 +12,8 @@ Sits at the left end of the row. What is in it depends on the tab, but every tab
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/grid.svg?v=3" width="24" height="34" align="top" alt="grid icon">  
 **Grid toggle** (**'**) — shows/hides the pixel grid overlay.
 
+**Columns toggle** (at the right end of the toolbar on the Sprites, Playfield and Title tabs) — puts the cards of the tab in one column, or in several columns side by side when the window is wide enough. The choice is kept between visits.
+
 ## History
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="24" height="34" align="top" alt="redo icon">  
