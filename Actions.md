@@ -729,17 +729,19 @@ The [AtariVox](https://store.atariage.com/products/atarivox-speech-synthesizer) 
 
 A phrase goes out to the chip one byte a frame while the game runs on; the block returns at once. Each saying block has a choice: **now** stops what is being sent and says the new phrase at once, **after the current phrase** waits for the phrase being sent and the one waiting (a queue of two; a third is dropped). The speech blocks of a project together can have at most 254 different phrases.
 
-**AtariVox say text [message]** — speaks a message of the [Text](Text) tab. The text is turned into speech sounds when the project is built, by rules for English (numbers are spoken as words, a comma is a short pause and a full stop a longer one). Most plain words are understood, but not all of them. The play button on the block speaks the message in the editor. The [Text](Text#speech) tab can fix how a message or a word is spoken.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_text.png?v=2" width="454" alt="AtariVox say text Example message now">
 
-**AtariVox say text card ID [number]** — speaks the Text card whose ID is the number (a number typed in the block, a variable or a calculation), so the program chooses which message while it runs. Every card of the project goes in the ROM as speech, so it takes more room than "say text". An ID no card has says nothing. The play button speaks the card when the ID is typed in the block.
+**AtariVox say text [message]** — speaks a message of the [Text](Text) tab. The text is turned into speech sounds when the project is built, by rules for English (numbers are spoken as words, a comma is a short pause and a full stop a longer one). Most plain words are understood, but not all of them. The play button on the block speaks the message in the editor. The [Text](Text#speech) tab can fix how a message or a word is spoken.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_card.png?v=2" width="400" alt="AtariVox say text card ID 1 now">
 
-**AtariVox say number [value]** — speaks a number from 0 to 255 as words (a value or variable: the lives left, a level). The words for 0 to 99 and for 100 and 200 take about a kilobyte of ROM, once, however many of these blocks there are.
+**AtariVox say text card ID [number]** — speaks the Text card whose ID is the number (a number typed in the block, a variable or a calculation), so the program chooses which message while it runs. Every card of the project goes in the ROM as speech, so it takes more room than "say text". An ID no card has says nothing. The play button speaks the card when the ID is typed in the block.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_number.png?v=2" width="330" alt="AtariVox say number 10 now">
+
+**AtariVox say number [value]** — speaks a number from 0 to 255 as words (a value or variable: the lives left, a level). The words for 0 to 99 and for 100 and 200 take about a kilobyte of ROM, once, however many of these blocks there are.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say.png?v=2" width="454" alt="AtariVox say phonemes HE EH LE OWWW now">
 
 **AtariVox say phonemes [words]** — speaks a phrase typed as SpeakJet words separated by spaces, for a phrase that has to be exactly right. The words are:
 
@@ -754,31 +756,29 @@ A phrase goes out to the chip one byte a frame while the game runs on; the block
 
 The sounds are listed in the SpeakJet manual.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say.png?v=2" width="454" alt="AtariVox say phonemes HE EH LE OWWW now">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_voice.png?v=2" width="367" alt="AtariVox set volume (0-127) to 90">
 
 **AtariVox set [volume / speed / pitch / bend] to [number]** — changes the voice for the phrases after it: volume 0 to 127, speed 0 to 127, pitch 0 to 255, bend 0 to 15. It goes in the queue like a phrase, so it comes in its place between phrases.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_voice.png?v=2" width="367" alt="AtariVox set volume (0-127) to 90">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_stop.png?v=2" width="302" alt="AtariVox stop sending speech">
 
 **AtariVox stop sending speech** — stops sending the rest of the phrase. What the chip has already been sent is still spoken.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_stop.png?v=2" width="302" alt="AtariVox stop sending speech">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_busy.png?v=2" width="389" alt="AtariVox is still being sent a phrase">
 
 **AtariVox is still being sent a phrase** — true while the bytes of a phrase are still going to the chip (it may go on speaking a little after that).
-
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_busy.png?v=2" width="389" alt="AtariVox is still being sent a phrase">
 
 #### AtariVox memory
 
 An AtariVox also holds a 32 KB memory chip (the same one as a SaveKey), for a high score or a setting kept between plays. A project with one of these blocks has the AtariVox plugged in for the preview.
 
-**AtariVox memory: save [value] in slot [number]** — keeps a byte (0 to 255) in a slot from 0 to 255. It waits for the chip to finish writing (a few milliseconds), so save at a quiet moment, not every frame.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/avox_memory_save.png?v=2" width="402" alt="AtariVox memory: save 0 in slot 0">
 
-**AtariVox memory: load slot [number] into [variable]** — reads the byte of a slot into a variable. A memory that does not answer (no AtariVox plugged in) leaves the variable as it was. A slot never saved holds 255.
+**AtariVox memory: save [value] in slot [number]** — keeps a byte (0 to 255) in a slot from 0 to 255. It waits for the chip to finish writing (a few milliseconds), so save at a quiet moment, not every frame.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/avox_memory_load.png?v=2" width="437" alt="AtariVox memory: load slot 0 into item">
+
+**AtariVox memory: load slot [number] into [variable]** — reads the byte of a slot into a variable. A memory that does not answer (no AtariVox plugged in) leaves the variable as it was. A slot never saved holds 255.
 
 In the editor's emulators the memory lasts until the page is closed; a real AtariVox keeps it.
 
