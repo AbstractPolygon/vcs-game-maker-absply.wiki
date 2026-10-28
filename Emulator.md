@@ -36,7 +36,7 @@ The **keyboard mapping icon** opens the keyboard mapping dialog, where you can r
 The **gear icon** (right of the keyboard mapping icon) opens **Emulator Settings**, kept as an app setting (not in the project file):
 
 - **Emulator** — 6502.ts or gopher2600. Both play Keypad Controllers on either port: with a keypad plugged into a port (switched automatically when your project uses Keypad blocks), the keys bound to its digits are the keypad's buttons.
-- **AtariVox (speech) in the Player 2 port** — for ROMs that speak through an AtariVox. Turning it on runs the gopher2600 emulator, which emulates the SpeakJet speech chip, and the speech plays beside the console's sound. The Player 2 joystick is replaced while it is on. A project that uses the [AtariVox speech blocks](Actions#atarivox-speech) gets this switched on for you while its ROM is loaded.
+- **AtariVox (speech) in the Player 2 port** — for ROMs that speak through an AtariVox. Both emulators emulate the SpeakJet speech chip, and the speech plays beside the console's sound. The Player 2 joystick is replaced while it is on. A project that uses the [AtariVox speech blocks](Actions#atarivox-speech) gets this switched on for you while its ROM is loaded.
 - **TV signal** — Off (raw pixels), Composite or S-Video.
 - **Phosphor glow**, **Scanlines** and **Gamma** — sliders for the lingering of bright pixels, the dark gaps between scanlines and the brightness curve. The effects cost nothing while they are all off.
 - **Scaling** — Sharp pixels, Smooth, or Quasi-integer (sharp, even pixels).

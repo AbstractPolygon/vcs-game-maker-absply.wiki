@@ -725,7 +725,7 @@ Use them where a stage or a menu starts: in an event such as "Gameplay start", o
 
 ### AtariVox speech
 
-The AtariVox is a speech chip (the SpeakJet) in the Player 2 controller port. These blocks make a game talk through it. The preview plays the speech by running the gopher2600 emulator, which emulates the chip: it is switched on for you while the loaded ROM has a speech block (or turn on **AtariVox** in the [Emulator settings](Emulator#emulator-settings) yourself). 6502.ts has no AtariVox, so it stays silent there. The Player 2 joystick can not be used with an AtariVox in the port.
+The AtariVox is a speech chip (the SpeakJet) in the Player 2 controller port. These blocks make a game talk through it. The preview speaks in both emulators (the speech chip is emulated in each): the AtariVox is plugged in for you while the loaded ROM has a speech block, or turn on **AtariVox** in the [Emulator settings](Emulator#emulator-settings) yourself for a ROM made some other way. The Player 2 joystick can not be used with an AtariVox in the port.
 
 A phrase goes out to the chip one byte a frame while the game runs on; the block returns at once. Saying a new phrase starts it over. All the speech of a project together takes at most 254 bytes of ROM.
 
