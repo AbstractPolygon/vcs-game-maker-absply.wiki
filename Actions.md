@@ -9,73 +9,73 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 
 ## Logic
 
-**if / if-else** — standard conditional branching.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/controls_if.png?v=1" width="85" alt="if ? do ?">
 
-**[compare]** — compares two numbers (`=`, `≠`, `<`, `≤`, `>`, `≥`).
+**if / if-else** — standard conditional branching.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/logic_compare.png?v=1" width="156" alt="0 = 0">
 
-**and / or** — combines two true/false values.
+**[compare]** — compares two numbers (`=`, `≠`, `<`, `≤`, `>`, `≥`).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/logic_operation.png?v=1" width="260" alt="true and true">
 
-**not** — inverts a true/false value.
+**and / or** — combines two true/false values.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/logic_negate.png?v=1" width="75" alt="not ?">
 
-**true** / **false** — literal boolean values.
+**not** — inverts a true/false value.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/logic_boolean.png?v=1" width="93" alt="true">
 
-## Loops
+**true** / **false** — literal boolean values.
 
-**repeat [n] times** — runs the connected blocks a fixed number of times.
+## Loops
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/controls_repeat_ext.png?v=1" width="193" alt="repeat 10 times do ?">
 
-**repeat while / repeat until** — runs the connected blocks while (or until) a condition holds.
+**repeat [n] times** — runs the connected blocks a fixed number of times.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/controls_whileUntil.png?v=1" width="164" alt="repeat while ? do ?">
 
-<a id="wait-frames"></a>**wait [n] frames** — pauses for the given number of video frames (about 60 per second) before continuing.
+**repeat while / repeat until** — runs the connected blocks while (or until) a condition holds.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/wait_frames.png?v=1" width="184" alt="wait 30 frames">
 
-## Math
+<a id="wait-frames"></a>**wait [n] frames** — pauses for the given number of video frames (about 60 per second) before continuing.
 
-**[number]** — a literal number. Accepts decimal, hex (`$1F` or `0x1F`), or binary (`%1010` or `0b1010`).
+## Math
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/math_number.png?v=1" width="67" alt="123">
 
-**[a] [+ − × ÷ ^ & | ⊕ %] [b]** — arithmetic and bitwise operators: add, subtract, multiply, divide, power, AND, OR, XOR, modulo. Both slots start as number fields set to 0.
+**[number]** — a literal number. Accepts decimal, hex (`$1F` or `0x1F`), or binary (`%1010` or `0b1010`).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/math_arithmetic.png?v=1" width="156" alt="0 + 0">
 
-**Set [variable] to Absolute value of [n]** — sets a variable to the always-positive value of a number.
+**[a] [+ − × ÷ ^ & | ⊕ %] [b]** — arithmetic and bitwise operators: add, subtract, multiply, divide, power, AND, OR, XOR, modulo. Both slots start as number fields set to 0.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/math_abs_set.png?v=1" width="288" alt="Set i to Absolute value of ?">
+
+**Set [variable] to Absolute value of [n]** — sets a variable to the always-positive value of a number.
 
 ## Variables
 
 Standard Blockly variable blocks (get/set/change) for your named variables, created via the "Create variable" button in this category. Variable count is limited by available RAM - see the Options tab.
 
-With the DPC+ kernel, the Math category also has **Push [variable]**, **Pull [variable]** and **Stack position [n]** blocks for its 256-byte variable stack.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/variables_push.png?v=1" width="263" alt="push item onto the stack">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/variables_pull.png?v=1" width="263" alt="pull item from the stack">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/variables_stack_position.png?v=1" width="289" alt="set the stack position to 255">
+
+With the DPC+ kernel, the Math category also has **Push [variable]**, **Pull [variable]** and **Stack position [n]** blocks for its 256-byte variable stack.
 
 ## Sprites
 
 Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by" block for their properties. Player 0/1 and Missile 0/1 are single combined block types with a dropdown to pick which one, recoloring to match (red for 0, blue for 1). The Ball keeps its own block type.
 
-**Player 0/1 [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes that property. The getter block also reads **Visibility** (true while the player is shown), which you can compare with false in a logic block.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_get.png?v=1" width="232" alt="Player 0 ↔ X">
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set.png?v=1" width="323" alt="Player 0 set ↔ X to 1 true loop"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_change.png?v=1" width="350" alt="Player 0 change ↔ X by 1 true loop">
+
+**Player 0/1 [X / Y / Color / Animation / Horizontal flip]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes that property. The getter block also reads **Visibility** (true while the player is shown), which you can compare with false in a logic block.
 
 **Player 0/1 Height** — current frame's pixel height. Read-only.
 
@@ -87,8 +87,6 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 **Players 2 to 9 (DPC+ only)** — with the DPC+ kernel the Player dropdown also lists Players 2 to 9, which have X, Y, Height, Width/quantity, Horizontal flip, Frame, Animation, Visibility and Color, play animations, and can be used in Fire, Seek, Inertia, Bounce, Collided and Undo last move. A Player 2 to 9 starts on screen at a spot spread across the screen and has a fixed starting color; its color can only be set to a fixed color. Collision with Players 2 to 9 compares bounding boxes after the hardware says a virtual sprite was touched, so it is approximate; against the playfield it reports whether any of the virtual sprites touched it.
 
-**Missile 0/1 / Ball [X / Y / Height]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes that property. With the DPC+ kernel the Missile 0/1 blocks also have a **Color** option (read and set), because each missile has a separate color register there; on the standard kernel a missile is always drawn in its player's color. A Height of 0 hides a DPC+ missile, and a Height of 1 draws it on every other line.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_missile_get.png?v=1" width="241" alt="Missile 0 ↔ X">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_missile_set.png?v=1" width="324" alt="Missile 0 set ↔ X to 1">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_missile_change.png?v=1" width="350" alt="Missile 0 change ↔ X by 1">  
@@ -96,63 +94,65 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_ball_set.png?v=1" width="261" alt="Ball set ↔ X to 1">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_ball_change.png?v=1" width="287" alt="Ball change ↔ X by 1">
 
+**Missile 0/1 / Ball [X / Y / Height]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes that property. With the DPC+ kernel the Missile 0/1 blocks also have a **Color** option (read and set), because each missile has a separate color register there; on the standard kernel a missile is always drawn in its player's color. A Height of 0 hides a DPC+ missile, and a Height of 1 draws it on every other line.
+
 **Missile 0/1 set Width to [n]** — sets width (1/2/4/8 px) from a plugged-in value.
 
 **Ball set Width to [n]** — sets the ball's width.
 
 **Player 0/1-only blocks:**
 
-**Animation [name]** — looks up an animation by name for "...Animation set to." It takes the color of the player block it is plugged into.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_animation_select.png?v=1" width="257" alt="animation Paddle">
 
-**Player 0/1 animation [Play/Pause]** — pauses or resumes animation playback.
+**Animation [name]** — looks up an animation by name for "...Animation set to." It takes the color of the player block it is plugged into.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_animation_playback.png?v=1" width="359" alt="Player 0 animation ▶ Play">
 
-**Player 0/1 set width/quantity to [option]** — sets NUSIZ: 1/2/3 copies, double, or quad size.
+**Player 0/1 animation [Play/Pause]** — pauses or resumes animation playback.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_size.png?v=1" width="627" alt="Player 0 set width/quantity to 1 copy of player and missile.">
 
-**Player 0/1 display ROM noise, offset [n] height [n] rows** — shows raw ROM bytes as the graphic (Yars' Revenge "neutral zone" effect).
+**Player 0/1 set width/quantity to [option]** — sets NUSIZ: 1/2/3 copies, double, or quad size.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_rom_noise.png?v=1" width="606" alt="Player 0 display ROM noise, offset 0 height 8 rows">
 
-**Player 0/1 stop ROM noise** — undoes ROM noise.
+**Player 0/1 display ROM noise, offset [n] height [n] rows** — shows raw ROM bytes as the graphic (Yars' Revenge "neutral zone" effect).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_rom_noise_stop.png?v=1" width="312" alt="Player 0 stop ROM noise">
 
-**Player 0/1 rainbow colors, offset [n]** — gives the player a different color per row.
+**Player 0/1 stop ROM noise** — undoes ROM noise.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_rainbow_colors.png?v=1" width="398" alt="Player 1 rainbow colors, offset 0">
 
-**Player 0/1 stop rainbow colors** — stops rainbow colors.
+**Player 0/1 rainbow colors, offset [n]** — gives the player a different color per row.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_rainbow_colors_stop.png?v=1" width="327" alt="Player 1 stop rainbow colors">
 
-**Fade Player 0/1 color to [color] over [n] frames** — fades the player's live color to a target. With the DPC+ kernel the player's missile fades along with it.
+**Player 0/1 stop rainbow colors** — stops rainbow colors.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_fade_to.png?v=1" width="659" alt="Fade Player 0 color to ( Color ) over 30 frames">
 
-**When Player 0/1 color has finished fading** — runs once when a fade completes.
+**Fade Player 0/1 color to [color] over [n] frames** — fades the player's live color to a target. With the DPC+ kernel the player's missile fades along with it.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_fade_finished.png?v=1" width="483" alt="When Player 0 color has finished fading ?">
 
-**Is Player 0/1 color fade active?** — true while a fade is in progress.
+**When Player 0/1 color has finished fading** — runs once when a fade completes.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_fade_active.png?v=1" width="412" alt="Is Player 0 color fade active?">
 
-**Missile-only:**
+**Is Player 0/1 color fade active?** — true while a fade is in progress.
 
-**Missile 0/1 set width to [1/2/4/8] pixels** — sets width from a fixed dropdown.
+**Missile-only:**
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_missile_size.png?v=1" width="373" alt="Missile 0 set width to 1 pixels">
 
+**Missile 0/1 set width to [1/2/4/8] pixels** — sets width from a fixed dropdown.
+
 **Missile 0/1 and Ball:**
 
-<a id="fire-block"></a>**Fire [Missile 0 / Missile 1 / Ball] from X [x] Y [y] at angle [angle] default [dir] speed [n]** — launches the object and moves it automatically until off-screen. One block covers all three objects through its dropdown (the block turns orange for the Ball).
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_missile_fire.png?v=1" width="1372" alt="Fire Missile 0 from X 0 Y 0 at angle 0 default Up speed 1 false throttle movement false 16 directions false check playfield while moving">
+
+<a id="fire-block"></a>**Fire [Missile 0 / Missile 1 / Ball] from X [x] Y [y] at angle [angle] default [dir] speed [n]** — launches the object and moves it automatically until off-screen. One block covers all three objects through its dropdown (the block turns orange for the Ball).
 
 **Speed** is a number input, in pixels per frame from 0 to 7: plug in a number block, a variable or any expression. 0 stands still, and anything above 7 is held at 7. A new block comes with a 1 already plugged in. **Throttle movement** (with "every X frames") paces the movement to that rate.
 
@@ -198,41 +198,41 @@ The **angle** runs clockwise from Up. Plug in a number, a variable, or a "Joysti
 
 <a id="fire-check-playfield"></a>**Check playfield while moving** (checkbox on the Fire block): a fast missile can jump over a thin playfield pixel between one frame and the next and never touch it, so no collision is detected. With the box ticked the object moves one pixel at a time, checks the playfield after each pixel, and stops on the first lit pixel it reaches. It then overlaps that pixel, so your usual **Collided [object] and Playfield** check fires as normal. It costs a little extra time every frame while the object is moving, so leave it off for slow shots.
 
-**Fire angle of [Missile 0 / Missile 1 / Ball]** — the direction an object that a Fire block launched is traveling in (the same numbers as the Fire block's angle). It changes when **Bounce** turns the object around.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_fire_angle_get.png?v=1" width="290" alt="Fire angle of Missile 0">
 
-**Stop fired [object]** — stops a missile or ball that a Fire block launched, leaving it exactly where it is. Its height and visibility aren't touched (use **Missile set Height** to hide it), and a later Fire block launches it again. Does nothing to a player, or to an object no Fire block ever launched.
+**Fire angle of [Missile 0 / Missile 1 / Ball]** — the direction an object that a Fire block launched is traveling in (the same numbers as the Fire block's angle). It changes when **Bounce** turns the object around.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_fire_stop.png?v=1" width="276" alt="⏹ Stop fired Player 0">
 
-**Fired [object] has gone off screen** — true once an object a Fire block launched has left the screen and stopped there (it is then hidden in the top left corner, so it never shows up on the other side), and it stays true until a Fire block launches it again. It is not true when Stop fired or a collision stopped the object. Use it as the condition of an If block. With DPC+ the bottom edge is line 212.
+**Stop fired [object]** — stops a missile or ball that a Fire block launched, leaving it exactly where it is. Its height and visibility aren't touched (use **Missile set Height** to hide it), and a later Fire block launches it again. Does nothing to a player, or to an object no Fire block ever launched.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_fire_offscreen.png?v=2" width="417" alt="Fired Player 0 has gone off screen">
 
-**Set fired [Missile 0 / Missile 1 / Ball] speed to [n]** — changes the speed, in pixels per frame, of an object a Fire block launched, while it is moving. The Fire block sets the speed it starts at; this changes it afterward, from the next frame, and the direction stays the same. The speed is held to 0-7. 0 holds the object still without cancelling the Fire, so setting the speed back above 0 moves it again (use **Stop fired** to cancel it). Does nothing to an object no Fire block launched. An object whose Fire blocks all use the same plain number for the speed normally doesn't keep a speed variable; using this block gives it one.
+**Fired [object] has gone off screen** — true once an object a Fire block launched has left the screen and stopped there (it is then hidden in the top left corner, so it never shows up on the other side), and it stays true until a Fire block launches it again. It is not true when Stop fired or a collision stopped the object. Use it as the condition of an If block. With DPC+ the bottom edge is line 212.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_fire_speed_set.png?v=1" width="372" alt="Set fired Missile 0 speed to 1">
+
+**Set fired [Missile 0 / Missile 1 / Ball] speed to [n]** — changes the speed, in pixels per frame, of an object a Fire block launched, while it is moving. The Fire block sets the speed it starts at; this changes it afterward, from the next frame, and the direction stays the same. The speed is held to 0-7. 0 holds the object still without cancelling the Fire, so setting the speed back above 0 moves it again (use **Stop fired** to cancel it). Does nothing to an object no Fire block launched. An object whose Fire blocks all use the same plain number for the speed normally doesn't keep a speed variable; using this block gives it one.
 
 **Inertia (Player 0/1, Missile 0/1, Ball):**
 
 Velocity-based movement, independent of Fire - an object can use either or both (Bounce reflects whichever is active).
 
-**Accelerate [object] toward direction [dir] by [rate], max speed [n]** — accelerates the object toward a direction each frame, up to max speed, until "Stop accelerating" runs. Re-running updates in place without resetting velocity.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_inertia_accelerate.png?v=1" width="1013" alt="Start Accelerate Player 0 toward direction 0 by 1 , max speed 10 false 16 directions false Fine">
+
+**Accelerate [object] toward direction [dir] by [rate], max speed [n]** — accelerates the object toward a direction each frame, up to max speed, until "Stop accelerating" runs. Re-running updates in place without resetting velocity.
 
 **Stop accelerating [object]** — stops accelerating; existing velocity keeps moving the object unless Decelerate is also on.
 
-**Decelerate [object] by [rate]: [Start/Stop]** — Start applies friction toward 0 each frame (clamped, never overshoots) until Stop. Works alongside Accelerate.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_inertia_decelerate.png?v=1" width="499" alt="Start Decelerate Player 0 by 1 false Fine">
+
+**Decelerate [object] by [rate]: [Start/Stop]** — Start applies friction toward 0 each frame (clamped, never overshoots) until Stop. Works alongside Accelerate.
 
 **Shared across all five:**
 
-<a id="bounce"></a>**Bounce [object] [ ] off screen edges [ ] set angle manually [n]** — reflects the object off whatever it just collided with. Call it every frame the collision persists, not just once.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_bounce.png?v=1" width="627" alt="Bounce Player 0 false off screen edges false set angle manually 0">
+
+<a id="bounce"></a>**Bounce [object] [ ] off screen edges [ ] set angle manually [n]** — reflects the object off whatever it just collided with. Call it every frame the collision persists, not just once.
 
 Straight up, down, left or right movement flips just that direction. At an angle, the block looks at the playfield pixels beside and above or below the object to tell a vertical wall, a horizontal wall and a corner apart. It works for all 8 and 16 directions. If the object is still stuck a few frames later it turns back around instead. All of this needs one variable per object.
 
@@ -240,45 +240,45 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 **Set angle manually**: tick it to show a number input (0-7, or 0-15 when the Fire block uses 16 directions, clockwise from Up). A fired missile or ball then leaves the surface at that angle instead of the automatic reflection. It applies to collision bounces only, not to "off screen edges". Untick it and the reflection is automatic again.
 
-<a id="seek"></a>**Seek [Player 0/1 / Missile 0/1 / Ball] to X [x] Y [y] at speed [n]** — moves the object toward a target at up to "speed" px/frame per axis, stopping on arrival. "Throttle movement" (with "every X frames") paces the movement to that rate.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_seek_to.png?v=1" width="676" alt="Seek Player 0 to X 0 Y 0 at speed 1 throttle movement false">
 
-**[object] arrived at its seek target** — true from arrival until a new Seek target is given.
+<a id="seek"></a>**Seek [Player 0/1 / Missile 0/1 / Ball] to X [x] Y [y] at speed [n]** — moves the object toward a target at up to "speed" px/frame per axis, stopping on arrival. "Throttle movement" (with "every X frames") paces the movement to that rate.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_seek_arrived.png?v=1" width="425" alt="Player 0 arrived at its seek target">
 
-**Player 0/1 set animation to [name]** — Sets the chosen player's active animation by name, in one step. "restart" on (the default) plays the new animation from its first frame, or from the frame you pick in **at frame [n]** next to it (1, the default, is the first frame; the animation then plays on from that frame); off carries on from the current position in the animation that was playing. "loop" on (the default) replays it from the start every time it ends; off plays it once and leaves it on its last frame (see "Player animation has finished" to react to that moment).
+**[object] arrived at its seek target** — true from arrival until a new Seek target is given.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation.png?v=1" width="593" alt="Player 0 set animation to Paddle true restart true loop">
 
-**Player 0/1 set animation to ID [n]** — Sets the chosen player's active animation directly by its numeric list position (0-based, top to bottom) - for a fixed animation picked by name instead, see "set animation to" above. "restart" on (the default) plays the new animation from its first frame; off carries on from the current position in the animation that was playing. "loop" on (the default) replays it from the start every time it ends; off plays it once and leaves it on its last frame (see "Player animation has finished" to react to that moment).
+**Player 0/1 set animation to [name]** — Sets the chosen player's active animation by name, in one step. "restart" on (the default) plays the new animation from its first frame, or from the frame you pick in **at frame [n]** next to it (1, the default, is the first frame; the animation then plays on from that frame); off carries on from the current position in the animation that was playing. "loop" on (the default) replays it from the start every time it ends; off plays it once and leaves it on its last frame (see "Player animation has finished" to react to that moment).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation_id.png?v=1" width="585" alt="Player 0 set animation to ID 0 true restart true loop">
 
-**Player 0/1 current animation ID** — Reads the chosen player's currently playing animation as its numeric list position (0-based, top to bottom) - for a fixed animation's ID by name instead, see "Player animation [name]", which does the reverse (name to ID).
+**Player 0/1 set animation to ID [n]** — Sets the chosen player's active animation directly by its numeric list position (0-based, top to bottom) - for a fixed animation picked by name instead, see "set animation to" above. "restart" on (the default) plays the new animation from its first frame; off carries on from the current position in the animation that was playing. "loop" on (the default) replays it from the start every time it ends; off plays it once and leaves it on its last frame (see "Player animation has finished" to react to that moment).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_animation_id_get.png?v=1" width="373" alt="Player 0 current animation ID">
 
-**When Player 0/1 animation has finished** — Runs the connected blocks once, on the single frame the animation ends on: the moment a non-looping animation (see the "loop" checkbox on the Set Animation blocks) reaches its last frame and stops. Never fires for a looping animation (the default), which never actually stops.
+**Player 0/1 current animation ID** — Reads the chosen player's currently playing animation as its numeric list position (0-based, top to bottom) - for a fixed animation's ID by name instead, see "Player animation [name]", which does the reverse (name to ID).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_animation_finished.png?v=1" width="426" alt="When Player 0 animation has finished ?">
 
-**Lock [sprite] to [sprite] at X offset [n] Y offset [n]** — Makes the first sprite follow the second one, the given number of pixels to the right (X) and down (Y) of it (a negative number goes left or up), every frame until it is unlocked. When the second sprite is a player facing left (flipped), the first one is put on the other side of it and flipped too, so a sword stays in the same hand.
+**When Player 0/1 animation has finished** — Runs the connected blocks once, on the single frame the animation ends on: the moment a non-looping animation (see the "loop" checkbox on the Set Animation blocks) reaches its last frame and stops. Never fires for a looping animation (the default), which never actually stops.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_lock.png?v=1" width="653" alt="Lock Player 1 to Player 0 at X offset 8 Y offset 0">
 
-**Unlock [sprite]** — Lets a sprite locked to another one move freely again; it stays where it is.
+**Lock [sprite] to [sprite] at X offset [n] Y offset [n]** — Makes the first sprite follow the second one, the given number of pixels to the right (X) and down (Y) of it (a negative number goes left or up), every frame until it is unlocked. When the second sprite is a player facing left (flipped), the first one is put on the other side of it and flipped too, so a sword stays in the same hand.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_unlock.png?v=1" width="240" alt="Unlock Player 1">
 
-**[object] set scroll with playfield to [true/false]** — Turns automatic playfield-scroll following on or off for this object. While on, every "Background scroll" block using Up/Down/Up (2x)/Down (2x) also shifts this object's Y position by the same amount, so it stays in the same spot relative to the scrolling background instead of the screen. Has no effect on Left/Right scrolling. Accepts true/false or 1/0.
+**Unlock [sprite]** — Lets a sprite locked to another one move freely again; it stays where it is.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_scroll_with_playfield_set.png?v=1" width="523" alt="Player 0 set scroll with playfield to true">
 
-**Is [object] scrolling with playfield?** — True while this object currently has playfield-scroll following turned on (see "set scroll with playfield to").
+**[object] set scroll with playfield to [true/false]** — Turns automatic playfield-scroll following on or off for this object. While on, every "Background scroll" block using Up/Down/Up (2x)/Down (2x) also shifts this object's Y position by the same amount, so it stays in the same spot relative to the scrolling background instead of the screen. Has no effect on Left/Right scrolling. Accepts true/false or 1/0.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_scroll_with_playfield_get.png?v=1" width="443" alt="Is Player 0 scrolling with playfield?">
+
+**Is [object] scrolling with playfield?** — True while this object currently has playfield-scroll following turned on (see "set scroll with playfield to").
 
 **Platform [sprite] jump speed [n] gravity [n] max fall speed [n] allow [ ] multi-jump up to [n] jumps [ ] stop at walls left and right** — A platformer jump with gravity, for Players 0 and 1, Players 2 to 9 on DPC+, Missile 0, Missile 1 and the Ball. Put it inside an **if** block (with **Joystick 0 Fire**, say): each time that runs the sprite jumps, and from then on, every frame, the sprite is pulled down by gravity and stops on top of a lit playfield pixel (and under one above it). A new press is needed for each jump; with multi-jump on it can jump again in the air, up to the number of jumps set (at most 4). The numbers are sockets for number, math or variable blocks: jump speed and max fall speed are 1 to 16 pixels a frame, gravity is 1 to 16 eighths of a pixel a frame. The sprite is put exactly on top of the pixels (never overlapping them), and a sprite standing on a pixel does not move at all, so it does not jitter. Walking off an edge makes the sprite fall and counts as a jump used. Left and right are moved by the other blocks; with **stop at walls left and right** ticked, a move left or right that would put the sprite's whole box in a lit pixel is taken back, so the sprite stops against a wall (not needed with an **Undo last move** block for the same sprite). The code is written in assembly and keeps its numbers, speed and state in five bytes a sprite.
 
@@ -288,111 +288,109 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 ## Input
 
-**Joystick 0/1 [Up/Up-Right/Right/Down-Right/Down/Down-Left/Left/Up-Left/Fire/Difficulty A/Difficulty B]** — reads a joystick direction, the fire button, or a difficulty switch. A diagonal is true while both of its directions are pushed. (A diagonal inside a **not** block doesn't build, because batari Basic doesn't accept `!(a && b)`; compare the 8-way direction block below to a number instead.)
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_joystick_get.png?v=1" width="241" alt="Joystick 0 Up">
 
-**Joystick 0/1 direction (8-way)** — the current 8-way direction (0=Up, clockwise), or 255 if centered/contradictory.
+**Joystick 0/1 [Up/Up-Right/Right/Down-Right/Down/Down-Left/Left/Up-Left/Fire/Difficulty A/Difficulty B]** — reads a joystick direction, the fire button, or a difficulty switch. A diagonal is true while both of its directions are pushed. (A diagonal inside a **not** block doesn't build, because batari Basic doesn't accept `!(a && b)`; compare the 8-way direction block below to a number instead.)
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_joystick_direction8.png?v=1" width="330" alt="Joystick 0 direction (8-way)">
 
-**Keypad 0/1 key [1-9,*,0,#] is pressed** — whether a specific key is currently held.
+**Joystick 0/1 direction (8-way)** — the current 8-way direction (0=Up, clockwise), or 255 if centered/contradictory.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_keypad_get.png?v=1" width="328" alt="Keypad 0 key 1 is pressed">
 
-**Any key is pressed on Keypad 0/1** — whether any key is currently held.
+**Keypad 0/1 key [1-9,*,0,#] is pressed** — whether a specific key is currently held.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_keypad_any_pressed.png?v=1" width="351" alt="Any key is pressed on Keypad 0">
 
-**Key ID pressed on Keypad 0/1** — the ID of whichever key is held (1-9, then *=10, 0=11, #=12), or 0 if none.
+**Any key is pressed on Keypad 0/1** — whether any key is currently held.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_keypad_id_get.png?v=1" width="316" alt="Key ID pressed on Keypad 0">
 
-**Collided [object] and [object] [ ] use box** — checks whether two objects collided (Player 0/1, Missile 0/1, Ball, Playfield). With **use box** ticked, a player and the Playfield are tested with the player's whole box (its full width and height, whatever pixels are lit in it) instead of the hardware flag; the answer is as of the end of the last frame. With the DPC+ kernel the dropdowns also list Players 2 to 9. The hardware flag of DPC+ Player 1 stands for all the virtual sprites (Players 1 to 9) at once, so a project that uses any of Players 2 to 9 compares Player 1 (and Players 2 to 9) by their boxes: for the Playfield with the box test, for another player or a missile or the ball with the boxes (and the hardware flag of the missile or the ball), again as of the end of the last frame.
+**Key ID pressed on Keypad 0/1** — the ID of whichever key is held (1-9, then *=10, 0=11, #=12), or 0 if none.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_get.png?v=1" width="400" alt="Collided Player 0 and Player 0">
 
-<a id="sprite-overlap"></a>**Sprite [object] and [object] overlap [starts / stops]** — true for exactly one frame: the frame in which the two sprites begin to overlap (**starts**), or stop overlapping (**stops**). Use it in an if block to react to the moment of contact or of leaving, once, instead of on every frame the sprites touch. Pick the two sprites in the dropdowns (Player 0/1, Missile 0/1, Ball; with the DPC+ kernel also Players 2 to 9). The sprites overlap when their boxes touch: a player's box is its whole width and height, including the right half of a 16 pixel wide player and the copies of a player with copies. The answer is as of the end of the last frame. Use one block for each pair of sprites; each block takes two bits of memory, which are shared with other blocks of its kind. It is in the Input group of the block list, next to Collided.
+**Collided [object] and [object] [ ] use box** — checks whether two objects collided (Player 0/1, Missile 0/1, Ball, Playfield). With **use box** ticked, a player and the Playfield are tested with the player's whole box (its full width and height, whatever pixels are lit in it) instead of the hardware flag; the answer is as of the end of the last frame. With the DPC+ kernel the dropdowns also list Players 2 to 9. The hardware flag of DPC+ Player 1 stands for all the virtual sprites (Players 1 to 9) at once, so a project that uses any of Players 2 to 9 compares Player 1 (and Players 2 to 9) by their boxes: for the Playfield with the box test, for another player or a missile or the ball with the boxes (and the hardware flag of the missile or the ball), again as of the end of the last frame.
 
-<a id="undo-last-move"></a>**Undo last move for [Player 0/1] if it collided with Playfield, going back [1 frame / 2 frames]** — reverts the player's position if it collided with the playfield last frame. Going back 2 frames puts the player where it was two frames ago instead of one (it takes two more variables). Place before whatever moves the player.
+<a id="sprite-overlap"></a>**Sprite [object] and [object] overlap [starts / stops]** — true for exactly one frame: the frame in which the two sprites begin to overlap (**starts**), or stop overlapping (**stops**). Use it in an if block to react to the moment of contact or of leaving, once, instead of on every frame the sprites touch. Pick the two sprites in the dropdowns (Player 0/1, Missile 0/1, Ball; with the DPC+ kernel also Players 2 to 9). The sprites overlap when their boxes touch: a player's box is its whole width and height, including the right half of a 16 pixel wide player and the copies of a player with copies. The answer is as of the end of the last frame. Use one block for each pair of sprites; each block takes two bits of memory, which are shared with other blocks of its kind. It is in the Input group of the block list, next to Collided.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_check_position.png?v=2" width="805" alt="Undo last move for Player 0 if it collided with Playfield, going back 1 frame">
 
-<a id="console-switch"></a>**Switch [Reset/Select/Color/Black-White]** — reads a console switch. A "was just switched on" mode is true for one frame each time a switch is turned on, so the blocks under it run once per press instead of every frame the switch is held.
+<a id="undo-last-move"></a>**Undo last move for [Player 0/1] if it collided with Playfield, going back [1 frame / 2 frames]** — reverts the player's position if it collided with the playfield last frame. Going back 2 frames puts the player where it was two frames ago instead of one (it takes two more variables). Place before whatever moves the player.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_console_switch_get.png?v=1" width="304" alt="Switch Reset is on">
 
-**Color [swatch]** — picks a color from the NTSC palette.
+<a id="console-switch"></a>**Switch [Reset/Select/Color/Black-White]** — reads a console switch. A "was just switched on" mode is true for one frame each time a switch is turned on, so the blocks under it run once per press instead of every frame the switch is held.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/color_get.png?v=1" width="168" alt="Color">
 
-<a id="distance-between-objects"></a>**Distance X/Y between [object] and [object]** — the always-positive X or Y distance between two objects.
+**Color [swatch]** — picks a color from the NTSC palette.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/distance_x_get.png?v=1" width="516" alt="↔ Distance X between Player 0 and Player 0">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/distance_y_get.png?v=1" width="516" alt="↕ Distance Y between Player 0 and Player 0">
 
-**Distance X/Y between [object] and [n]** — same, against an arbitrary X or Y value instead of a second object.
+<a id="distance-between-objects"></a>**Distance X/Y between [object] and [object]** — the always-positive X or Y distance between two objects.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/distance_x_to_point_get.png?v=1" width="435" alt="↔ Distance X between Player 0 and 0">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/distance_y_to_point_get.png?v=1" width="435" alt="↕ Distance Y between Player 0 and 0">
 
-**Random 1..255** — a random number between 1 and 255.
+**Distance X/Y between [object] and [n]** — same, against an arbitrary X or Y value instead of a second object.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/random_get.png?v=1" width="172" alt="Random 1 .. 255">
 
-**Random [range]** — a random number within a preset range.
+**Random 1..255** — a random number between 1 and 255.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/random_range_get.png?v=1" width="173" alt="Random 0 to 1">
 
-<a id="set-random-seed"></a>**Set random seed to [n]** — reseeds the random generator (clamped 0-255), so runs don't repeat the same sequence.
+**Random [range]** — a random number within a preset range.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/random_seed_set.png?v=1" width="228" alt="Set random seed to 0">
 
-**bit [0-7] of [variable]** — checks whether a single bit of a variable is set.
+<a id="set-random-seed"></a>**Set random seed to [n]** — reseeds the random generator (clamped 0-255), so runs don't repeat the same sequence.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/bit_get.png?v=2" width="283" alt="bit 0 of player0size">
 
-**set bit [0-7] of [variable] to [value]** — sets a single bit of a variable.
+**bit [0-7] of [variable]** — checks whether a single bit of a variable is set.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/bit_set.png?v=2" width="417" alt="set bit 0 of player0size to true">
 
-**[first / last] 4 bits of [variable]** — a number from 0 to 15: the first 4 bits are bits 0 to 3 (the variable AND 15), the last 4 bits are bits 4 to 7 (the variable divided by 16).
+**set bit [0-7] of [variable] to [value]** — sets a single bit of a variable.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/nibble_get.png?v=2" width="345" alt="first 4 bits of player0size">
 
-**set [first / last] 4 bits of [variable] to [number]** — sets one half of a variable to a number from 0 to 15 and leaves the other half alone. Only the lowest 4 bits of the number are used.
+**[first / last] 4 bits of [variable]** — a number from 0 to 15: the first 4 bits are bits 0 to 3 (the variable AND 15), the last 4 bits are bits 4 to 7 (the variable divided by 16).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/nibble_set.png?v=2" width="437" alt="set first 4 bits of player0size to 0">
 
-**[built-in variable]** — reads a built-in batari Basic variable directly: player0size, player1size, player0frame, player1frame, framecounter, CTRLPF, NUSIZ0, NUSIZ1, SWCHA, or SWCHB. The list also has the variables the blocks of the open project make, such as the Platform block's state, speed and fraction for a player (platState, platSpeed, platFrac), a Seek block's target and speed, and the timer of Clear text after.
+**set [first / last] 4 bits of [variable] to [number]** — sets one half of a variable to a number from 0 to 15 and leaves the other half alone. Only the lowest 4 bits of the number are used.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/system_variable_get.png?v=2" width="184" alt="player0size">
 
-**Display RAM area [1-6] byte [0-127] set to [n]** / **change by [n]** / **Display RAM area [1-6] byte [0-127]** — DPC+ only: the display memory has six areas of 128 spare bytes (numbered 0 to 127) that work like variables, so a project can keep another 768 numbers in them. They are not available while the playfield has more than 127 rows or a background scrolls (those use the whole memory), and a get takes a few dozen cycles longer than a normal variable.
+**[built-in variable]** — reads a built-in batari Basic variable directly: player0size, player1size, player0frame, player1frame, framecounter, CTRLPF, NUSIZ0, NUSIZ1, SWCHA, or SWCHB. The list also has the variables the blocks of the open project make, such as the Platform block's state, speed and fraction for a player (platState, platSpeed, platFrac), a Seek block's target and speed, and the timer of Clear text after.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/display_ram_set.png?v=2" width="372" alt="Display RAM area 1 byte 0 set to 0">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/display_ram_change.png?v=2" width="399" alt="Display RAM area 1 byte 0 change by 1">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/display_ram_get.png?v=2" width="281" alt="Display RAM area 1 byte 0">
 
-<a id="joystick-fire-pattern"></a>**Joystick 0/1 Fire [pattern] [n] frames** — Reads the chosen joystick's Fire button press pattern - "frames" means something different depending on which pattern is picked (60 frames = 1 second), and is ignored entirely for "released" (hidden for that pattern - there's nothing to set): • tapped - true for exactly one frame, the instant Fire is pushed down (no waiting for it to be released; "frames" is not used). • held - true on every frame Fire has been continuously held down for at least "frames" so far - stays true for as long as it's still held past that point, not just one frame. • released - true for exactly one frame, the instant Fire goes from held down to released. • double-tapped - true for exactly one frame, the instant Fire is released for the SECOND time within "frames" of the first release. Every release starts (or restarts) its new window; a release that doesn't land inside a still-open window from an earlier release just opens another window instead of triggering this. Doesn't care how long either individual press was held, only the gap between the two releases.
+**Display RAM area [1-6] byte [0-127] set to [n]** / **change by [n]** / **Display RAM area [1-6] byte [0-127]** — DPC+ only: the display memory has six areas of 128 spare bytes (numbered 0 to 127) that work like variables, so a project can keep another 768 numbers in them. They are not available while the playfield has more than 127 rows or a background scrolls (those use the whole memory), and a get takes a few dozen cycles longer than a normal variable.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_joystick_fire_pattern.png?v=1" width="401" alt="Joystick 0 Fire tapped 20 frames">
 
-## Title
+<a id="joystick-fire-pattern"></a>**Joystick 0/1 Fire [pattern] [n] frames** — Reads the chosen joystick's Fire button press pattern - "frames" means something different depending on which pattern is picked (60 frames = 1 second), and is ignored entirely for "released" (hidden for that pattern - there's nothing to set): • tapped - true for exactly one frame, the instant Fire is pushed down (no waiting for it to be released; "frames" is not used). • held - true on every frame Fire has been continuously held down for at least "frames" so far - stays true for as long as it's still held past that point, not just one frame. • released - true for exactly one frame, the instant Fire goes from held down to released. • double-tapped - true for exactly one frame, the instant Fire is released for the SECOND time within "frames" of the first release. Every release starts (or restarts) its new window; a release that doesn't land inside a still-open window from an earlier release just opens another window instead of triggering this. Doesn't care how long either individual press was held, only the gap between the two releases.
 
-**Draw title screen** — draws the chosen [Title](Title) tab page. Call every frame it should show; it takes over the whole frame.
+## Title
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_draw.png?v=1" width="326" alt="Draw title screen VCSGM Logo">
 
-**Set title screen scroll position of [graphic] to [n]** — scrolls a Title graphic with scrolling enabled. 0 is the top; animation keeps playing by itself.
+**Draw title screen** — draws the chosen [Title](Title) tab page. Call every frame it should show; it takes over the whole frame.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_set.png?v=1" width="750" alt="Set title screen scroll position of No scrolling graphics configured to 0">
 
-**Set title screen player [0/1] sprite frame to [n] then [loop / play once]** — changes which frame of a "Player sprites" card is showing; an animation with several frames plays by itself. Position with the normal Player X/Y blocks.
+**Set title screen scroll position of [graphic] to [n]** — scrolls a Title graphic with scrolling enabled. 0 is the top; animation keeps playing by itself.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_player_frame_set.png?v=1" width="593" alt="Set title screen player 0 sprite frame to 0 then loop">
 
-**Animate title screen graphic [graphic] [forward / in reverse] then [loop / play once]**, **When title screen graphic [graphic] animation finishes**, **Set title screen graphic [graphic] to frame [n] hold it [ ] then [loop / play once]**, **Set title screen graphic [graphic] color to [n]**, **Set title screen graphic [graphic] picture background to [...]**, **...picture background color to [n]**, **Set title screen background color to [n]**, **Reset title screen background color**, **Fade title screen graphic [graphic] color to [color] over [n] frames** and **End title screen** — see [Title](Title#using-title-screens-from-your-blocks).
+**Set title screen player [0/1] sprite frame to [n] then [loop / play once]** — changes which frame of a "Player sprites" card is showing; an animation with several frames plays by itself. Position with the normal Player X/Y blocks.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_animate.png?v=1" width="751" alt="Animate title screen graphic VCSGM Logo → 48x2 (ID:6) forward then loop">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_animation_finished.png?v=1" width="687" alt="When title screen graphic VCSGM Logo → 48x2 (ID:6) animation finishes ?">  
@@ -405,87 +403,89 @@ Straight up, down, left or right movement flips just that direction. At an angle
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_color_fade.png?v=1" width="924" alt="Fade title screen graphic VCSGM Logo → 48x2 (ID:3) color to ( Color ) over 60 frames">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_end.png?v=1" width="202" alt="End title screen">
 
-**Scroll title screen graphic [graphic] [Up/Down] by [n]** — Moves a scrolling Title Screen graphic up or down by the given number of rows from its current position (use "Set title screen scroll position" to start anywhere). With "stop at edge" on, scrolling halts when the top of the graphic reaches the top of its window, or the bottom of the graphic reaches the bottom of its window. With more than one animation frame, the edge is that of the frame currently showing.
+**Animate title screen graphic [graphic] [forward / in reverse] then [loop / play once]**, **When title screen graphic [graphic] animation finishes**, **Set title screen graphic [graphic] to frame [n] hold it [ ] then [loop / play once]**, **Set title screen graphic [graphic] color to [n]**, **Set title screen graphic [graphic] picture background to [...]**, **...picture background color to [n]**, **Set title screen background color to [n]**, **Reset title screen background color**, **Fade title screen graphic [graphic] color to [color] over [n] frames** and **End title screen** — see [Title](Title#using-title-screens-from-your-blocks).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_by.png?v=1" width="865" alt="Scroll title screen graphic No scrolling graphics configured Up by 1 stop at edge true">
 
-**When title screen scroll of [graphic] reaches the [Top/Bottom]** — Runs the connected blocks once, each time a "Scroll title screen graphic" block with "stop at edge" on lands on the top or bottom edge of that graphic. Setting the position directly does not count.
+**Scroll title screen graphic [graphic] [Up/Down] by [n]** — Moves a scrolling Title Screen graphic up or down by the given number of rows from its current position (use "Set title screen scroll position" to start anywhere). With "stop at edge" on, scrolling halts when the top of the graphic reaches the top of its window, or the bottom of the graphic reaches the bottom of its window. With more than one animation frame, the edge is that of the frame currently showing.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_edge_reached.png?v=1" width="767" alt="When title screen scroll of No scrolling graphics configured reaches the Top ?">
 
-## Playfield
+**When title screen scroll of [graphic] reaches the [Top/Bottom]** — Runs the connected blocks once, each time a "Scroll title screen graphic" block with "stop at edge" on lands on the top or bottom edge of that graphic. Setting the position directly does not count.
 
-**Sprite priority [Sprites above playfield / Playfield above sprites]** — whether the playfield/ball draw in front of or behind sprites.
+## Playfield
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_priority_set.png?v=1" width="510" alt="Sprite priority Sprites above playfield (default)">
 
-**Playfield [name]** — looks up a background by name and reports its number, for "Background set to."
+**Sprite priority [Sprites above playfield / Playfield above sprites]** — whether the playfield/ball draw in front of or behind sprites.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set_select.png?v=2" width="273" alt="Playfield Title-Screen">
 
-**Playfield set to [selection]** — updates the currently displayed background.
+**Playfield [name]** — looks up a background by name and reports its number, for "Background set to."
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set.png?v=2" width="471" alt="Playfield set to ( Playfield Title-Screen)">
 
-**Playfield [name]** (statement form) — sets the displayed background directly, without a separate select+set pair.
+**Playfield set to [selection]** — updates the currently displayed background.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_select.png?v=2" width="281" alt="Playfield Title-Screen">
 
-**Playfield set [Background/Playfield] color to [color]** — sets the background or playfield color.
+**Playfield [name]** (statement form) — sets the displayed background directly, without a separate select+set pair.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set_color.png?v=2" width="445" alt="Playfield set Background color to 20">
 
-**Get [Background/Playfield] color** — reads the current background or playfield color.
+**Playfield set [Background/Playfield] color to [color]** — sets the background or playfield color.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_get_color.png?v=2" width="294" alt="Get Background color">
 
-**Fade [Background/Playfield] color to [color] over [n] frames** — fades that color toward a target over roughly that many frames. Trigger once; keeps running until it arrives.
+**Get [Background/Playfield] color** — reads the current background or playfield color.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fade_to.png?v=2" width="646" alt="Fade Background color to ( Color ) over 30 frames">
 
-**When [Background/Playfield] color has finished fading** — runs once when a matching fade reaches its target.
+**Fade [Background/Playfield] color to [color] over [n] frames** — fades that color toward a target over roughly that many frames. Trigger once; keeps running until it arrives.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fade_finished.png?v=2" width="470" alt="When Background color has finished fading ?">
 
-**Is [Background/Playfield] color fade active?** — true while a fade is in progress.
+**When [Background/Playfield] color has finished fading** — runs once when a matching fade reaches its target.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fade_active.png?v=2" width="399" alt="Is Background color fade active?">
 
-**Playfield get pixel at X [x] and Y [y]** — reads a single playfield pixel (if-statement only).
+**Is [Background/Playfield] color fade active?** — true while a fade is in progress.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_get_pixel.png?v=2" width="424" alt="Playfield get pixel at X 0 and Y 1">
 
-**Playfield area from X [x1] Y [y1] to X [x2] Y [y2] is clear** — true when every playfield pixel in the rectangle between the two corners is off, for example to see whether all the bricks in a block have been cleared. X is the column (0-31) and Y the row, the same numbers as **Playfield get pixel**. The corners can be given in either order, and any part of the rectangle outside the playfield is ignored. It reads the pixels one by one (and stops at the first lit one), so a big area takes a while: use it now and then, such as when a brick is cleared, not on every frame. It uses one variable and can't be used inside a custom function.
+**Playfield get pixel at X [x] and Y [y]** — reads a single playfield pixel (if-statement only).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_area_clear.png?v=2" width="596" alt="Playfield area from X 0 Y 0 to X 3 Y 3 is clear">
 
-**Playfield [Set/Clear/Flip] pixel at X [x] and Y [y]** — changes a single playfield pixel.
+**Playfield area from X [x1] Y [y1] to X [x2] Y [y2] is clear** — true when every playfield pixel in the rectangle between the two corners is off, for example to see whether all the bricks in a block have been cleared. X is the column (0-31) and Y the row, the same numbers as **Playfield get pixel**. The corners can be given in either order, and any part of the rectangle outside the playfield is ignored. It reads the pixels one by one (and stops at the first lit one), so a big area takes a while: use it now and then, such as when a brick is cleared, not on every frame. It uses one variable and can't be used inside a custom function.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_change_pixel.png?v=2" width="457" alt="Playfield Set pixel at X 0 and Y 1">
 
-**Playfield [Set/Clear/Flip] [Horizontally/Vertically] [n] pixels at X [x] and Y [y]** — draws a horizontal or vertical line of pixels.
+**Playfield [Set/Clear/Flip] pixel at X [x] and Y [y]** — changes a single playfield pixel.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_change_hv_line.png?v=2" width="653" alt="Playfield Horizontally Set 4 pixels at X 0 and Y 1">
 
-**Playfield [Set/Clear/Flip] line from X [x1] Y [y1] to X [x2] Y [y2]** — draws a straight line at any angle between two points.
+**Playfield [Set/Clear/Flip] [Horizontally/Vertically] [n] pixels at X [x] and Y [y]** — draws a horizontal or vertical line of pixels.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_draw_line.png?v=2" width="584" alt="Playfield Set line from X 0 Y 0 to X 4 Y 4">
 
-**Playfield height (rows)** — the playfield's row count (Superchip pfres if enabled, otherwise 11).
+**Playfield [Set/Clear/Flip] line from X [x1] Y [y1] to X [x2] Y [y2]** — draws a straight line at any angle between two points.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_get_resolution.png?v=2" width="272" alt="Playfield height (rows)">
 
-**Convert playfield [X/Y] [n] to [single-wide sprite/double/quad-wide sprite]** — converts a playfield column/row to the matching sprite coordinate. With DPC+ and playfield columns that have different rows (Playfield tab), the optional **column** socket (an X from 0 to 31) says which playfield column's rows a Y conversion uses.
+**Playfield height (rows)** — the playfield's row count (Superchip pfres if enabled, otherwise 11).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_pixel_to_sprite.png?v=2" width="513" alt="Convert playfield X 0 to single-wide sprite">
 
-**Convert [single-wide sprite/double/quad-wide sprite] [X/Y] [n] to playfield** — converts a sprite coordinate to the matching playfield column/row.
+**Convert playfield [X/Y] [n] to [single-wide sprite/double/quad-wide sprite]** — converts a playfield column/row to the matching sprite coordinate. With DPC+ and playfield columns that have different rows (Playfield tab), the optional **column** socket (an X from 0 to 31) says which playfield column's rows a Y conversion uses.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_sprite_to_pixel.png?v=2" width="513" alt="Convert single-wide sprite X 0 to playfield">
 
-**Find playfield pixel [Player 0/1, Missile 0/1, Ball] collided with, moving in direction [n]** — works out exactly which playfield pixel a sprite just hit. Put it right after a "Collided [object] and Playfield" check, then read the result with **Playfield collision column** (0-31) and **Playfield collision row**.
+**Convert [single-wide sprite/double/quad-wide sprite] [X/Y] [n] to playfield** — converts a sprite coordinate to the matching playfield column/row.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_collision_pixel_direction.png?v=2" width="719" alt="Find playfield pixel Missile 0 collided with moving in direction 2">
+
+**Find playfield pixel [Player 0/1, Missile 0/1, Ball] collided with, moving in direction [n]** — works out exactly which playfield pixel a sprite just hit. Put it right after a "Collided [object] and Playfield" check, then read the result with **Playfield collision column** (0-31) and **Playfield collision row**.
 
 The direction is the way the sprite is traveling: 0-7 clockwise from Up (0 Up, 1 Up-Right, 2 Right, 3 Down-Right, 4 Down, 5 Down-Left, 6 Left, 7 Up-Left), the same numbers as the Fire block's angle and the joystick direction. When the direction is a **Fire angle** block for a Fire block set to 16 directions, it reads the full 0-15 range. 255 (or any other value) means no direction.
 
@@ -493,60 +493,60 @@ A sprite's position doesn't always land exactly on a pixel, and a missile or bal
 
 If the direction is a Fire angle and **Bounce** has just turned the object around, the block uses the direction from before the bounce, so the pixel that was hit is still found. Combine it with **Playfield [Set/Clear/Flip] pixel** to, for example, shoot holes in a wall (see the Shoot the Wall example on the Project tab). Projects made before this version may contain an older "moving right / moving down" version of the block; it still works, but takes two true/false inputs instead of one direction, and the new block replaces it in the toolbox.
 
-**Playfield collision column** / **Playfield collision row** — the pixel found by the last "Find playfield pixel" block that ran. Only meaningful right after it runs in the same frame.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_collision_pixel_column.png?v=2" width="298" alt="Playfield collision column">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_collision_pixel_row.png?v=2" width="272" alt="Playfield collision row">
 
-**Playfield clear all pixels** — turns off every playfield pixel at once.
+**Playfield collision column** / **Playfield collision row** — the pixel found by the last "Find playfield pixel" block that ran. Only meaningful right after it runs in the same frame.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_clear.png?v=2" width="290" alt="Playfield clear all pixels">
 
-**Playfield rainbow colors, offset [n]** — gives every playfield row a different color, reading raw ROM bytes the same way the player rainbow colors block does. Leave the offset unplugged (or plug in the frame counter) for an automatically shimmering pattern, or plug in a number or variable to hold or scroll the pattern yourself. It needs **Playfield row colors** turned on in Options; without it the block does nothing.
+**Playfield clear all pixels** — turns off every playfield pixel at once.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_rainbow_colors.png?v=2" width="388" alt="Playfield rainbow colors, offset 0">
 
-**Playfield scroll colors [direction]** — scrolls only the playfield row colors and leaves the pixels where they are, with the same Up/Down/Up (2x)/Down (2x) directions and **stop at top/bottom edge** option as Background scroll. It needs per-row playfield colors turned on. With DPC+ the colors move a scanline at a time; the standard kernel moves them a whole playfield row at a time, since each playfield row has one color.
+**Playfield rainbow colors, offset [n]** — gives every playfield row a different color, reading raw ROM bytes the same way the player rainbow colors block does. Leave the offset unplugged (or plug in the frame counter) for an automatically shimmering pattern, or plug in a number or variable to hold or scroll the pattern yourself. It needs **Playfield row colors** turned on in Options; without it the block does nothing.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_colors.png?v=2" width="950" alt="Playfield scroll colors ↑ Up false stop at top/bottom edge true playfield colors true background colors">
 
-**Playfield offset [alternate rows left and right / alternate rows right and left / all left / all right / all up / all down] [whole playfield]** — moves the pixels of the playfield by one pixel in the chosen direction each time it runs, wrapping round, so the holes in a wall drift along (the shield in Yars' Revenge). A pixel that leaves the end of a row carries on at the start of the next row, and one that leaves the last row comes back on the first; all up and all down wrap the top and the bottom. Alternate rows left and right moves one row left, the next right and so on, so the pixels run along the rows like a belt; alternate rows right and left starts the other way round (the first row goes right, the next left). Untick **whole playfield** to move just an area: **from X [column] Y [row]** to **X [column] Y [row]** (the columns are any of the playfield's columns 0 to 31 and the rows are counted from 0 like Playfield get pixel; the four numbers can be variables or any math block, and a pixel that leaves one edge of the area goes in at the other edge of the next row). Run it every few frames for a slower drift. Only pixels move; per-row colors stay where they are. It works with the standard kernel (with or without Superchip RAM) and DPC+. With DPC+ the coprocessor does the work, for any area and any direction: a 2 row alternate offset every 4 frames costs about 4 scanlines of the frame instead of 16.
+**Playfield scroll colors [direction]** — scrolls only the playfield row colors and leaves the pixels where they are, with the same Up/Down/Up (2x)/Down (2x) directions and **stop at top/bottom edge** option as Background scroll. It needs per-row playfield colors turned on. With DPC+ the colors move a scanline at a time; the standard kernel moves them a whole playfield row at a time, since each playfield row has one color.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_offset.png?v=2" width="660" alt="Playfield offset alternate rows left and right true whole playfield">
 
-**Stop playfield rainbow colors** — stops it and puts the playfield rows back to the row colors of the background that is loaded (the colors set for it on the Background tab). The playfield pixels are left alone.
+**Playfield offset [alternate rows left and right / alternate rows right and left / all left / all right / all up / all down] [whole playfield]** — moves the pixels of the playfield by one pixel in the chosen direction each time it runs, wrapping round, so the holes in a wall drift along (the shield in Yars' Revenge). A pixel that leaves the end of a row carries on at the start of the next row, and one that leaves the last row comes back on the first; all up and all down wrap the top and the bottom. Alternate rows left and right moves one row left, the next right and so on, so the pixels run along the rows like a belt; alternate rows right and left starts the other way round (the first row goes right, the next left). Untick **whole playfield** to move just an area: **from X [column] Y [row]** to **X [column] Y [row]** (the columns are any of the playfield's columns 0 to 31 and the rows are counted from 0 like Playfield get pixel; the four numbers can be variables or any math block, and a pixel that leaves one edge of the area goes in at the other edge of the next row). Run it every few frames for a slower drift. Only pixels move; per-row colors stay where they are. It works with the standard kernel (with or without Superchip RAM) and DPC+. With DPC+ the coprocessor does the work, for any area and any direction: a 2 row alternate offset every 4 frames costs about 4 scanlines of the frame instead of 16.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_rainbow_colors_stop.png?v=2" width="317" alt="Stop playfield rainbow colors">
 
-**Playfield scroll [direction]** — scrolls the background left, right, up, down, or up/down by 2 pixels. Down moves the background down and Up moves it up, whatever its height. Up/down can scroll through a background taller than the screen (set its height on the Background tab); "stop at top/bottom edge" stops on the first/last row, otherwise it wraps around. "scroll playfield colors" moves each row's color with its pixels (see the [Background page](Background)).
+**Stop playfield rainbow colors** — stops it and puts the playfield rows back to the row colors of the background that is loaded (the colors set for it on the Background tab). The playfield pixels are left alone.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll.png?v=2" width="1011" alt="Playfield scroll ↑ Up false stop at top/bottom edge false scroll playfield colors false scroll background colors">
 
-**Playfield transition to [background] scrolling [Up/Down]** — scrolls another background in over the one showing, a row at a time, instead of swapping to it. The block only starts the transition: each **Playfield scroll** block that moves the same way (Up or Down, 1x or 2x) then brings in one more row of the new background, and once its rows have filled the screen it is the background showing and scrolling carries on through it. Up brings the new background in from the bottom, Down from the top. Scrolling the other way waits until the transition is over, and "stop at top/bottom edge" is not checked during it. With "scroll playfield colors" the row colors change over to the new background when the transition is complete. The standard kernel only (DPC+ ignores the block). The backgrounds should have the same height. Using the block makes every background of the project go through the row-loading routine, which costs a little ROM and RAM.
+**Playfield scroll [direction]** — scrolls the background left, right, up, down, or up/down by 2 pixels. Down moves the background down and Up moves it up, whatever its height. Up/down can scroll through a background taller than the screen (set its height on the Background tab); "stop at top/bottom edge" stops on the first/last row, otherwise it wraps around. "scroll playfield colors" moves each row's color with its pixels (see the [Background page](Background)).
 
-**Set playfield scroll to row [n]** — starts or jumps the scroll at row n of a background taller than the screen (0 = top, clamped to the last scrollable row).
+**Playfield transition to [background] scrolling [Up/Down]** — scrolls another background in over the one showing, a row at a time, instead of swapping to it. The block only starts the transition: each **Playfield scroll** block that moves the same way (Up or Down, 1x or 2x) then brings in one more row of the new background, and once its rows have filled the screen it is the background showing and scrolling carries on through it. Up brings the new background in from the bottom, Down from the top. Scrolling the other way waits until the transition is over, and "stop at top/bottom edge" is not checked during it. With "scroll playfield colors" the row colors change over to the new background when the transition is complete. The standard kernel only (DPC+ ignores the block). The backgrounds should have the same height. Using the block makes every background of the project go through the row-loading routine, which costs a little ROM and RAM.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_set_row.png?v=2" width="344" alt="Set playfield scroll to row 0">
 
-**When playfield scroll reaches the [Top/Bottom]** — runs its blocks once each time Up/Down scrolling lands on the top or bottom row.
+**Set playfield scroll to row [n]** — starts or jumps the scroll at row n of a background taller than the screen (0 = top, clamped to the last scrollable row).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_edge_reached.png?v=2" width="431" alt="When playfield scroll reaches the Bottom ?">
 
-<a id="draw-screen"></a>**Draw screen** — batari Basic's "drawscreen."
+**When playfield scroll reaches the [Top/Bottom]** — runs its blocks once each time Up/Down scrolling lands on the top or bottom row.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/draw_screen.png?v=1" width="129" alt="Draw screen">
 
-**Fade [Playfield/Background] rows from [color] up/down to row colors over [n] frames** — Starts every playfield (or background) row at the brightness of the chosen color and fades each row up or down to its real color from the Background editor, over roughly this many frames. Needs "Enable per-row playfield colors" (Options tab; for the background rows, "Enable per-row background colors" on DPC+) and a color from the color picker block. Only needs to be triggered once. Switching backgrounds cancels it. "Fade color to" does the opposite, from the row colors down to a color.
+<a id="draw-screen"></a>**Draw screen** — batari Basic's "drawscreen."
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fade_rows_from.png?v=2" width="892" alt="Fade Playfield rows from color ( Color ) up/down to row colors over 30 frames">
 
-**Playfield scroll position** — How many rows Up/Down scrolling has moved the currently shown background from its top row (0 = top). Only updated by "Background scroll" blocks using Up/Down/Up (2x)/Down (2x) - Left/Right don't affect it. Resets to 0 whenever a different background is switched to.
+**Fade [Playfield/Background] rows from [color] up/down to row colors over [n] frames** — Starts every playfield (or background) row at the brightness of the chosen color and fades each row up or down to its real color from the Background editor, over roughly this many frames. Needs "Enable per-row playfield colors" (Options tab; for the background rows, "Enable per-row background colors" on DPC+) and a color from the color picker block. Only needs to be triggered once. Switching backgrounds cancels it. "Fade color to" does the opposite, from the row colors down to a color.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_position.png?v=2" width="289" alt="Playfield scroll position">
 
-**Shake screen for [n] frames** — Vibrates the whole screen up and down by one scanline, every other frame, for roughly this many frames (at most 127; a longer count is shortened to 127), then stops automatically. Only needs to be triggered once - the shake keeps running by itself every frame afterward, even from inside an "if" block that only briefly becomes true, same as "Fade color to". Triggering it again while already shaking restarts the countdown at the new frame count, rather than stacking.
+**Playfield scroll position** — How many rows Up/Down scrolling has moved the currently shown background from its top row (0 = top). Only updated by "Background scroll" blocks using Up/Down/Up (2x)/Down (2x) - Left/Right don't affect it. Resets to 0 whenever a different background is switched to.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/screen_shake.png?v=1" width="319" alt="Shake screen for 20 frames">
+
+**Shake screen for [n] frames** — Vibrates the whole screen up and down by one scanline, every other frame, for roughly this many frames (at most 127; a longer count is shortened to 127), then stops automatically. Only needs to be triggered once - the shake keeps running by itself every frame afterward, even from inside an "if" block that only briefly becomes true, same as "Fade color to". Triggering it again while already shaking restarts the countdown at the new frame count, rather than stacking.
 
 ## Scene
 
@@ -560,168 +560,168 @@ Use them where a stage or a menu starts: in an event such as "Gameplay start", o
 
 ## Score
 
-**Score** / **Score set to [n]** / **Score change by [n]** — reads, sets, or adds to the six-digit score.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_get.png?v=1" width="113" alt="Score">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_set.png?v=1" width="204" alt="Score set to 1">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_change.png?v=1" width="230" alt="Score change by 1">
 
-**Score color** / **Score set color to [color]** / **Score change color by [n]** — reads, sets, or changes the score's color.
+**Score** / **Score set to [n]** / **Score change by [n]** — reads, sets, or adds to the six-digit score.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_color_get.png?v=1" width="195" alt="Score color">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_color_set.png?v=1" width="404" alt="Score set color to ( Color )">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_color_change.png?v=1" width="312" alt="Score change color by 1">
 
-**Fade Score color to [color] over [n] frames** — fades the score's color toward a target over roughly that many frames.
+**Score color** / **Score set color to [color]** / **Score change color by [n]** — reads, sets, or changes the score's color.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_fade_to.png?v=1" width="583" alt="Fade Score color to ( Color ) over 30 frames">
 
-**When Score color has finished fading** — runs once when a matching fade reaches its target.
+**Fade Score color to [color] over [n] frames** — fades the score's color toward a target over roughly that many frames.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_fade_finished.png?v=1" width="407" alt="When Score color has finished fading ?">
 
-**Score set background color to [color]** — sets the score row's background color (Text Minikernel only).
+**When Score color has finished fading** — runs once when a matching fade reaches its target.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_bk_color_set.png?v=1" width="501" alt="Score set background color to ( Color )">
 
-**Score digit [1-6]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes a single digit (0-9), left to right. No wrap/carry.
+**Score set background color to [color]** — sets the score row's background color (Text Minikernel only).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_digit_get.png?v=1" width="202" alt="Score digit 1">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_digit_set.png?v=1" width="293" alt="Score digit 1 set to 0">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_digit_change.png?v=1" width="320" alt="Score digit 1 change by 1">
 
-**Score Bar [1/2]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes a playfield score bar's binary pattern (`%00000000`-`%11111111`).
+**Score digit [1-6]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes a single digit (0-9), left to right. No wrap/carry.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_bar_get.png?v=1" width="184" alt="Score Bar 1">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_bar_set.png?v=1" width="293" alt="Score Bar 1 set to 255">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_bar_change.png?v=1" width="302" alt="Score Bar 1 change by 1">
 
-**Score Bar [1/2] set health to [0-8]** — fills a bar with a solid block of the given width.
+**Score Bar [1/2]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes a playfield score bar's binary pattern (`%00000000`-`%11111111`).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_bar_set_health.png?v=1" width="399" alt="Score Bar 1 set health to 8 (0-8)">
 
-**Score Bar [1/2] set lives to [0-4]** — fills a bar with evenly spaced dots.
+**Score Bar [1/2] set health to [0-8]** — fills a bar with a solid block of the given width.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_bar_set_lives.png?v=1" width="391" alt="Score Bar 1 set lives to 3 (0-4)">
 
-**Score Bar [1/2] change health by [n]** — grows/shrinks a health-style bar.
+**Score Bar [1/2] set lives to [0-4]** — fills a bar with evenly spaced dots.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_bar_change_health.png?v=1" width="364" alt="Score Bar 1 change health by 1">
 
-**Score Bar [1/2] change lives by [n]** — adds/removes dots from a lives-style bar.
+**Score Bar [1/2] change health by [n]** — grows/shrinks a health-style bar.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_bar_change_lives.png?v=1" width="355" alt="Score Bar 1 change lives by 1">
 
-**Score set font to [primary/secondary]** — Switches the score digits to the primary or the secondary font chosen on the Score tab, at once. Does nothing without a secondary font.
+**Score Bar [1/2] change lives by [n]** — adds/removes dots from a lives-style bar.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_font_set.png?v=1" width="299" alt="Score set font to primary">
 
-## Data
+**Score set font to [primary/secondary]** — Switches the score digits to the primary or the secondary font chosen on the Score tab, at once. Does nothing without a secondary font.
 
-**Data table [name] at index [n]** — reads a value from a read-only Data tab table.
+## Data
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_element.png?v=1" width="328" alt="Data table BG1 at index 0">
 
-**Data table ID [n] at index [n]** — same lookup, table chosen by ID instead of name.
+**Data table [name] at index [n]** — reads a value from a read-only Data tab table.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_element_by_id.png?v=1" width="354" alt="Data table ID 1 at index 0">
 
-**Data table [name] bit [0-7] at index [n]** — checks a single packed bit of a table value.
+**Data table ID [n] at index [n]** — same lookup, table chosen by ID instead of name.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_bit.png?v=1" width="429" alt="Data table BG1 bit 0 at index 0">
 
-**Data table ID [n] bit [0-7] at index [n]** — same bit check, table chosen by ID.
+**Data table [name] bit [0-7] at index [n]** — checks a single packed bit of a table value.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_bit_by_id.png?v=1" width="455" alt="Data table ID 1 bit 0 at index 0">
 
-**Size of data table [name]** / **Size of data table ID [n]** — how many values the table holds.
+**Data table ID [n] bit [0-7] at index [n]** — same bit check, table chosen by ID.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_table_size.png?v=1" width="281" alt="Size of data table BG1">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_table_size_by_id.png?v=1" width="299" alt="Size of data table ID 1">
 
-## Text
+**Size of data table [name]** / **Size of data table ID [n]** — how many values the table holds.
 
-**Show text [name]** — displays a Text tab message in place of the score, auto-scrolling if it's too long.
+## Text
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named.png?v=1" width="229" alt="Show text Default">
 
-**Show text ID [n]** — same, but the message is chosen by its position on the Text tab (1 = first) so it can be picked at runtime from a variable.
+**Show text [name]** — displays a Text tab message in place of the score, auto-scrolling if it's too long.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id.png?v=1" width="204" alt="Show text ID 1">
 
-**Show text [free-typed text]** — same, typed directly instead of picked from the Text tab.
+**Show text ID [n]** — same, but the message is chosen by its position on the Text tab (1 = first) so it can be picked at runtime from a variable.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show.png?v=1" width="256" alt="Show text HELLO WORLD!">
 
-**Show text row [1/2] [name]** / **...ID [n]** / **...[free-typed text]** — writes only one row (the other stays blank); only the message's first line is used, no word-wrap or scrolling.
+**Show text [free-typed text]** — same, typed directly instead of picked from the Text tab.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_row.png?v=1" width="337" alt="Show text row 1 HELLO WORLD!">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_row.png?v=1" width="310" alt="Show text row 1 Default">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_row.png?v=1" width="276" alt="Show text row 1 ID 1">
 
-**Clear text** — clears the currently displayed message.
+**Show text row [1/2] [name]** / **...ID [n]** / **...[free-typed text]** — writes only one row (the other stays blank); only the message's first line is used, no word-wrap or scrolling.
 
-**Clear text after [n] frames** — put it after any block that shows text (by name, by ID, scrolling, several lines, one row, typed text): the message is cleared once n frames (1 to 255; 60 is about a second) have passed. It clears whatever text is shown then, so run it again after showing another message to give that one its time.
+**Clear text** — clears the currently displayed message.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_clear.png?v=1" width="149" alt="Clear text">
 
-**Scroll text [name]** / **...ID [n]** / **...[free-typed text]** — like "Show," but adds "every [n] frames"/"wait [n] at limits" fields to tune scroll speed/pause. Ignored if the message already fits.
+**Clear text after [n] frames** — put it after any block that shows text (by name, by ID, scrolling, several lines, one row, typed text): the message is cleared once n frames (1 to 255; 60 is about a second) have passed. It clears whatever text is shown then, so run it again after showing another message to give that one its time.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_scroll.png?v=1" width="771" alt="Scroll text HELLO WORLD! every 20 frames, wait 30 at limits false start at end">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_scroll.png?v=1" width="744" alt="Scroll text Default every 20 frames, wait 30 at limits false start at end">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_scroll.png?v=1" width="727" alt="Scroll text ID 1 every 20 frames, wait 30 at limits false start at end">
 
-**Text scroll [Start/Pause/Unpause/Stop/Restart]** — Start/Unpause resume from where it is; Pause freezes it in place; Stop resets to the start and freezes there; Restart resets but keeps scrolling.
+**Scroll text [name]** / **...ID [n]** / **...[free-typed text]** — like "Show," but adds "every [n] frames"/"wait [n] at limits" fields to tune scroll speed/pause. Ignored if the message already fits.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_control.png?v=1" width="229" alt="Text scroll Start">
 
-**Is text scroll at [Left/Right]?** — true while paused at that end (always true for Left on a message that never needed to scroll).
+**Text scroll [Start/Pause/Unpause/Stop/Restart]** — Start/Unpause resume from where it is; Pause freezes it in place; Stop resets to the start and freezes there; Restart resets but keeps scrolling.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_at.png?v=1" width="300" alt="Is text scroll at Left ?">
 
-**Scroll text lines up/down [1 line/2 lines]** — reveals an earlier/later line of a message with more than 2 lines; never scrolls past the first/last line.
+**Is text scroll at [Left/Right]?** — true while paused at that end (always true for Left on a message that never needed to scroll).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_line_scroll_up.png?v=1" width="317" alt="Scroll text lines up 1 line">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_line_scroll_down.png?v=1" width="335" alt="Scroll text lines down 1 line">
 
-**End of text?** — true whenever the "end of message" icon would be showing.
+**Scroll text lines up/down [1 line/2 lines]** — reveals an earlier/later line of a message with more than 2 lines; never scrolls past the first/last line.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_end_icon_visible.png?v=1" width="175" alt="End of text?">
 
-**Text scroll cursor [show/hide]** — shows/hides the scroll cursor at runtime (only if the Text tab's "Show a scroll cursor" switch is on).
+**End of text?** — true whenever the "end of message" icon would be showing.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_cursor_visible.png?v=1" width="282" alt="Text scroll cursor show">
 
-**Text set [row 1/row 2/both] color to [color]** — sets message color; Row 2 only matters for a wrapped second line and falls back to Row 1 until set.
+**Text scroll cursor [show/hide]** — shows/hides the scroll cursor at runtime (only if the Text tab's "Show a scroll cursor" switch is on).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_set_color.png?v=1" width="439" alt="Text set row 1 color to ( Color )">
 
-**Text set scroll cursor color to [color]** / **Text set end icon color to [color]** — sets those indicator colors.
+**Text set [row 1/row 2/both] color to [color]** — sets message color; Row 2 only matters for a wrapped second line and falls back to Row 1 until set.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_set_cursor_color.png?v=1" width="490" alt="Text set scroll cursor color to ( Color )">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_set_end_icon_color.png?v=1" width="446" alt="Text set end icon color to ( Color )">
 
-**Fade Text color to [color] over [n] frames** — fades the message color toward a target. Trigger once; keeps running every frame until it arrives.
+**Text set scroll cursor color to [color]** / **Text set end icon color to [color]** — sets those indicator colors.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_fade_to.png?v=1" width="574" alt="Fade Text color to ( Color ) over 30 frames">
 
-**When Text color has finished fading** — runs once when a matching fade reaches its target; does nothing if no fade ever runs.
+**Fade Text color to [color] over [n] frames** — fades the message color toward a target. Trigger once; keeps running every frame until it arrives.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_fade_finished.png?v=1" width="398" alt="When Text color has finished fading ?">
 
+**When Text color has finished fading** — runs once when a matching fade reaches its target; does nothing if no fade ever runs.
+
 ## Sound
 
-**Play sound effect [name] on [channel] [loop]** — plays a Sound tab preset on channel 0 or 1. With **loop** ticked (off by default) the sound starts over every time it ends, until another sound is played on the channel or a **Stop sound on** block ends it. The preset's frequency sweep, frequency envelope, arpeggio and volume envelope all play.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_play.png?v=1" width="354" alt="Play sound effect Kick on Ch0">
+
+**Play sound effect [name] on [channel] [loop]** — plays a Sound tab preset on channel 0 or 1. With **loop** ticked (off by default) the sound starts over every time it ends, until another sound is played on the channel or a **Stop sound on** block ends it. The preset's frequency sweep, frequency envelope, arpeggio and volume envelope all play.
 
 **Play sound [type] with frequency [n], volume [n] and duration [n] on [channel] [loop]** — plays a one-off sound directly, no Sound tab entry needed. **loop** works as on the block above.
 
 **Stop sound on [channel]** — silences whatever sound is playing on the channel, a loop included. Music on the channel carries on with its next note.
 
-**Set max sound volume to [0-15]** — the loudest volume any sound or music note can play at, on every channel, until it is set again. 15 is no limit; the value can be a variable, so sounds can get quieter while something happens.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/simple_sound_set.png?v=1" width="515" alt="Play sound 0/11 No sound (silent). with frequency 31 , volume 15 and duration 20 on Ch0">
+
+**Set max sound volume to [0-15]** — the loudest volume any sound or music note can play at, on every channel, until it is set again. 15 is no limit; the value can be a variable, so sounds can get quieter while something happens.
 
 ### AtariVox speech
 
@@ -784,99 +784,97 @@ In the editor's emulators the memory lasts until the page is closed; a real Atar
 
 ## Music
 
-**Play song [name]** — starts/restarts a Music tab song. Plays once and stops if Loop is off.
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song.png?v=1" width="333" alt="Play song Title Screen Loop true">
 
-**Play song [id]** — same, song chosen by a runtime ID.
+**Play song [name]** — starts/restarts a Music tab song. Plays once and stops if Loop is off.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song_by_id.png?v=1" width="246" alt="Play song 1 Loop true">
 
-**Song [name] is playing** — true while that song is the current one (including paused).
+**Play song [id]** — same, song chosen by a runtime ID.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing.png?v=1" width="335" alt="Song Title Screen is playing">
 
-**Song ID [n] is playing** — same check, song chosen by a runtime ID.
+**Song [name] is playing** — true while that song is the current one (including paused).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing_by_number.png?v=1" width="274" alt="Song ID 1 is playing">
 
-**Stop music** — stops playback immediately; a later "Play song" restarts from the beginning.
+**Song ID [n] is playing** — same check, song chosen by a runtime ID.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_stop_song.png?v=1" width="178" alt="⏹ Stop music">
 
-**Pause music** — freezes playback in place until "Unpause music."
+**Stop music** — stops playback immediately; a later "Play song" restarts from the beginning.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_pause_song.png?v=1" width="158" alt="Pause music">
 
-**Unpause music** — resumes playback frozen by "Pause music."
+**Pause music** — freezes playback in place until "Unpause music."
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_unpause_song.png?v=1" width="176" alt="Unpause music">
 
-**When song has stopped playing** — runs once when a non-looping song ends naturally.
+**Unpause music** — resumes playback frozen by "Pause music."
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped.png?v=1" width="345" alt="⏹ When song has stopped playing ?">
 
-**When song has stopped playing [name]** / **...[id]** — same, only for the specified song.
+**When song has stopped playing** — runs once when a non-looping song ends naturally.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_id.png?v=1" width="478" alt="⏹ When song has stopped playing Title Screen ?">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_number.png?v=1" width="390" alt="⏹ When song has stopped playing 1 ?">
 
-**When a sequence chip has finished playing** — runs once whenever any Sequence chip finishes its repeat count.
+**When song has stopped playing [name]** / **...[id]** — same, only for the specified song.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_sequence_chip_finished.png?v=1" width="440" alt="When any sequence chip has finished playing ?">
 
-**When sequence chip ID [n] has finished playing** — same, for a specific chip position in a named song.
+**When a sequence chip has finished playing** — runs once whenever any Sequence chip finishes its repeat count.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_sequence_chip_finished_by_id.png?v=1" width="584" alt="When sequence chip Title Screen ID 1 has finished playing ?">
 
-**When sequence chip ID [n] has finished playing (current song)** — same, for whichever song is currently playing.
+**When sequence chip ID [n] has finished playing** — same, for a specific chip position in a named song.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_sequence_chip_finished_current_song.png?v=1" width="583" alt="When sequence chip ID 1 has finished playing (current song) ?">
 
-**When a note is played by instrument [name]** — runs whenever any channel starts a note with this instrument.
+**When sequence chip ID [n] has finished playing (current song)** — same, for whichever song is currently playing.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played.png?v=1" width="431" alt="When a note is played by instrument Kick ?">
 
-**When a note is played by instrument ID [n]** — same, instrument chosen by ID.
+**When a note is played by instrument [name]** — runs whenever any channel starts a note with this instrument.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played_by_id.png?v=1" width="414" alt="When a note is played by instrument ID 1 ?">
 
-**Sequence chip [song] ID [n] is playing** — True for as long as the chosen song is the one currently playing (including while paused) AND its Sequence position is at this chip - read the position off the small "ID: N" badge next to that chip in the Sequence list (1 = first chip; changes if you reorder, insert, or delete chips before it). False if that song doesn't have that many chips.
+**When a note is played by instrument ID [n]** — same, instrument chosen by ID.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_sequence_chip_playing_by_id.png?v=1" width="461" alt="Sequence chip Title Screen ID 1 is playing">
 
-**Sequence chip ID [n] is playing (current song)** — True for as long as whichever song is CURRENTLY playing has its Sequence position at a chip in this position - checks every song that has a chip in this position, not just one fixed song. Read the position off the small "ID: N" badge next to that chip in the Sequence list (1 = first chip; changes if you reorder, insert, or delete chips before it). False if no song has that many chips, or nothing is playing.
+**Sequence chip [song] ID [n] is playing** — True for as long as the chosen song is the one currently playing (including while paused) AND its Sequence position is at this chip - read the position off the small "ID: N" badge next to that chip in the Sequence list (1 = first chip; changes if you reorder, insert, or delete chips before it). False if that song doesn't have that many chips.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_sequence_chip_playing_current_song.png?v=1" width="459" alt="Sequence chip ID 1 is playing (current song)">
 
-## Event
+**Sequence chip ID [n] is playing (current song)** — True for as long as whichever song is CURRENTLY playing has its Sequence position at a chip in this position - checks every song that has a chip in this position, not just one fixed song. Read the position off the small "ID: N" badge next to that chip in the Sequence list (1 = first chip; changes if you reorder, insert, or delete chips before it). False if no song has that many chips, or nothing is playing.
 
-**On [System start / Title screen start / Title screen update / Gameplay start / Gameplay update / Gameover start / Gameover update]** — runs the connected blocks when the given event happens.
+## Event
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_block.png?v=1" width="240" alt="On ▶ System start ?">
 
-<a id="change-state"></a>**Change state to [Title screen / Gameplay / Gameover]** — changes the game's current state.
+**On [System start / Title screen start / Title screen update / Gameplay start / Gameplay update / Gameover start / Gameover update]** — runs the connected blocks when the given event happens.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_change_state.png?v=1" width="291" alt="Change state to Gameover">
 
-<a id="even-odd-frames"></a>**On even frames** / **On odd frames** — runs different blocks depending on the current frame's parity.
+<a id="change-state"></a>**Change state to [Title screen / Gameplay / Gameover]** — changes the game's current state.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_frame_even_odd.png?v=1" width="156" alt="On even frames ? On odd frames ?">
 
-<a id="every-n-frames"></a>**Every [n] frames, plus [n]** — runs the connected blocks on a power-of-2 interval, with an optional offset.
+<a id="even-odd-frames"></a>**On even frames** / **On odd frames** — runs different blocks depending on the current frame's parity.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_frame_every_n.png?v=1" width="246" alt="Every 2 frames, plus 0 ?">
 
-<a id="run-once"></a>**Run once** — runs the connected blocks only the first time reached; skipped every time after.
+<a id="every-n-frames"></a>**Every [n] frames, plus [n]** — runs the connected blocks on a power-of-2 interval, with an optional offset.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_run_once.png?v=1" width="132" alt="▶ Run once ?">
 
-**Define subroutine** / **Call subroutine** — defines and calls a reusable, parameterless block of code.
+<a id="run-once"></a>**Run once** — runs the connected blocks only the first time reached; skipped every time after.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/subroutine_define.png?v=1" width="236" alt="Subroutine mySubroutine ?">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/subroutine_call.png?v=1" width="288" alt="Call No subroutines defined">
 
-<a id="define-function"></a>**Define function** / **function parameter** / **return [value]** / **call function (statement)** / **call function (value)** — defines and calls a reusable block that accepts arguments and can return a value.
+**Define subroutine** / **Call subroutine** — defines and calls a reusable, parameterless block of code.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/function_define.png?v=1" width="201" alt="Function myFunction ?">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/function_param_get.png?v=1" width="226" alt="Function argument 1">  
@@ -884,25 +882,27 @@ In the editor's emulators the memory lasts until the page is closed; a real Atar
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/function_call_statement.png?v=1" width="532" alt="Call function No functions defined 0 ? ? ? ? ?">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/function_call.png?v=1" width="540" alt="Call function No functions defined 0 ? ? ? ? ?">
 
-**[Comment text]** — inserts a comment into the generated code; no effect on the game.
+<a id="define-function"></a>**Define function** / **function parameter** / **return [value]** / **call function (statement)** / **call function (value)** — defines and calls a reusable block that accepts arguments and can return a value.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_comment.png?v=1" width="159" alt="Add Comment">
 
-**[Comment text]** (wrapper) — groups connected blocks under a comment label; everything inside still runs normally.
+**[Comment text]** — inserts a comment into the generated code; no effect on the game.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_comment_wrapper.png?v=1" width="159" alt="Add Comment ?">
 
-**Return from subroutine** — Ends the subroutine this block is in and goes back to the "Call" block that ran it (batari Basic return). A subroutine also returns by itself after its last block.
+**[Comment text]** (wrapper) — groups connected blocks under a comment label; everything inside still runs normally.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/subroutine_return.png?v=2" width="253" alt="Return from subroutine">
 
-**Label [name]** — A named place in the code that a "Go to label" block can jump to, with the blocks inside it. The code goes on with the blocks inside the label and then with the blocks after it. The jump and the label have to be in the same event, subroutine or function.
+**Return from subroutine** — Ends the subroutine this block is in and goes back to the "Call" block that ran it (batari Basic return). A subroutine also returns by itself after its last block.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/label_define.png?v=1" width="148" alt="Label myLabel ?">
 
-**Go to label [name]** — Jumps to a "Label" block in the same event, subroutine or function (batari Basic goto). Put it at the end of a stack, often inside an "if".
+**Label [name]** — A named place in the code that a "Go to label" block can jump to, with the blocks inside it. The code goes on with the blocks inside the label and then with the blocks after it. The jump and the label have to be in the same event, subroutine or function.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/label_goto.png?v=2" width="333" alt="Go to label No labels defined">
+
+**Go to label [name]** — Jumps to a "Label" block in the same event, subroutine or function (batari Basic goto). Put it at the end of a stack, often inside an "if".
 
 ## Prefabs
 
