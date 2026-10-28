@@ -548,6 +548,16 @@ If the direction is a Fire angle and **Bounce** has just turned the object aroun
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/screen_shake.png?v=1" width="319" alt="Shake screen for 20 frames">
 
+## Scene
+
+The scenes are made on the [Scene tab](Scene): each holds a playfield and the sprites placed on it, with their positions, colors, widths and animations. The Scene category has two blocks that put a scene on the screen.
+
+**Set scene [scene]** — puts the chosen scene on the screen: its playfield, and each sprite it holds with its position, color, width, animation, direction and whether it is hidden. The list shows the project's scenes and follows renaming, adding and deleting. A sprite that the scene does not hold is left as it was. When the project is built the block is replaced by the ordinary Playfield and Sprites blocks that do the same, so it costs the same ROM as writing them by hand.
+
+**Set scene by ID [n]** — the same, for the scene whose card on the [Data](Data) tab has the number n (the ID badge on the scene's card). n is a number, so it can come from a variable or a calculation, for example the number of the stage the player has reached.
+
+Use them where a stage or a menu starts: in an event such as "Gameplay start", or when the game state changes.
+
 ## Score
 
 **Score** / **Score set to [n]** / **Score change by [n]** — reads, sets, or adds to the six-digit score.
