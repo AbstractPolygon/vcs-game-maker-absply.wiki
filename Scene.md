@@ -1,4 +1,4 @@
-The Scene tab (alpha) sets up a stage, a level or a menu: choose a playfield, then place the project's sprites on it with the mouse and give each its color, width and animation. A scene is put on the screen with one block.
+The Scene tab (alpha) sets up a stage, a level or a menu: choose a playfield, then place the project's sprites on it and give each a color (optional), width and animation. A scene is put on the screen with one block.
 
 Each scene is kept as a card on the [Data](Data) tab, in a layout that works for any kind of game, so the same kind of data holds a stage, a level or a menu. When the project is built, a "Set scene" block is replaced by the ordinary blocks that set the playfield and the sprites, so a scene costs the same ROM as the same blocks written by hand.
 
