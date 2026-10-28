@@ -725,7 +725,7 @@ Use them where a stage or a menu starts: in an event such as "Gameplay start", o
 
 ### AtariVox speech
 
-The AtariVox is a speech chip (the SpeakJet) in the Player 2 controller port. These blocks make a game talk through it. The preview speaks in both emulators (the speech chip is emulated in each): the AtariVox is plugged in for you while the loaded ROM has a speech block, or turn on **AtariVox** in the [Emulator settings](Emulator#emulator-settings) yourself for a ROM made some other way. The Player 2 joystick can not be used with an AtariVox in the port.
+The [AtariVox](https://store.atariage.com/products/atarivox-speech-synthesizer) is a speech chip (the SpeakJet) in the Player 2 controller port. These blocks make a game talk through it. The preview speaks in both emulators (the speech chip is emulated in each): the AtariVox is plugged in for you while the loaded ROM has a speech block, or turn on **AtariVox** in the [Emulator settings](Emulator#emulator-settings) yourself for a ROM made some other way. The Player 2 joystick can not be used with an AtariVox in the port.
 
 A phrase goes out to the chip one byte a frame while the game runs on; the block returns at once. Each saying block has a choice: **now** stops what is being sent and says the new phrase at once, **after the current phrase** waits for the phrase being sent and the one waiting (a queue of two; a third is dropped). The speech blocks of a project together can have at most 254 different phrases.
 
