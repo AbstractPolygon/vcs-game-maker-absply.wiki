@@ -15,6 +15,7 @@ The top toolbar shows each tab's name under its icon, and the left sidebar can b
 - **[Title](Title)** — full-screen bitmap title screen pages, drawn with the Titlescreen Kernel.
 - **[Sprites](Sprites)** — the shared pool of Player 0/Player 1 sprite animations.
 - **[Playfield](Background)** — playfield graphics your game can display (this tab was called Background in earlier versions).
+- **[Scene](Scene)** — scenes that put a playfield and sprites on the screen with one block (alpha).
 - **[Sound](Sound)** — sound effect presets your game can play, or use as Music tab instruments.
 - **[Music](Music)** — songs, patterns, and instrument tracks your game can play.
 - **[Score](Score)** — the six-digit score display's font and background color.
