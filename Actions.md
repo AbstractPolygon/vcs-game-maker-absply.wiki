@@ -723,6 +723,24 @@ Use them where a stage or a menu starts: in an event such as "Gameplay start", o
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/simple_sound_set.png?v=1" width="515" alt="Play sound 0/11 No sound (silent). with frequency 31 , volume 15 and duration 20 on Ch0">
 
+### AtariVox speech
+
+The AtariVox is a speech chip (the SpeakJet) in the Player 2 controller port. These blocks make a game talk through it. The preview plays the speech by running the gopher2600 emulator, which emulates the chip: it is switched on for you while the loaded ROM has a speech block (or turn on **AtariVox** in the [Emulator settings](Emulator#emulator-settings) yourself). 6502.ts has no AtariVox, so it stays silent there. The Player 2 joystick can not be used with an AtariVox in the port.
+
+A phrase goes out to the chip one byte a frame while the game runs on; the block returns at once. Saying a new phrase starts it over. All the speech of a project together takes at most 254 bytes of ROM.
+
+**AtariVox say text [message]** — speaks a message of the [Text](Text) tab. The text is turned into speech sounds when the project is built, by rules for English (numbers are spoken as words, a comma is a short pause and a full stop a longer one). Most plain words are understood, but not all of them.
+
+**AtariVox say phonemes [words]** — speaks a phrase typed as SpeakJet words separated by spaces, for a phrase that has to be exactly right:
+- **Allophones**, the sounds of speech (IY, IH, EH, AY, UW, OWWW, MM, SO, HE and so on; HE EH LE OWWW is "hello"), and **sound effects** (R0 to R9 robot, A0 to A9 alarm, B0 to B9 beeps, C0 to C9 biological, D0 to D11 tones, M0 sonar ping, M1 pistol shot, M2 "wow"). The sounds are listed in the SpeakJet manual.
+- **Pauses and changes of the speech**: PAUSE30, PAUSE60, PAUSE90, PAUSE200, PAUSE700, PAUSE1000, FAST, SLOW, STRESS, RELAX.
+- **VOLUME n, SPEED n, PITCH n, BEND n, DELAY n**, with a number from 0 to 254 after them.
+- **#n** for any byte (0 to 254) as it is.
+
+**AtariVox stop sending speech** — stops sending the rest of the phrase. What the chip has already been sent is still spoken.
+
+**AtariVox is still being sent a phrase** — true while the bytes of a phrase are still going to the chip (it may go on speaking a little after that).
+
 ## Music
 
 **Play song [name]** — starts/restarts a Music tab song. Plays once and stops if Loop is off.
