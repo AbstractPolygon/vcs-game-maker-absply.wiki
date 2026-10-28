@@ -36,6 +36,7 @@ The **keyboard mapping icon** opens the keyboard mapping dialog, where you can r
 The **gear icon** (right of the keyboard mapping icon) opens **Emulator Settings**, kept as an app setting (not in the project file):
 
 - **Emulator** — 6502.ts or gopher2600. Both play Keypad Controllers on either port: with a keypad plugged into a port (switched automatically when your project uses Keypad blocks), the keys bound to its digits are the keypad's buttons.
+- **AtariVox (speech) in the Player 2 port** — for ROMs that speak through an AtariVox. Turning it on runs the gopher2600 emulator, which emulates the SpeakJet speech chip, and the speech plays beside the console's sound. The Player 2 joystick is replaced while it is on.
 - **TV signal** — Off (raw pixels), Composite or S-Video.
 - **Phosphor glow**, **Scanlines** and **Gamma** — sliders for the lingering of bright pixels, the dark gaps between scanlines and the brightness curve. The effects cost nothing while they are all off.
 - **Scaling** — Sharp pixels, Smooth, or Quasi-integer (sharp, even pixels).
@@ -64,7 +65,7 @@ While a ROM compiles, the emulator and its sound stop until the build finishes.
 ## The game screen
 <img width="436" height="455" alt="image" src="images/48d40639-3b53-4977-8042-f9b1a3b30d28.png" />
 
-The live emulator display itself. Below the screen are buttons representing the 2600's switches: **Power** (turns green while on), **Color/B&W**, **P1/P2 difficulty**, and **Select**/**Reset**.
+The live emulator display itself. The picture is shown 4:3, as an NTSC TV shows it, in both emulators. Below the screen are buttons representing the 2600's switches: **Power** (turns green while on), **Color/B&W**, **P1/P2 difficulty**, and **Select**/**Reset**.
 
 ## ROM buttons
 

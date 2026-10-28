@@ -4,12 +4,17 @@ The Score tab controls the standard six-digit score display: which font it uses 
 
 ## Score font
 
-- **Score font** — a dropdown of built-in presets, plus:
-  - **Default** — a fixed, built-in font. Nothing to edit here.
+- **Primary score font** — a dropdown of built-in presets (Default and the named fonts 21stcentury, alarmclock, handwritten, interrupted, retroputer, whimsey and tiny), plus:
+  - **Default** — the built-in font.
   - **Squish (compact - shrinks the score row)** — a fixed, built-in compact font that shrinks the score row to make room for the Text Minikernel's text lines underneath it. Offered even if you're not using the Text Minikernel.
   - **Custom (drawn below)** / **Squish Custom (compact - drawn below)** — draw custom digits using the pixel grids that appear below. Squish Custom starts from Squish's compact digit shapes and uses a shorter (5-row instead of 8-row) grid, since Squish never reads the top 3 rows at runtime.
 
-Only Custom and Squish Custom show the digit-drawing editors - every preset (including plain Squish) is a fixed bitmap with nothing to edit.
+Every font can be redrawn in the digit-drawing editors below; what you draw is kept for the selected font only (the dropdown marks it "(edited)"), and the reset button brings back its original digits.
+
+- <a id="secondary-score-font"></a>**Secondary score font** — a second font the score can switch to while the game runs. **None** (the default) uses only the primary font; otherwise pick **Default**, one of the named fonts, or **Custom**. The **Score set font to [primary/secondary]** block on the Actions tab switches the score digits to the chosen font at once (it does nothing without a secondary font), for example to show a bonus round or a power-up in another style.
+  - The secondary font has the ten digits only, and the two fonts share one page of ROM, so adding it costs very little.
+  - With a secondary font chosen, the **Edit primary / Edit secondary** buttons appear above the digit editors to pick which of the two fonts you are drawing, and **Use extra glyphs (10-15)** is turned off.
+  - Not available with the Squish fonts or the DPC+ kernel (the dropdown is disabled).
 
 - **Score background color** — the score row's background color, independent of the playfield. Click "Use background color" to instead always track the live background color, including any runtime changes from a "Background: set color" block, rather than a fixed color. Only takes effect when the Text Minikernel is in use elsewhere in the project (e.g. a "Show text" block) - the standard score bar's background is otherwise fixed at compile time regardless of this setting. With the DPC+ kernel the setting always takes effect, and a "Score set background color" block changes it while the game runs.
 - **Add score padding** (Custom/Squish Custom only) — 0, 1, or 2 extra scanlines of the score row's background color, drawn right after the score digits finish and before whatever draws next.
@@ -17,7 +22,7 @@ Only Custom and Squish Custom show the digit-drawing editors - every preset (inc
 
 ## Drawing custom digits
 
-With Custom or Squish Custom selected:
+The digit editors (Custom and Squish Custom show them at once; the other fonts show them too, to redraw):
 
 <img alt="image" src="images/646384f2-c775-4fbf-93d4-4884b44dd521.png" width="800" />
 

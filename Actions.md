@@ -522,6 +522,8 @@ If the direction is a Fire angle and **Bounce** has just turned the object aroun
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll.png?v=2" width="1011" alt="Playfield scroll ↑ Up false stop at top/bottom edge false scroll playfield colors false scroll background colors">
 
+**Playfield transition to [background] scrolling [Up/Down]** — scrolls another background in over the one showing, a row at a time, instead of swapping to it. The block only starts the transition: each **Playfield scroll** block that moves the same way (Up or Down, 1x or 2x) then brings in one more row of the new background, and once its rows have filled the screen it is the background showing and scrolling carries on through it. Up brings the new background in from the bottom, Down from the top. Scrolling the other way waits until the transition is over, and "stop at top/bottom edge" is not checked during it. With "scroll playfield colors" the row colors change over to the new background when the transition is complete. The standard kernel only (DPC+ ignores the block). The backgrounds should have the same height. Using the block makes every background of the project go through the row-loading routine, which costs a little ROM and RAM.
+
 **Set playfield scroll to row [n]** — starts or jumps the scroll at row n of a background taller than the screen (0 = top, clamped to the last scrollable row).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_set_row.png?v=2" width="344" alt="Set playfield scroll to row 0">
