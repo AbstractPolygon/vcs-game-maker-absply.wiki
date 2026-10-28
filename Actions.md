@@ -727,9 +727,13 @@ Use them where a stage or a menu starts: in an event such as "Gameplay start", o
 
 The AtariVox is a speech chip (the SpeakJet) in the Player 2 controller port. These blocks make a game talk through it. The preview speaks in both emulators (the speech chip is emulated in each): the AtariVox is plugged in for you while the loaded ROM has a speech block, or turn on **AtariVox** in the [Emulator settings](Emulator#emulator-settings) yourself for a ROM made some other way. The Player 2 joystick can not be used with an AtariVox in the port.
 
-A phrase goes out to the chip one byte a frame while the game runs on; the block returns at once. Saying a new phrase starts it over. All the speech of a project together takes at most 254 bytes of ROM.
+A phrase goes out to the chip one byte a frame while the game runs on; the block returns at once. Each saying block has a choice: **now** stops what is being sent and says the new phrase at once, **after the current phrase** waits for the phrase being sent and the one waiting (a queue of two; a third is dropped). The speech blocks of a project together can have at most 254 different phrases.
 
-**AtariVox say text [message]** — speaks a message of the [Text](Text) tab. The text is turned into speech sounds when the project is built, by rules for English (numbers are spoken as words, a comma is a short pause and a full stop a longer one). Most plain words are understood, but not all of them.
+**AtariVox say text [message]** — speaks a message of the [Text](Text) tab. The text is turned into speech sounds when the project is built, by rules for English (numbers are spoken as words, a comma is a short pause and a full stop a longer one). Most plain words are understood, but not all of them. The play button on the block speaks the message in the editor. The [Text](Text#speech) tab can fix how a message or a word is spoken.
+
+**AtariVox say text card ID [number]** — speaks the Text card whose ID is the number (a number typed in the block, a variable or a calculation), so the program chooses which message while it runs. Every card of the project goes in the ROM as speech, so it takes more room than "say text". An ID no card has says nothing. The play button speaks the card when the ID is typed in the block.
+
+**AtariVox say number [value]** — speaks a number from 0 to 255 as words (a value or variable: the lives left, a level). The words for 0 to 99 and for 100 and 200 take about a kilobyte of ROM, once, however many of these blocks there are.
 
 **AtariVox say phonemes [words]** — speaks a phrase typed as SpeakJet words separated by spaces, for a phrase that has to be exactly right:
 - **Allophones**, the sounds of speech (IY, IH, EH, AY, UW, OWWW, MM, SO, HE and so on; HE EH LE OWWW is "hello"), and **sound effects** (R0 to R9 robot, A0 to A9 alarm, B0 to B9 beeps, C0 to C9 biological, D0 to D11 tones, M0 sonar ping, M1 pistol shot, M2 "wow"). The sounds are listed in the SpeakJet manual.
@@ -737,9 +741,21 @@ A phrase goes out to the chip one byte a frame while the game runs on; the block
 - **VOLUME n, SPEED n, PITCH n, BEND n, DELAY n**, with a number from 0 to 254 after them.
 - **#n** for any byte (0 to 254) as it is.
 
+**AtariVox set [volume / speed / pitch / bend] to [number]** — changes the voice for the phrases after it: volume 0 to 127, speed 0 to 127, pitch 0 to 255, bend 0 to 15. It goes in the queue like a phrase, so it comes in its place between phrases.
+
 **AtariVox stop sending speech** — stops sending the rest of the phrase. What the chip has already been sent is still spoken.
 
 **AtariVox is still being sent a phrase** — true while the bytes of a phrase are still going to the chip (it may go on speaking a little after that).
+
+#### AtariVox memory
+
+An AtariVox also holds a 32 KB memory chip (the same one as a SaveKey), for a high score or a setting kept between plays. A project with one of these blocks has the AtariVox plugged in for the preview.
+
+**AtariVox memory: save [value] in slot [number]** — keeps a byte (0 to 255) in a slot from 0 to 255. It waits for the chip to finish writing (a few milliseconds), so save at a quiet moment, not every frame.
+
+**AtariVox memory: load slot [number] into [variable]** — reads the byte of a slot into a variable. A memory that does not answer (no AtariVox plugged in) leaves the variable as it was. A slot never saved holds 255.
+
+In the editor's emulators the memory lasts until the page is closed; a real AtariVox keeps it.
 
 ## Music
 

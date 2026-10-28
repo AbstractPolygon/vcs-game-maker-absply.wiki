@@ -75,3 +75,11 @@ For a message with more than 2 lines (see "Multiline" above and the 240-characte
 ## Using text from your blocks
 
 See the [Actions tab's Text category](Actions#text) for every Text block: showing a message by name, ID, or free-typed text, with or without text scroll speed/pause, controlling an in-progress scroll (horizontal or, for multi-line messages, vertical), and setting/fading the Text Minikernel's row colors, scroll cursor, and end icon.
+
+<a id="speech"></a>
+## Speech (AtariVox)
+
+The AtariVox blocks in the Sound category ([Actions](Actions#atarivox-speech)) can speak a message. Each Text card has a **play button** in its top-right corner, to the right of the delete icon, that speaks the message in the editor.
+
+- **Spoken as** — the speech sounds the message is turned into, shown under the text. **Edit the generated words** lets you type the SpeakJet words yourself for a message that is not said right; the words are the same as in the "AtariVox say phonemes" block.
+- **Pronunciations** (below the cards) — a list for the whole project that overrides the rules, one line each as `WORD = SpeakJet words` (for example `OLYMPUS = AX LE IH MM PO AX SO`). Every message that has the word is spoken that way.
