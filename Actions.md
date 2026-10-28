@@ -741,11 +741,18 @@ A phrase goes out to the chip one byte a frame while the game runs on; the block
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_number.png?v=2" width="330" alt="AtariVox say number 10 now">
 
-**AtariVox say phonemes [words]** — speaks a phrase typed as SpeakJet words separated by spaces, for a phrase that has to be exactly right:
-- **Allophones**, the sounds of speech (IY, IH, EH, AY, UW, OWWW, MM, SO, HE and so on; HE EH LE OWWW is "hello"), and **sound effects** (R0 to R9 robot, A0 to A9 alarm, B0 to B9 beeps, C0 to C9 biological, D0 to D11 tones, M0 sonar ping, M1 pistol shot, M2 "wow"). The sounds are listed in the SpeakJet manual.
-- **Pauses and changes of the speech**: PAUSE30, PAUSE60, PAUSE90, PAUSE200, PAUSE700, PAUSE1000, FAST, SLOW, STRESS, RELAX.
-- **VOLUME n, SPEED n, PITCH n, BEND n, DELAY n**, with a number from 0 to 254 after them.
-- **#n** for any byte (0 to 254) as it is.
+**AtariVox say phonemes [words]** — speaks a phrase typed as SpeakJet words separated by spaces, for a phrase that has to be exactly right. The words are:
+
+| Kind | Words | What they do |
+| --- | --- | --- |
+| Allophones | IY, IH, EH, AY, UW, OWWW, MM, SO, HE and so on | The sounds of speech. HE EH LE OWWW is "hello". |
+| Sound effects | R0 to R9, A0 to A9, B0 to B9, C0 to C9, D0 to D11, M0, M1, M2 | R robot, A alarm, B beeps, C biological, D tones, M0 sonar ping, M1 pistol shot, M2 "wow". |
+| Pauses | PAUSE30, PAUSE60, PAUSE90, PAUSE200, PAUSE700, PAUSE1000 | A silence of that many milliseconds. |
+| Speech changes | FAST, SLOW, STRESS, RELAX | Change how the words after them are spoken. |
+| Settings | VOLUME n, SPEED n, PITCH n, BEND n, DELAY n | A number from 0 to 254 after the word. |
+| Any byte | #n | The byte n (0 to 254) as it is. |
+
+The sounds are listed in the SpeakJet manual.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say.png?v=2" width="454" alt="AtariVox say phonemes HE EH LE OWWW now">
 
