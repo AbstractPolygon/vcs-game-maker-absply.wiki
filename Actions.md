@@ -743,7 +743,7 @@ A phrase goes out to the chip one byte a frame while the game runs on; the block
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say.png?v=2" width="454" alt="AtariVox say phonemes HE EH LE OWWW now">
 
-**AtariVox say phonemes [words]** — speaks a phrase typed as sound words separated by spaces, for a phrase that has to be exactly right. The words are:
+**AtariVox say phonemes [words]** — speaks a phrase of sounds separated by spaces, for a phrase that has to be exactly right. The words are:
 
 | Kind | Words | What they do |
 | --- | --- | --- |
