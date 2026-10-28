@@ -725,7 +725,7 @@ Use them where a stage or a menu starts: in an event such as "Gameplay start", o
 
 ### AtariVox speech
 
-The [AtariVox](https://store.atariage.com/products/atarivox-speech-synthesizer) is a speech chip (the SpeakJet) in the Player 2 controller port. These blocks make a game talk through it. The preview speaks in both emulators (the speech chip is emulated in each): the AtariVox is plugged in for you while the loaded ROM has a speech block, or turn on **AtariVox** in the [Emulator settings](Emulator#emulator-settings) yourself for a ROM made some other way. The Player 2 joystick can not be used with an AtariVox in the port.
+The [AtariVox](https://store.atariage.com/products/atarivox-speech-synthesizer) is a speech chip in the Player 2 controller port. These blocks make a game talk through it. The preview speaks in both emulators (the speech chip is emulated in each): the AtariVox is plugged in for you while the loaded ROM has a speech block, or turn on **AtariVox** in the [Emulator settings](Emulator#emulator-settings) yourself for a ROM made some other way. The Player 2 joystick can not be used with an AtariVox in the port.
 
 A phrase goes out to the chip one byte a frame while the game runs on; the block returns at once. Each saying block has a choice: **now** stops what is being sent and says the new phrase at once, **after the current phrase** waits for the phrase being sent and the one waiting (a queue of two; a third is dropped). The speech blocks of a project together can have at most 254 different phrases.
 
@@ -743,7 +743,7 @@ A phrase goes out to the chip one byte a frame while the game runs on; the block
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say.png?v=2" width="454" alt="AtariVox say phonemes HE EH LE OWWW now">
 
-**AtariVox say phonemes [words]** — speaks a phrase typed as SpeakJet words separated by spaces, for a phrase that has to be exactly right. The words are:
+**AtariVox say phonemes [words]** — speaks a phrase typed as sound words separated by spaces, for a phrase that has to be exactly right. The words are:
 
 | Kind | Words | What they do |
 | --- | --- | --- |
@@ -753,8 +753,6 @@ A phrase goes out to the chip one byte a frame while the game runs on; the block
 | Speech changes | FAST, SLOW, STRESS, RELAX | Change how the words after them are spoken. |
 | Settings | VOLUME n, SPEED n, PITCH n, BEND n, DELAY n | A number from 0 to 254 after the word. |
 | Any byte | #n | The byte n (0 to 254) as it is. |
-
-The sounds are listed in the SpeakJet manual.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_voice.png?v=2" width="367" alt="AtariVox set volume (0-127) to 90">
 
@@ -770,7 +768,7 @@ The sounds are listed in the SpeakJet manual.
 
 #### AtariVox memory
 
-An AtariVox also holds a 32 KB memory chip (the same one as a SaveKey), for a high score or a setting kept between plays. A project with one of these blocks has the AtariVox plugged in for the preview.
+An AtariVox also holds a 32 KB memory chip, for a high score or a setting kept between plays. A project with one of these blocks has the AtariVox plugged in for the preview.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/avox_memory_save.png?v=2" width="402" alt="AtariVox memory: save 0 in slot 0">
 

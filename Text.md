@@ -81,5 +81,5 @@ See the [Actions tab's Text category](Actions#text) for every Text block: showin
 
 The AtariVox blocks in the Sound category ([Actions](Actions#atarivox-speech)) can speak a message. Each Text card has a **play button** in its top-right corner, to the right of the delete icon, that speaks the message in the editor.
 
-- **Spoken as** — the speech sounds the message is turned into, shown under the text. **Edit the generated words** lets you type the SpeakJet words yourself for a message that is not said right; the words are the same as in the "AtariVox say phonemes" block.
-- **Pronunciations** (below the cards) — a list for the whole project that overrides the rules, one line each as `WORD = SpeakJet words` (for example `OLYMPUS = AX LE IH MM PO AX SO`). Every message that has the word is spoken that way.
+- **Spoken as** — the speech sounds the message is turned into, shown under the text. **Edit the generated words** lets you type the sound words yourself for a message that is not said right; the words are the same as in the "AtariVox say phonemes" block.
+- **Pronunciations** (below the cards) — a list for the whole project that overrides the rules, one line each as `WORD = sound words` (for example `OLYMPUS = AX LE IH MM PO AX SO`). Every message that has the word is spoken that way.
