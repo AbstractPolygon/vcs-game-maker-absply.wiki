@@ -37,7 +37,7 @@ These work on every tab that has editable cards, graphics or tables (Title, Spri
 
 ## Graphic editors (Title, Sprites, Background and Score tabs)
 
-Tools and other keys on the [Graphic Editor Toolbar](Graphic-Editor-Toolbar):
+Tools and other keys on the [Graphic Editor Toolbar](Graphic-Editor-Toolbar). A tool's hotkey is a toggle: pressing it while the tool is active switches it off.
 
 | Hotkey | Tool or action |
 |---|---|

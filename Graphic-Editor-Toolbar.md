@@ -1,6 +1,6 @@
 <img alt="image" src="https://github.com/user-attachments/assets/26a0b25e-434e-41e7-9dae-42b8cf05e2a3" width="800" />
 
-This tool row appears on every tab with an editable graphics component. Every tool with a hotkey shows it in brackets, and the [Hotkeys](Hotkeys) page lists them all. Thin vertical dividers split it into sections, listed here from left to right. A tab can add extra controls to some of them, and the Sprites tab moves **Image files** to the left end of the row, before **History**.
+This tool row appears on every tab with an editable graphics component. Every tool with a hotkey shows it in brackets (a hotkey is a toggle: pressing it while its tool is active, the eyedropper for example, switches the tool off again), and the [Hotkeys](Hotkeys) page lists them all. Thin vertical dividers split it into sections, listed here from left to right. A tab can add extra controls to some of them, and the Sprites tab moves **Image files** to the left end of the row, before **History**.
 
 ## View
 

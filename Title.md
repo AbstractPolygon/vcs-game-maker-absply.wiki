@@ -1,4 +1,4 @@
-The Title tab holds one or more **title screen pages** — full-screen bitmap graphics drawn with the Titlescreen Kernel, typically used for a title/menu screen. Each page fits up to ~85 double-line rows or ~170 single-line rows.
+The Title tab holds one or more **title screen pages** — full-screen bitmap graphics drawn with the Titlescreen Kernel, typically used for a title/menu screen. Each page fits up to ~85 double-line rows or ~170 single-line rows. With the DPC+ kernel, a title screen that is too big for its bank is built in a compact way automatically: the 48x2 graphics share one setup routine (they start up to a line lower, and a page near the limit can lose its Title text), a list of row colors that is one color for every row takes one byte, and identical player sprite colors are stored once. A title screen that no enabled **Draw title screen** block uses is left out of the ROM.
 
 <img alt="image" src="https://github.com/user-attachments/assets/f0bb87ec-1ca0-480d-9096-db258099ba4b" width="800" />
 
