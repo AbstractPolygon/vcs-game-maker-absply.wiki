@@ -98,6 +98,10 @@ A sweep plays when the sound is played from a block and on the Music tab (a note
 
 Shapes the pitch over time like the volume Envelope shapes the volume. Switch **Frequency envelope** on, set the **Amount** (-31 to 31: how far the frequency moves at the peak; a positive number is a lower pitch) and the same Attack, Decay, Decay End, Sustain length, Release Start and Release as the volume envelope. The graph below it works the same way, with **Reset**, **Undo** and **Redo** (they share the volume envelope's history). The envelope's height is the part of the Amount the pitch has moved. The sweep, the frequency envelope and the arpeggio can all be on at once.
 
+## AtariVox cards
+
+With the AtariVox on (Options tab), the kind menu of a card also has **AtariVox**. Its **Plays** field chooses one of the 43 SpeakJet sound effects, or a **Voice** of the [Vox](Vox) tab, which makes it an instrument for the [Music tab](Music#voices-as-instruments). Importing a sound or song that uses the AtariVox turns the AtariVox on.
+
 ## DPC+ sounds {#dpc-sound}
 
 With the DPC+ kernel a sound card plays on the DPC+ sound chip instead of the TIA:

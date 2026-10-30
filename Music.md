@@ -89,7 +89,7 @@ Each pattern holds one or more instrument tracks - one row of notes per track, a
 - A radio button — selects this track as the one currently being edited in the piano roll below.
 - A color dot — this instrument's note color, set on its Sound tab card.
 - **Instrument** — which Sound tab preset this track plays. Only sounds tagged with the Instrument icon on the Sound tab show up in this dropdown.
-- **Channel** — which of the two sound channels (0 or 1) this track plays on.
+- **Channel** — which of the two sound channels (0 or 1) this track plays on. With the DPC+ kernel's sound chip the list also has channels 2 and 3: the chip's three voices are channels 0, 2 and 3, and channel 1 stays on the TIA (see [DPC+ music](#dpc-music) below).
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eye.svg?v=2" width="24" height="34" align="top" alt="eye icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eye-off.svg?v=2" width="24" height="34" align="top" alt="eye off icon">  
 **Show/Hide in piano roll** (eye icon) — hides this track's notes from the piano roll view without muting or deleting them.
@@ -148,6 +148,10 @@ The piano roll's toolbar, left to right:
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg?v=2" width="24" height="34" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg?v=2" width="24" height="34" align="top" alt="import icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg?v=2" width="24" height="34" align="top" alt="repeat icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg?v=2" width="24" height="34" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg?v=2" width="24" height="34" align="top" alt="play icon">  
 **Export pattern** (**Shift+E**) / **Import pattern** (**Shift+I**), **Loop**, **Stop** and **Play this pattern** (**Shift+Space**) — the same pattern controls as in the Pattern card, repeated here so they stay reachable while the Instruments section is expanded.
+
+## Voices as instruments
+
+With the AtariVox on (Options tab), a Sound tab card of the kind **AtariVox** can play a **Vox tab voice** as an instrument. Its channel list shows the AtariVox channel. A voice note holds a word or a few words: double-click it to type the text, with buttons that insert speech commands (FAST, SLOW, the pauses). The pitch of the note sets the voice's PITCH, so words can be sung, and the speech stops when the note ends. Only the notes C0 to B3 can be placed, as the chip's pitch ends there. One voice instrument plays on one channel in a song, and a song can hold up to 255 notes of it.
 
 ## DPC+ music
 

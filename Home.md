@@ -1,6 +1,6 @@
 # VCS Game Maker Documentation
 
-<sub>Version 0.53.9</sub>
+<sub>Version 0.53.10</sub>
 
 VCS Game Maker is a visual environment for building Atari 2600 games. Build your game's logic with [Blockly](https://www.blockly.com/) blocks, and behind the scenes VCSGM generates [batari Basic](https://github.com/batari-Basic/batari-Basic) source code (along with a bit of assembly), compiles it into an Atari 2600 ROM, and runs that ROM in a built-in emulator preview, using either [6502.ts](https://github.com/6502ts/6502.ts) or [Gopher2600](https://github.com/jetsetilly/gopher2600).
 
@@ -19,6 +19,7 @@ The top toolbar shows each tab's name under its icon, and the left sidebar can b
 - **[Sound](Sound)** — sound effect presets your game can play, or use as Music tab instruments.
 - **[Music](Music)** — songs, patterns, and instrument tracks your game can play.
 - **[Score](Score)** — the six-digit score display's font and background color.
+- **[Vox](Vox)** — AtariVox voices and the pronunciation dictionary (shown while the AtariVox is on, alpha).
 - **[Text](Text)** — text messages your game can display in place of the score, using the Text Minikernel.
 - **[Data](Data)** — fixed, read-only lookup tables your game logic can read from at runtime.
 - **[Generated](Generated)** — the batari Basic source code the app has generated from your project.
