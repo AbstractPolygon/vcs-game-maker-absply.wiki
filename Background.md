@@ -30,7 +30,7 @@ The Playfield tab (called Background in earlier versions) holds **background gra
 **Copy this background's image** / **Paste copied image onto this background** — copies (or pastes) the pixel data and, if per-row colors are on, the row colors too.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg?v=3" width="24" height="34" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg?v=3" width="24" height="34" align="top" alt="content paste icon">  
-**Copy this background's row colors only** / **Paste copied row colors only** — (only shown with per-row playfield colors enabled) copies just the color strip, leaving the pixel image alone. There are two pairs: the buttons marked **P** copy and paste the playfield row colors, the buttons marked **B** the background row colors.
+**Copy this background's row colors only** / **Paste copied row colors only** — (only shown with per-row playfield colors enabled) copies just the color strip, leaving the pixel image alone. Pasting also sets the number of color rows (**pf color rows** or **bg color rows**) the copied colors were made for. There are two pairs: the buttons marked **P** copy and paste the playfield row colors, the buttons marked **B** the background row colors.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
 **Delete this background** (or select it and press **Delete**) — asks for confirmation, then removes it. Only shown when there's more than one background in the project.
