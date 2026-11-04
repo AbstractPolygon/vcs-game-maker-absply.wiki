@@ -22,15 +22,26 @@ Under the card's name fields is the scene view with the sprites on it, and a pan
 - **Animation** (players) — which animation of the [Sprites](Sprites) tab the player shows. **Leave as it is** keeps whatever the player already shows.
 - **Width** — the sprite's width or copies: **Leave as it is**, or for a missile or the ball 1, 2, 4 or 8 pixels, or for a player one of its width and copies choices.
 - **Facing left** (players) and **Hidden** — flip the player's picture, or leave the sprite off the screen.
-- **Remove sprite** takes the selected sprite out of the scene.
+- **Remove sprite** takes the selected sprite out of the scene. A selected sprite, trigger or area can also be removed with the Delete key, and Undo and Redo bring it back.
+
+## Triggers
+
+**Add trigger** puts a rectangle on the scene view, to be dragged and resized like a sprite. A trigger does nothing by itself: the project's blocks act when a sprite comes into it. Give it a **name** (scenes can use the same name, an "Exit" in every scene, for example), and under **Triggered by** tick the sprites that can set it off. A trigger fires in the frame a sprite comes into the rectangle and not again until that sprite has gone out of it. A sprite that is inside a trigger when its scene is set up does not set it off before it has gone out. Triggers are only built into the ROM when a project has a block that uses one.
+
+## Offset areas
+
+**Add offset area** marks a rectangle of the playfield whose pixels move, the same movement as the Playfield offset block (see [Actions](Actions)), for a scene that has a moving belt or a drifting wall. **Pixels move** picks the direction (alternate rows, left, right, up, down and so on), **Whole playfield** moves all of it, and otherwise the rectangle is given by **From X / Y** and **To X / Y**. **How often** is every frame, or every 2, 4, 8 up to 256 frames, and **+ frames** shifts the frame it moves on, so areas that move at the same rate do not all move in the same frame. The area runs only while its scene is showing, and the scene card's picture shows where it is. **Remove offset area** takes it out.
 
 A scene only sets what it holds: a sprite that is not in the scene is left as it was.
 
 ## Blocks
 
-On the Actions tab, the **Scene** category has two blocks:
+On the Actions tab, the **Scene** category has these blocks:
 
 - **Set scene [scene]** — puts the chosen scene on the screen: its playfield and each of its sprites with their positions, colors, widths and animations. The list shows the scenes of the project and updates when a scene is renamed, added or deleted.
+- **On trigger [name]** — runs the blocks inside once when a sprite touches a trigger of the scene that is showing ("any trigger" runs for each). The trigger is picked by its name.
+- **On trigger number [n] of scene ID [id]** — the same for the trigger whose number (its place in the list on the scene card, from 1) and scene ID are given, which can be variables or calculations. A scene ID of 0 means the scene that is showing.
+- **Trigger [name] fired** — true for one frame when a sprite came into the trigger, to play a sound or change the score in an if block.
 - **Set scene by ID [n]** — the same, for the scene whose Data card has the number n (a number, so it can come from a variable or a calculation).
 
 Use them where a stage or a menu starts, for example in a "Title start" or "Gameplay start" event, or when the game state changes.
