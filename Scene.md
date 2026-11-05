@@ -42,6 +42,10 @@ On the Actions tab, the **Scene** category has these blocks:
 - **On trigger [name]** — runs the blocks inside once when a sprite touches a trigger of the scene that is showing ("any trigger" runs for each). The trigger is picked by its name.
 - **On trigger number [n] of scene ID [id]** — the same for the trigger whose number (its place in the list on the scene card, from 1) and scene ID are given, which can be variables or calculations. A scene ID of 0 means the scene that is showing.
 - **Trigger [name] fired** — true for one frame when a sprite came into the trigger, to play a sound or change the score in an if block.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_on.png?v=3" width="273" alt="On trigger any trigger">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_on_by_number.png?v=3" width="407" alt="On trigger number 1 of scene ID 0">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_fired.png?v=3" width="309" alt="Trigger any trigger fired">
 - **Set scene by ID [n]** — the same, for the scene whose Data card has the number n (a number, so it can come from a variable or a calculation).
 
 Use them where a stage or a menu starts, for example in a "Title start" or "Gameplay start" event, or when the game state changes.

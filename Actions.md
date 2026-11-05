@@ -240,7 +240,7 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 **Set angle manually**: tick it to show a number input (0-7, or 0-15 when the Fire block uses 16 directions, clockwise from Up). A fired missile or ball then leaves the surface at that angle instead of the automatic reflection. It applies to collision bounces only, not to "off screen edges". Untick it and the reflection is automatic again.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_seek_to.png?v=1" width="676" alt="Seek Player 0 to X 0 Y 0 at speed 1 throttle movement false">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_seek_to.png?v=3" width="877" alt="Move Player 0 to X 80 Y 50 at speed 1 throttle movement false one axis at a time false">
 
 <a id="seek"></a>**Move [Player 0/1 / Missile 0/1 / Ball] to X [x] Y [y] at speed [n]** (called Seek in older versions) — moves the object toward a target at up to "speed" px/frame per axis, stopping on arrival. "Throttle movement" (with "every X frames") paces the movement to that rate. **One axis at a time** makes it move along X until it is in the target column, then along Y, never both in the same frame (unticked, it moves both together and arrives diagonally).
 
@@ -308,13 +308,13 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 **Key ID pressed on Keypad 0/1** — the ID of whichever key is held (1-9, then *=10, 0=11, #=12), or 0 if none.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_get.png?v=1" width="400" alt="Collided Player 0 and Player 0">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_get.png?v=3" width="629" alt="Collided Player 0 and Player 0 false use box whole sprite">
 
 **Collided [object] and [object] [ ] use box [whole sprite / 8x8 / 8x4 / 8x2]** — checks whether two objects collided (Player 0/1, Missile 0/1, Ball, Playfield). With **use box** ticked, a player and the Playfield are tested with the player's whole box (its full width and height, whatever pixels are lit in it) instead of the hardware flag; the answer is as of the end of the last frame. The last list picks the part of the sprite that is tested: **whole sprite**, or only its lowest 8, 4 or 2 lines (**8x8**, **8x4**, **8x2**), all of its width (double and quad wide too), for its feet. With the DPC+ kernel the dropdowns also list Players 2 to 9. The hardware flag of DPC+ Player 1 stands for all the virtual sprites (Players 1 to 9) at once, so a project that uses any of Players 2 to 9 compares Player 1 (and Players 2 to 9) by their boxes: for the Playfield with the box test, for another player or a missile or the ball with the boxes (and the hardware flag of the missile or the ball), again as of the end of the last frame.
 
 <a id="sprite-overlap"></a>**Sprite [object] and [object] overlap [starts / stops]** — true for exactly one frame: the frame in which the two sprites begin to overlap (**starts**), or stop overlapping (**stops**). Use it in an if block to react to the moment of contact or of leaving, once, instead of on every frame the sprites touch. Pick the two sprites in the dropdowns (Player 0/1, Missile 0/1, Ball; with the DPC+ kernel also Players 2 to 9). The sprites overlap when their boxes touch: a player's box is its whole width and height, including the right half of a 16 pixel wide player and the copies of a player with copies. The answer is as of the end of the last frame. Use one block for each pair of sprites; each block takes two bits of memory, which are shared with other blocks of its kind. It is in the Input group of the block list, next to Collided.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_check_position.png?v=2" width="805" alt="Undo last move for Player 0 if it collided with Playfield, going back 1 frame">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_check_position.png?v=3" width="1027" alt="Undo last move for Player 0 if it collided with Playfield, going back 1 frame using the whole sprite">
 
 <a id="undo-last-move"></a>**Undo last move for [Player] if it collided with Playfield, going back [1 frame / 2 frames] using the [whole sprite / 8x8 / 8x4 / 8x2]** — reverts the player's position if it collided with the playfield last frame. Going back 2 frames puts the player where it was two frames ago instead of one (it takes two more variables). Place before whatever moves the player. The last list works as on the Collided block: it can test only the lowest 8, 4 or 2 lines of the player, so the player can walk past things that are higher up. When several of these blocks are for the same player, the whole sprite is used unless every one says 8x8, 8x4 or 8x2 (the most lines of them is used).
 
@@ -343,6 +343,8 @@ Straight up, down, left or right movement flips just that direction. At an angle
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/random_range_get.png?v=1" width="173" alt="Random 0 to 1">
 
 **Random [range]** — a random number within a preset range.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/random_between_get.png?v=3" width="254" alt="Random from 1 to 6">
 
 **Random from [min] to [max]** — a random number from the first number to the second, both included, each equally likely (numbers up to 255; if the first is bigger than the second they swap places). It takes a few steps to work out, so a block that runs every frame is better off with one of the quicker Random blocks when a power of two range is enough.
 
@@ -461,9 +463,15 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 **Playfield area from X [x1] Y [y1] to X [x2] Y [y2] is clear** — true when every playfield pixel in the rectangle between the two corners is off, for example to see whether all the bricks in a block have been cleared. X is the column (0-31) and Y the row, the same numbers as **Playfield get pixel**. The corners can be given in either order, and any part of the rectangle outside the playfield is ignored. It reads the pixels one by one (and stops at the first lit one), so a big area takes a while: use it now and then, such as when a brick is cleared, not on every frame. It uses one variable and can't be used inside a custom function.
 
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_area.png?v=3" width="584" alt="Playfield Set area from X 0 Y 0 to X 3 Y 3">
+
 **Playfield [Set / Clear / Flip] area from X [x1] Y [y1] to X [x2] Y [y2]** — sets, clears or flips every playfield pixel in the rectangle between the two corners (columns 0 to 31 and rows from 0, the same numbers as Playfield get pixel). The corners can be given in either order, and any part of the rectangle outside the playfield is ignored. It draws a row at a time, so a big area takes a while. It can't be used inside a custom function.
 
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_circle.png?v=3" width="875" alt="Playfield Set circle at X 16 Y 5 radius 4 padding the same on all sides 0 left 0 right 0 top 0 bottom 0">
+
 **Playfield [Set / Clear / Flip] circle at X [x] Y [y] radius [r] padding [the same on all sides / separate for each side]** — sets, clears or flips every playfield pixel within the radius (in playfield pixels, up to 15) of the center column and row. A pixel is in the circle when its distance from the center is no more than the radius, and any part of the circle outside the playfield is ignored. The padding is how many columns at the left and right of the playfield, and how many rows at the top and bottom, the block leaves alone: 0 draws to the edges. It can be one number for all the sides or a number for each (left, right, top, bottom). It draws a row at a time, so a big circle takes a while. It can't be used inside a custom function.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll_reset.png?v=3" width="255" alt="Reset playfield scroll">
 
 **Reset playfield scroll** — moves the scroll back to the top row of the background, as it is when a background is switched to (the same as Set playfield scroll to row 0). It only does something for a background taller than the screen, and works whether it comes before or after a Set background block in the same event.
 
