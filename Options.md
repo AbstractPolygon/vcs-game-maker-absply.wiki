@@ -55,6 +55,8 @@ Setting the kernel to **DPC+** (an ARM coprocessor cartridge, run in the 6502.ts
 
 **Optimize for speed** — May increase speed, particularly of multiplication and division, at the cost of a larger compiled size.
 
+**Harmony cart fix (DPC+)** — On by default. Puts `temp1=temp1` right after each bank declaration of a DPC+ program, as the batari Basic documentation asks: without it the Harmony cartridge's bank switch detection can misfire on real hardware. It costs a few bytes in each bank, so it can be turned off for a game that is not played on a Harmony cartridge. Only shown while the kernel is DPC+.
+
 <a id="show-cpu-cycles"></a>**Show remaining CPU cycles as the score** — A debugging aid: displays an estimate (accurate to roughly ±64 cycles) of how many machine cycles are left in the current frame, shown using the score digits. White means positive (cycles to spare); red means negative (over budget). Only measures up to about ±2000 cycles — a bigger deficit may show garbage or crash. Has no effect while a [Title](Title) screen is being shown - it only overlays the standard game kernel's score drawing, which a title screen never calls.
 
 ## VCSGM Options

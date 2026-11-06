@@ -3,6 +3,7 @@
 The panel across the bottom of the app is a live log of what's happened recently: each stage of your last ROM build, any error that stopped it, and confirmations for other app actions like saving or importing a project.
 
 - <a id="resize-console"></a>Drag the strip along its top edge to resize the pane taller or shorter.
+- Two buttons in the top right corner, in the style of the graphic editor's toolbar buttons, **clear** the log and **save** it to a text file.
 - It scrolls independently of the rest of the app, so you can keep it open while working.
 
 ## What shows up here
@@ -11,7 +12,7 @@ Every click of **Update ROM** (on the [Emulator](Emulator) pane) clears this log
 
 - Bold "stage" lines mark major steps - generating bBasic code from your blocks, preprocessing, compiling to assembly, assembling the ROM, and a final "Build succeeded" line with the total build time.
 - Plain lines fill in extra detail along the way - e.g. which bank layout is being tried, or a note that an optimization pass was skipped and why.
-- If your project needs more ROM banks than fit in one attempt, you may see it retry with a different bank layout - this is normal, and the log lists each attempt.
+- If your project needs more ROM banks than fit in one attempt, you may see it retry with a different bank layout - this is normal, and the log lists each attempt, says which bank was over capacity and how many bytes the other banks have left. If no layout fits, the error starts with the plain reason.
 
 ## App messages
 

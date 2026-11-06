@@ -464,9 +464,16 @@ Straight up, down, left or right movement flips just that direction. At an angle
 
 **Playfield area from X [x1] Y [y1] to X [x2] Y [y2] is clear** — true when every playfield pixel in the rectangle between the two corners is off, for example to see whether all the bricks in a block have been cleared. X is the column (0-31) and Y the row, the same numbers as **Playfield get pixel**. The corners can be given in either order, and any part of the rectangle outside the playfield is ignored. It reads the pixels one by one (and stops at the first lit one), so a big area takes a while: use it now and then, such as when a brick is cleared, not on every frame. It uses one variable and can't be used inside a custom function.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_area.png?v=3" width="584" alt="Playfield Set area from X 0 Y 0 to X 3 Y 3">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_area.png?v=4" width="603" alt="Playfield Set area from X 0 Y 0 to X 3 Y 3">
 
-**Playfield [Set / Clear / Flip] area from X [x1] Y [y1] to X [x2] Y [y2]** — sets, clears or flips every playfield pixel in the rectangle between the two corners (columns 0 to 31 and rows from 0, the same numbers as Playfield get pixel). The corners can be given in either order, and any part of the rectangle outside the playfield is ignored. It draws a row at a time, so a big area takes a while. It can't be used inside a custom function.
+**Playfield [Set / Clear / Flip] area [from / centered at] ...** — sets, clears or flips every playfield pixel in a rectangle (columns and rows are numbered from 0, the same numbers as Playfield get pixel). The mode in the middle of the block picks how the rectangle is given:
+
+- **from** X [x1] Y [y1] **to** X [x2] Y [y2] — the rectangle between the two corners, which can be given in either order.
+- **centered at** X [x] Y [y] **width** [w] **height** [h] — a rectangle of that width and height with the column and row in the middle of it (an even width or height has the extra pixel to the right or below). Its **padding** is how many columns at the left and at the right of the playfield, and how many rows at the top and at the bottom, it leaves alone (0 draws to the edges), one number for all the sides or one for each side.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_area_centered.png?v=1" width="1000" alt="Playfield Set area centered at X 16 Y 10 width 6 height 4 padding 0">
+
+Any part of the rectangle outside the playfield is ignored. It draws a row at a time, so a big area takes a while. It can't be used inside a custom function.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_circle.png?v=3" width="875" alt="Playfield Set circle at X 16 Y 5 radius 4 padding the same on all sides 0 left 0 right 0 top 0 bottom 0">
 
