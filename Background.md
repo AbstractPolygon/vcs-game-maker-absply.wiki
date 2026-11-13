@@ -37,6 +37,17 @@ The Playfield tab (called Background in earlier versions) holds **background gra
 
 <a id="preview-background"></a>The **Play** button on a background card (left of the delete button) previews just that background in the emulator, without building or changing your ROM. The background's name is shown on the first line of the Text Minikernel.
 
+## Tiles
+
+With **Keep backgrounds as tiles** on (Options tab), the Playfield tab has a **Tiles (beta 0.5)** section above the backgrounds. A tile is a piece of a playfield column (8 pixels wide, or 4 with 4-pixel tiles) a number of rows tall; a background kept as tiles is a map of tile numbers, and a tile used many times is in the ROM once.
+
+- **Playfield to tiles** — makes the tiles from the backgrounds and converts the backgrounds to them in one step. A popup asks for the **Tile width** (8, 16 or 32 pixels), the **Height** (Best, the height that takes the fewest bytes, or 1 to 32 rows), **Replace existing tiles**, and **Try 4-pixel tiles**: with it ticked the build also tries tiles 4 pixels wide (8 tile numbers a row) and keeps them when they take fewer bytes. On DPC+ a pattern and its mirror image are one tile, flipped. The standard kernel's tall scroll keeps 8-pixel tiles.
+- **Back to pixels** — keeps the backgrounds as pixels again (they look the same), and asks whether to delete the tiles.
+- **Stamp** (in the toolbar) — select a tile and click a background card to put it in a cell; **Flip** (**X**) stamps it flipped left to right. A background converted to tiles shows each cell's tile number, and drawing in a cell changes its tile everywhere it is used.
+- **Set height** (**H**) on a tile sets the rows of every tile. The tiles have a separate zoom: below 100% they are a sheet with no cards.
+
+The tiles are numbered in the order shown, for the **Set playfield tile** block. Tiles nothing can place are left out of the ROM. On DPC+ the build keeps tiles only when they take fewer bytes than the rows (with their part of the coprocessor's program); **Keep backgrounds as runs** may be chosen instead when it is smaller still.
+
 ## Per-row playfield colors
 
 If the Options tab's "per-row playfield colors" (pfcolors) setting is enabled, each background gets its color strip alongside the pixel grid, one color per row. Use the quick color palette above the list to pick a color, then click a row's swatch to apply it, or click-and-drag across rows to paint several at once. The Eraser tool sets a row's color back to white. Turning this option off doesn't delete any colors already picked, they're kept in case pfcolors is turned back on later. On DPC+, **Enable per-row background colors** (Options tab) adds a second strip on the right for the color behind the playfield pixels on each row; rows nobody colored are black, so the pixels are easy to see, and the Eraser and **Clear** put those rows back to black. **Clear** resets both the pixels and the row colors back to their defaults.

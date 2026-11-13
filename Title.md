@@ -127,7 +127,7 @@ Give a graphic a "Window height" smaller than one frame's height, and only that 
 
 **Scroll title screen graphic [name] [Up/Down] by [n]** moves the window by n rows. With **stop at edge** checked (the default), it stops when the top of the graphic reaches the top of the window (offset 0) or the bottom of the graphic reaches the bottom of the window. For a graphic with several animation frames the edge is that of the frame currently showing. **When title screen scroll of [name] reaches the Top/Bottom** runs its blocks once each time a stop-at-edge scroll lands on that edge.
 
-Scrolling works alongside animation (above) on the same card - the card keeps cycling through its frames automatically on its own schedule while the scroll position independently slides the window within whichever frame happens to be showing.
+Scrolling works alongside animation (above) on the same card - the card keeps cycling through its frames automatically on a separate schedule while the scroll position independently slides the window within whichever frame happens to be showing.
 
 ## Using title screens from your blocks
 
