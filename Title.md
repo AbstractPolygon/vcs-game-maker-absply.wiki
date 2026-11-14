@@ -131,30 +131,93 @@ Scrolling works together with animation: the card keeps cycling its frames while
 
 ## Using title screens from your blocks
 
-On the Actions tab, the Title category has blocks for:
+On the Actions tab, the **Title** category has these blocks:
 
-- <a id="draw-title-screen"></a><img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_draw.png?v=2" width="361" alt="Draw title screen VCSGM Logo"><br>**Draw title screen** — draws the chosen page. Call it every frame while the page should be visible, e.g. from "Title screen update".
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_set.png?v=1" width="750" alt="Set title screen scroll position of No scrolling graphics configured to 0"><br>**Set title screen scroll position of [graphic] to [n]** — scrolls a graphic that has scrolling enabled.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_by.png?v=1" width="865" alt="Scroll title screen graphic No scrolling graphics configured Up by 1 stop at edge true"><br>**Scroll title screen graphic [graphic] [Up/Down] by [n]** (with a **stop at edge** checkbox) — moves a scrolling graphic from its current position.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_edge_reached.png?v=1" width="767" alt="When title screen scroll of No scrolling graphics configured reaches the Top ?"><br>**When title screen scroll of [graphic] reaches the [Top/Bottom]** — runs once when a stop-at-edge scroll reaches that edge.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_frame_set.png?v=2" width="935" alt="Set title screen graphic VCSGM Logo → 48x2 (ID:6) to frame 0 hold it false then loop"><br>**Set title screen graphic [graphic] to frame [n] hold it [ ] then [loop / play once]** — jumps a multi-frame graphic to a frame (0 = first). "Hold it" keeps that frame; otherwise it plays on, looping or once.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_animate.png?v=2" width="857" alt="Animate title screen graphic VCSGM Logo → 48x2 (ID:6) forward then loop"><br>**Animate title screen graphic [graphic] [forward / in reverse] then [loop / play once]** — restarts a multi-frame graphic's animation from its first (or last) frame and releases a held frame. It triggers only when it newly runs.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_animation_finished.png?v=2" width="793" alt="When title screen graphic VCSGM Logo → 48x2 (ID:6) animation finishes ?"><br>**When title screen graphic [graphic] animation finishes** — runs its blocks each time the animation finishes: every loop, or once when playing once.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_color_set.png?v=2" width="755" alt="Set title screen graphic Bricks Logo → 48x1 (ID:4) color to ( Color )"><br>**Set title screen graphic [graphic] color to [n]** — changes the color of a single-color (48x1) graphic.
-- **Set title screen graphic [graphic] picture background to [behind the picture / off / the full width]** — switches the picture background of a 48-wide graphic.
-- **Set title screen graphic [graphic] picture background color to [n]** — changes its color.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_bg_set.png?v=1" width="542" alt="Set title screen background color to ( Color )"><br><img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_bg_reset.png?v=1" width="369" alt="Reset title screen background color"><br>**Set title screen background color to [n]** / **Reset title screen background color** — changes the background color of every page while the title screen shows, and goes back to the page colors.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_color_fade.png?v=2" width="995" alt="Fade title screen graphic VCSGM Logo → 48x2 (ID:3) color to ( Color ) over 60 frames"><br>**Fade title screen graphic [graphic] color to [color] over [n] frames** — fades a 48x1 graphic's color, or a 48x2 graphic's row colors, toward the chosen color. Fade tables use ROM only when this block is used.
-- <a id="end-title-screen"></a><img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_end.png?v=1" width="202" alt="End title screen"><br>**End title screen** — stops the Title Screen Kernel and shows the regular game screen from the next frame. Only works in "Title screen update"; later title blocks then do nothing.
-- <a id="start-title-screen"></a><img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_start.png?v=1" width="220" alt="Start title screen"><br>**Start title screen** — restarts the title screen: the kernel draws again, title variables and flags reset, and "Title screen start" runs again. Does nothing inside "Title screen start".
-- **Set title screen player sprite frame to [n] then [loop / play once]** — chooses which frame (0 = first) of a "Player sprites" card's animation is displayed.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_draw.png?v=2" width="361" alt="Draw title screen VCSGM Logo">
 
-"Title screen start" resets every color, held frame, picture background and background color changed by these blocks. Title variables share slots with game variables, which are cleared when the game starts.
+**Draw title screen** — draws the chosen [Title](Title) tab page. Call every frame it should show; it takes over the whole frame.
 
-The Title Screen Kernel also works with the DPC+ kernel, where it uses some virtual sprite memory; set virtual sprites on the Options tab to 1 to free the most.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_frame_set.png?v=2" width="935" alt="Set title screen graphic VCSGM Logo → 48x2 (ID:6) to frame 0 hold it false then loop">
 
-The Titlescreen Kernel moves sprite positions while it draws. With no block that sets a sprite's position, gameplay starts with sprites at their new-project positions.
+**Set title screen graphic [graphic] to frame [n] hold it [ ] then [loop / play once]** — shows one frame of a graphic.
 
-Drawing a title screen takes over the whole frame, so don't draw backgrounds or sprites or call "Draw screen" in the same event.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_color_set.png?v=2" width="755" alt="Set title screen graphic Bricks Logo → 48x1 (ID:4) color to ( Color )">
 
-See the [Actions tab's Title category](Actions#title) for every Title block.
+**Set title screen graphic [graphic] color to [n]** — sets the graphic's color.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_box_set.png?v=2" width="846" alt="Set title screen graphic VCSGM Logo → 48x2 (ID:3) picture background to behind the picture">
+
+**Set title screen graphic [graphic] picture background to [...]** — sets the background behind a graphic.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_box_color_set.png?v=2" width="878" alt="Set title screen graphic VCSGM Logo → 48x2 (ID:3) picture background color to ( Color )">
+
+**...picture background color to [n]** — sets the color of that background.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_bg_set.png?v=1" width="542" alt="Set title screen background color to ( Color )">
+
+**Set title screen background color to [n]** — sets the screen background color.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_bg_reset.png?v=1" width="369" alt="Reset title screen background color">
+
+**Reset title screen background color** — puts the background color back.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_end.png?v=1" width="202" alt="End title screen">
+
+**End title screen** — ends the title screen (see [Title](Title#using-title-screens-from-your-blocks)).
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_start.png?v=1" width="220" alt="Start title screen">
+
+**Start title screen** — starts the title screen over.
+
+---
+
+### Animation
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_animate.png?v=2" width="857" alt="Animate title screen graphic VCSGM Logo → 48x2 (ID:6) forward then loop">
+
+**Animate title screen graphic [graphic] [forward / in reverse] then [loop / play once]** — plays a graphic's frames.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_animation_finished.png?v=2" width="793" alt="When title screen graphic VCSGM Logo → 48x2 (ID:6) animation finishes ?">
+
+**When title screen graphic [graphic] animation finishes** — runs once when a play once animation ends.
+
+---
+
+### Behaviors
+
+---
+
+#### Fade
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_color_fade.png?v=2" width="995" alt="Fade title screen graphic VCSGM Logo → 48x2 (ID:3) color to ( Color ) over 60 frames">
+
+**Fade title screen graphic [graphic] color to [color] over [n] frames** — fades a graphic's color.
+
+---
+
+#### Scroll
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_window_set.png?v=1" width="830" alt="Set title screen graphic window height to rows">
+
+**Set title screen graphic [graphic] window height to [n] rows** — sets how many rows a scrolling graphic shows at once, from 1 to its frame height.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_set.png?v=1" width="750" alt="Set title screen scroll position of No scrolling graphics configured to 0">
+
+**Set title screen scroll position of [graphic] to [n]** — scrolls a Title graphic with scrolling enabled. 0 is the top; animation keeps playing by itself.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_by.png?v=1" width="865" alt="Scroll title screen graphic No scrolling graphics configured Up by 1 stop at edge true">
+
+**Scroll title screen graphic [graphic] [Up/Down] by [n]** — scrolls a scrolling graphic up or down by n rows; with stop at edge on, it halts at the window edge.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_edge_reached.png?v=1" width="767" alt="When title screen scroll of No scrolling graphics configured reaches the Top ?">
+
+**When title screen scroll of [graphic] reaches the [Top/Bottom]** — runs once when a stop-at-edge scroll lands on the top or bottom edge.
+
+
+---
+
+### Sprites
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_player_frame_set.png?v=1" width="593" alt="Set title screen player 0 sprite frame to 0 then loop">
+
+**Set title screen player [0/1] sprite frame to [n] then [loop / play once]** — sets which frame of a Player sprites card shows; position it with the Player X/Y blocks.

@@ -117,11 +117,98 @@ With the DPC+ kernel a sound card plays on the DPC+ sound chip instead of the TI
 
 ## Using sounds from your blocks
 
-On the Actions tab, the Sound category has:
+On the Actions tab, the **Sound** category has these blocks:
 
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_play.png?v=2" width="565" alt="Play sound effect Kick on Ch0"><br>**Play sound effect [name] on [channel] [loop]** — plays a preset on channel 0 or 1; **loop** repeats it until stopped.
-- <a id="play-sound-type"></a><img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/simple_sound_set.png?v=2" width="656" alt="Play sound 0/11 No sound (silent). with frequency 31 , volume 15 and duration 20 on Ch0"><br>**Play sound [type] with frequency [n], volume [n] and duration [n] on [channel] [loop]** — plays a one-off sound without a preset.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_stop.png?v=1" width="299" alt="Stop sound on channel 0"><br>**Stop sound on [channel]** — silences the channel's sound, a loop included.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_max_volume.png?v=1" width="317" alt="Set max sound volume to 15"><br>**Set max sound volume to [0-15]** — the loudest volume any sound or note can play at (15 is no limit).
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_play.png?v=2" width="565" alt="Play sound effect Kick on Ch0">
 
-See the [Actions tab's Sound category](Actions#sound) for every Sound block.
+**Play sound effect [name] on [channel] [loop]** — plays a Sound tab preset on channel 0 or 1, repeating if loop is ticked.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/simple_sound_set.png?v=2" width="656" alt="Play sound 0/11 No sound (silent). with frequency 31 , volume 15 and duration 20 on Ch0">
+
+**Play sound [type] with frequency [n], volume [n] and duration [n] on [channel] [loop]** — plays a one-off sound with the given settings.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_stop.png?v=1" width="299" alt="Stop sound on channel 0">
+
+**Stop sound on [channel]** — silences the sound playing on the channel.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_max_volume.png?v=1" width="317" alt="Set max sound volume to 15">
+
+**Set max sound volume to [0-15]** — sets the loudest volume any sound or note can use (15 = no limit).
+
+### AtariVox speech
+
+The [AtariVox](https://store.atariage.com/products/atarivox-speech-synthesizer) is a speech chip in the Player 2 controller port; the Player 2 joystick cannot be used with it.
+
+Each saying block can speak **now** or **after the current phrase** (a queue of two); a project can have at most 254 phrases.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_text.png?v=3" width="666" alt="AtariVox say text Example message now">
+
+**AtariVox say text [message]** — speaks a message from the [Text](Text) tab.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_card.png?v=3" width="400" alt="AtariVox say text card ID 1 now">
+
+**AtariVox say text card ID [number]** — speaks the Text card with that ID, chosen at runtime.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_number.png?v=3" width="330" alt="AtariVox say number 10 now">
+
+**AtariVox say number [value]** — speaks a number from 0 to 255 as words.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say.png?v=3" width="667" alt="AtariVox say phonemes HE EH LE OWWW now">
+
+**AtariVox say phonemes [words]** — speaks a phrase of sounds separated by spaces. The words are:
+
+| Kind | Words | What they do |
+| --- | --- | --- |
+| Allophones | IY, IH, EH, AY, UW, OWWW, MM, SO, HE and so on | The sounds of speech. HE EH LE OWWW is "hello". |
+| Sound effects | R0 to R9, A0 to A9, B0 to B9, C0 to C9, D0 to D11, M0, M1, M2 | R robot, A alarm, B beeps, C biological, D tones, M0 sonar ping, M1 pistol shot, M2 "wow". |
+| Pauses | PAUSE30, PAUSE60, PAUSE90, PAUSE200, PAUSE700, PAUSE1000 | A silence of that many milliseconds. |
+| Speech changes | FAST, SLOW, STRESS, RELAX | Change how the words after them are spoken. |
+| Settings | VOLUME n, SPEED n, PITCH n, BEND n, DELAY n | A number from 0 to 254 after the word. |
+| Any byte | #n | The byte n (0 to 254) as it is. |
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_voice.png?v=3" width="367" alt="AtariVox set volume (0-127) to 90">
+
+**AtariVox set [volume / speed / pitch / bend] to [number]** — changes the voice for later phrases (volume 0-127, speed 0-127, pitch 0-255, bend 0-15).
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_use_voice.png?v=1" width="303" alt="AtariVox use voice">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_use_voice_id.png?v=1" width="285" alt="AtariVox use voice ID 1">
+
+**AtariVox use voice [voice]** / **AtariVox use voice ID [n]** — switches to a voice from the [Vox](Vox) tab for later phrases.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_stop.png?v=3" width="302" alt="AtariVox stop sending speech">
+
+**AtariVox stop sending speech** — stops sending the rest of the current phrase.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_busy.png?v=3" width="389" alt="AtariVox is still being sent a phrase">
+
+**AtariVox is still being sent a phrase** — true while a phrase is still being sent to the chip.
+
+#### AtariVox memory
+
+An AtariVox also holds a 32 KB memory chip for data kept between plays.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/avox_memory_save.png?v=3" width="562" alt="AtariVox memory: save 0 in slot 0">
+
+**AtariVox memory: save [value] in slot [number]** — saves a byte (0-255) in a slot from 0 to 255.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/avox_memory_load.png?v=3" width="597" alt="AtariVox memory: load slot 0 into item">
+
+**AtariVox memory: load slot [number] into [variable]** — reads a slot into a variable; a slot never saved holds 255.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/avox_memory_check.png?v=1" width="461" alt="AtariVox memory: is there a memory? set item">
+
+**AtariVox memory: is there a memory? set [variable]** — sets the variable to 1 if a memory is plugged in, else 0.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/avox_highscore_add.png?v=1" width="585" alt="AtariVox high scores: add the score, set item to its place">
+
+**AtariVox high scores: add the score, set [variable] to its place** — adds the score to the top-10 table and sets the variable to its place (1-10), or 0 if not placed.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/avox_highscore_get.png?v=1" width="603" alt="AtariVox high scores: put place 1 of the table in the score">
+
+**AtariVox high scores: put place [n] of the table in the score** — puts the score at that place (1 = best) into the score.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/avox_highscore_clear.png?v=1" width="381" alt="AtariVox high scores: clear the table">
+
+**AtariVox high scores: clear the table** — sets all 10 places to 0.
+
+In the editor the memory lasts until the page is closed.

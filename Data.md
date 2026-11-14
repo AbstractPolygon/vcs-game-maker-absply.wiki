@@ -77,12 +77,25 @@ The buttons are:
 
 ## Using data tables from your blocks
 
-On the Actions tab, the Data category has blocks for reading values back out:
+On the Actions tab, the **Data** category has these blocks:
 
-- **Data table [name] at index** — reads one value, picking the table by name from a dropdown.
-- **Data table ID [n] at index** — same, with the table chosen by ID number, so it can be computed at runtime.
-- <a id="data-table-bit"></a>**Data table [name] bit [0-7] at index** — reads one true/false bit of a value, so a byte packs 8 flags. Also available by table ID.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_element.png?v=2" width="416" alt="Data table BG1 at index 0">
 
-All of these are read-only.
+**Data table [name] at index [n]** — reads a value from a Data tab table.
 
-See the [Actions tab's Data category](Actions#data) for every Data block.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_element_by_id.png?v=1" width="354" alt="Data table ID 1 at index 0">
+
+**Data table ID [n] at index [n]** — same lookup, by table ID.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_bit.png?v=2" width="517" alt="Data table BG1 bit 0 at index 0">
+
+**Data table [name] bit [0-7] at index [n]** — checks one bit of a table value.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_bit_by_id.png?v=1" width="455" alt="Data table ID 1 bit 0 at index 0">
+
+**Data table ID [n] bit [0-7] at index [n]** — same bit check, by table ID.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_table_size.png?v=2" width="369" alt="Size of data table BG1">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_table_size_by_id.png?v=1" width="299" alt="Size of data table ID 1">
+
+**Size of data table [name]** / **Size of data table ID [n]** — number of values in the table.

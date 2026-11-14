@@ -29,54 +29,90 @@ Click the **+** button in the bottom-right corner to add a new message. Each car
 
 Click the chevron in the top-left corner to collapse a card; drag the strip at the top to reorder messages.
 
-## Showing a message from your blocks
-
-On the Actions tab, the Text category has:
-
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named.png?v=2" width="299" alt="Show text Default"><br>**Show text [name]** — displays a message from this tab, picked by name.
-- <a id="show-text-id"></a><img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id.png?v=1" width="204" alt="Show text ID 1"><br>**Show text ID [n]** — displays the message at position n (1 = first), so the message can be chosen at runtime.
-- **Show text [text]** — displays typed text without needing a text card.
-- **Show text row [1/2] [name/ID/text]** — same, but writes to row 1 or 2 only, using just the message's first line; the other row stays blank.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_clear.png?v=1" width="149" alt="Clear text"><br>**Clear text** — clears whatever message is currently shown.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_clear_after.png?v=1" width="319" alt="Clear text after 60 frames"><br>**Clear text after [n] frames** — clears the message after n frames (1 to 255; 60 is about a second).
-
-Any of these scrolls back and forth if the message is longer than the display width.
-
-### Text scrolling
-
-"Scroll text [name]", "Scroll text ID [n]" and "Scroll text [text]" add two fields:
-
-- **every [n] frames** — how often the message steps.
-- **wait [n] at limits** — the pause at each end before scrolling back.
-
-These fields are ignored for a message that fits.
-
-### Controlling a scrolling text message
-
-- **Text scroll [action]** — Start/Pause/Unpause/Stop/Restart the shown scrolling message. Stop resets it to the beginning and freezes it; Restart resets it and keeps scrolling.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_at.png?v=1" width="300" alt="Is text scroll at Left ?"><br>**Is text scroll at [Left/Right]?** — true while the shown message is paused at that end. Always true for Left on a message that doesn't scroll.
-
-### Vertical (multi-line) scrolling
-
-For a message with more than 2 lines (see "Multiline" above and the 240-character text field):
-
-- **Scroll text lines up [1 line/2 lines]** / **Scroll text lines down [1 line/2 lines]** — moves the shown message one or two lines, stopping at the first/last line.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_end_icon_visible.png?v=1" width="175" alt="End of text?"><br>**End of text?** — true when nothing is left below to scroll to.
-- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_cursor_visible.png?v=1" width="282" alt="Text scroll cursor show"><br>**Text scroll cursor [show/hide]** — shows or hides the scroll cursor at runtime; needs the "Show a scroll cursor" switch on.
-
-## Color and fading
-
-- **Text set [row 1/row 2/both] color to [color]** — sets the message color. Row 2 is the second wrapped line and follows row 1 until set.
-- **Text set scroll cursor color to [color]** — sets the color of the blinking scroll cursor.
-- **Text set end icon color to [color]** — sets the color of the "end of message" icon.
-- **Fade Text color to [color] over [n] frames** — fades the message color toward the target; trigger it once and it runs until done.
-- **When Text color has finished fading** — runs the connected blocks once when a matching fade reaches its target.
-
 ## Using text from your blocks
 
-See the [Actions tab's Text category](Actions#text) for every Text block.
+On the Actions tab, the **Text** category has these blocks:
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named.png?v=2" width="299" alt="Show text Default">
+
+**Show text [name]** — displays a Text tab message in place of the score, scrolling if too long.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id.png?v=1" width="204" alt="Show text ID 1">
+
+**Show text ID [n]** — same, with the message chosen by its position on the Text tab (1 = first).
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show.png?v=1" width="256" alt="Show text HELLO WORLD!">
+
+**Show text [free-typed text]** — same, with text typed directly.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_row.png?v=1" width="337" alt="Show text row 1 HELLO WORLD!">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_row.png?v=2" width="380" alt="Show text row 1 Default">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_row.png?v=1" width="276" alt="Show text row 1 ID 1">
+
+**Show text row [1/2] [name]** / **...ID [n]** / **...[free-typed text]** — writes only one row, using the first line of the message.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_clear.png?v=1" width="149" alt="Clear text">
+
+**Clear text** — clears the currently displayed message.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_clear_after.png?v=1" width="319" alt="Clear text after 60 frames">
+
+**Clear text after [n] frames** — clears the shown text after n frames (1 to 255).
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_blink.png?v=1" width="534" alt="Blink text forever, or 3 times, then clear text">
+
+**Blink text [ ] forever, or [n] times, then clear text [ ]** — blinks the text forever or n times (1 to 16), optionally clearing it at the end.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_scroll.png?v=1" width="771" alt="Scroll text HELLO WORLD! every 20 frames, wait 30 at limits false start at end">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_scroll.png?v=2" width="815" alt="Scroll text Default every 20 frames, wait 30 at limits false start at end">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_scroll.png?v=1" width="727" alt="Scroll text ID 1 every 20 frames, wait 30 at limits false start at end">
+
+**Scroll text [name]** / **...ID [n]** / **...[free-typed text]** — like Show, with fields for scroll speed and pause at the ends.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_control.png?v=1" width="229" alt="Text scroll Start">
+
+**Text scroll [Start/Pause/Unpause/Stop/Restart]** — controls the scrolling of the message.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_at.png?v=1" width="300" alt="Is text scroll at Left ?">
+
+**Is text scroll at [Left/Right]?** — true while the scroll is paused at that end.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_line_scroll_up.png?v=1" width="317" alt="Scroll text lines up 1 line">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_line_scroll_down.png?v=1" width="335" alt="Scroll text lines down 1 line">
+
+**Scroll text lines up/down [1 line/2 lines]** — shows an earlier or later line of a message with more than 2 lines.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_end_icon_visible.png?v=1" width="175" alt="End of text?">
+
+**End of text?** — true while the end-of-message icon is showing.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_cursor_visible.png?v=1" width="282" alt="Text scroll cursor show">
+
+**Text scroll cursor [show/hide]** — shows or hides the scroll cursor at runtime.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_set_color.png?v=1" width="439" alt="Text set row 1 color to ( Color )">
+
+**Text set [row 1/row 2/both] color to [color]** — sets the message color for the chosen row.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_set_cursor_color.png?v=1" width="490" alt="Text set scroll cursor color to ( Color )">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_set_end_icon_color.png?v=1" width="446" alt="Text set end icon color to ( Color )">
+
+**Text set scroll cursor color to [color]** / **Text set end icon color to [color]** — sets the color of that indicator.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_set_background.png?v=1" width="463" alt="Text set background color to">
+
+**Text set background color to [color]** — sets the background color of the text rows while the game runs.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_fade_to.png?v=1" width="574" alt="Fade Text color to ( Color ) over 30 frames">
+
+**Fade Text color to [color] over [n] frames** — fades the message color toward a target.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_fade_finished.png?v=1" width="398" alt="When Text color has finished fading ?">
+
+**When Text color has finished fading** — runs once when a text fade reaches its target.
 
 <a id="speech"></a>
+
 ## Speech (AtariVox)
 
 The AtariVox blocks in the Sound category ([Actions](Actions#atarivox-speech)) can speak a message. Each Text card has a **play button** in its top-right corner, to the right of the delete icon, that speaks the message in the editor.

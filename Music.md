@@ -159,4 +159,77 @@ With the DPC+ kernel, notes play on the chip's three voices (channels 0, 2 and 3
 
 ## Using music from your blocks
 
-See the [Actions tab's Music category](Actions#music) for every music block.
+On the Actions tab, the **Music** category has these blocks:
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song.png?v=2" width="280" alt="Play song Title Screen Loop true">
+
+**Play song [name]** — starts a Music tab song; plays once if Loop is off.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song_by_id.png?v=1" width="246" alt="Play song 1 Loop true">
+
+**Play song [id]** — same, with the song chosen by ID at runtime.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing.png?v=2" width="282" alt="Song Title Screen is playing">
+
+**Song [name] is playing** — true while that song is current, including paused.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing_by_number.png?v=1" width="274" alt="Song ID 1 is playing">
+
+**Song ID [n] is playing** — same, with the song chosen by ID.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_stop_song.png?v=1" width="178" alt="⏹ Stop music">
+
+**Stop music** — stops playback; Play song restarts from the beginning.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_pause_song.png?v=1" width="158" alt="Pause music">
+
+**Pause music** — freezes playback until Unpause music.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_unpause_song.png?v=1" width="176" alt="Unpause music">
+
+**Unpause music** — resumes paused playback.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped.png?v=1" width="345" alt="⏹ When song has stopped playing ?">
+
+**When song has stopped playing** — runs once when a non-looping song ends.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_id.png?v=2" width="425" alt="⏹ When song has stopped playing Title Screen ?">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_number.png?v=1" width="390" alt="⏹ When song has stopped playing 1 ?">
+
+**When song has stopped playing [name]** / **...[id]** — same, only for the given song.
+
+---
+
+### Note
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played.png?v=2" width="502" alt="When a note is played by instrument Kick ?">
+
+**When a note is played by instrument [name]** — runs when any channel starts a note with this instrument.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played_by_id.png?v=1" width="414" alt="When a note is played by instrument ID 1 ?">
+
+**When a note is played by instrument ID [n]** — same, with the instrument chosen by ID.
+
+---
+
+### Sequence
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_sequence_chip_finished.png?v=1" width="440" alt="When any sequence chip has finished playing ?">
+
+**When a sequence chip has finished playing** — runs once when any Sequence chip finishes its repeats.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_sequence_chip_finished_by_id.png?v=2" width="532" alt="When sequence chip Title Screen ID 1 has finished playing ?">
+
+**When sequence chip ID [n] has finished playing** — same, for that chip position in the named song.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_sequence_chip_finished_current_song.png?v=1" width="583" alt="When sequence chip ID 1 has finished playing (current song) ?">
+
+**When sequence chip ID [n] has finished playing (current song)** — same, for the song currently playing.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_sequence_chip_playing_by_id.png?v=2" width="408" alt="Sequence chip Title Screen ID 1 is playing">
+
+**Sequence chip [song] ID [n] is playing** — true while that song plays and its position is at that chip.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_sequence_chip_playing_current_song.png?v=1" width="459" alt="Sequence chip ID 1 is playing (current song)">
+
+**Sequence chip ID [n] is playing (current song)** — true while the current song is at that chip position.
