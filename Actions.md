@@ -2,6 +2,43 @@ The Actions tab is where you build your game's logic with [Blockly](https://deve
 
 <img alt="Desktop 2026-10-03 5-07-51 PM-164" src="https://github.com/user-attachments/assets/0f9e535b-a593-4358-a92f-95cc83e69951" width="800" />
 
+## Drawers
+
+Some categories have drawers inside them that group their blocks. A category with drawers shows an arrow: click the arrow to open or close the drawers with one click, or double-click the category's name. Clicking the name once only shows the blocks that sit directly in the category, so moving between a category and its drawers never folds one by accident. The drawers inside a drawer (such as Sprites > Behaviors > Fire) work the same way. The drawers are in alphabetical order.
+
+- **Input**
+  - **Collision** — the Collided, Sprite overlap and Undo last move blocks.
+  - **Joystick** — the Joystick button, direction and fire pattern blocks.
+  - **Keypad** — the Keypad key, any key and key ID blocks.
+  - **Utility** — the Distance blocks.
+- **Title**
+  - **Animation** — Animate title screen graphic and its animation finished block.
+  - **Behaviors** — **Fade** (the card color fade) and **Scroll** (scroll set, scroll by, scroll reaches the top or bottom and the window height).
+  - **Sprites** — the title screen player sprite frame block.
+- **Sprites**
+  - **Animation** — set animation (by name and ID), animation ID, select, playback and animation finished.
+  - **Behaviors** — **Bounce**, **Fade** (the Player color fade), **Fire** (Fire, Stop fired, Fired off screen, Set fired speed, Fire angle), **Inertia** (Accelerate, Decelerate, Gravity), **Lock** (Lock and Unlock), **Move** (Move to X Y and its arrived block), **Platform** (Platform, the jumping/falling/on the ground/moving check and jumps made) and **Scroll** (scroll with the playfield).
+  - **Pooling** — the Sprite pool blocks (DPC+ kernel).
+  - **VFX** — display ROM noise and the Player rainbow colors blocks.
+- **Playfield**
+  - **Behaviors** — **Fade**, **Offset** and **Scroll** (Playfield scroll and its colors, position, set row, reset and edge blocks, and the transition).
+  - **Collision** — the Playfield collision pixel, column and row blocks.
+  - **Utility** — Playfield set (background and color), get color and pixel, area is clear, pixel and sprite conversions and Set sprite priority. **Draw** (circle, area, pixel and line blocks) and **Tile** (Set playfield tile, shown only when the backgrounds are kept as tiles) are inside it.
+  - **VFX** — Shake screen and the Playfield rainbow colors blocks.
+- **Music**
+  - **Note** — the note played blocks.
+  - **Sequence** — the sequence chip finished and playing blocks.
+- **Score**
+  - **Behaviors** — Fade Score color, Flash Score and the fade finished block.
+  - **Utility** — all the Score Bar blocks.
+- **Event**
+  - **Function** — Function define, parameter, return and call blocks.
+  - **Label** — Label and Go to label.
+  - **State** — the On [event] block and Change state.
+  - **Subroutine** — Subroutine define, call and return.
+
+The block descriptions below are still grouped by the main categories.
+
 ## Search
 
 - <a id="block-search"></a>**Search** (the first category in the toolbox) — a search field for the block library. Type part of a block's name and the matching blocks appear in the flyout, ready to drag onto the workspace. **Ctrl+B** jumps straight to it.
