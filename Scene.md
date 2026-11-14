@@ -40,7 +40,7 @@ A scene only sets what it holds: a sprite that is not in the scene is left as it
 
 On the Actions tab, the **Scene** category has these blocks:
 
-- **Set scene [scene]** — puts the chosen scene on the screen: its playfield and sprites with positions, colors, widths and animations.
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set.png?v=1" width="299" alt="Set scene"><br>**Set scene [scene]** — puts the chosen scene on the screen: its playfield and sprites with positions, colors, widths and animations.
 - **On trigger [name]** — runs the blocks inside once when a sprite touches that trigger of the showing scene ("any trigger" runs for each).
 - **On trigger number [n] of scene ID [id]** — the same by trigger number (from 1) and scene ID, which can be variables; scene ID 0 means the showing scene.
 - **Trigger [name] fired** — true for one frame when a sprite entered the trigger.
@@ -48,7 +48,7 @@ On the Actions tab, the **Scene** category has these blocks:
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_on.png?v=4" width="424" alt="On trigger any trigger">
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_on_by_number.png?v=3" width="407" alt="On trigger number 1 of scene ID 0">
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_fired.png?v=4" width="460" alt="Trigger any trigger fired">
-- **Set scene by ID [n]** — the same, for the scene with Data card number n.
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set_by_id.png?v=1" width="230" alt="Set scene by ID 1"><br>**Set scene by ID [n]** — the same, for the scene with Data card number n.
 
 Use them where a stage or menu starts, such as a "Title start" or "Gameplay start" event.
 

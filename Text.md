@@ -33,12 +33,12 @@ Click the chevron in the top-left corner to collapse a card; drag the strip at t
 
 On the Actions tab, the Text category has:
 
-- **Show text [name]** — displays a message from this tab, picked by name.
-- <a id="show-text-id"></a>**Show text ID [n]** — displays the message at position n (1 = first), so the message can be chosen at runtime.
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named.png?v=2" width="299" alt="Show text Default"><br>**Show text [name]** — displays a message from this tab, picked by name.
+- <a id="show-text-id"></a><img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id.png?v=1" width="204" alt="Show text ID 1"><br>**Show text ID [n]** — displays the message at position n (1 = first), so the message can be chosen at runtime.
 - **Show text [text]** — displays typed text without needing a text card.
 - **Show text row [1/2] [name/ID/text]** — same, but writes to row 1 or 2 only, using just the message's first line; the other row stays blank.
-- **Clear text** — clears whatever message is currently shown.
-- **Clear text after [n] frames** — clears the message after n frames (1 to 255; 60 is about a second).
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_clear.png?v=1" width="149" alt="Clear text"><br>**Clear text** — clears whatever message is currently shown.
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_clear_after.png?v=1" width="319" alt="Clear text after 60 frames"><br>**Clear text after [n] frames** — clears the message after n frames (1 to 255; 60 is about a second).
 
 Any of these scrolls back and forth if the message is longer than the display width.
 
@@ -54,15 +54,15 @@ These fields are ignored for a message that fits.
 ### Controlling a scrolling text message
 
 - **Text scroll [action]** — Start/Pause/Unpause/Stop/Restart the shown scrolling message. Stop resets it to the beginning and freezes it; Restart resets it and keeps scrolling.
-- **Is text scroll at [Left/Right]?** — true while the shown message is paused at that end. Always true for Left on a message that doesn't scroll.
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_at.png?v=1" width="300" alt="Is text scroll at Left ?"><br>**Is text scroll at [Left/Right]?** — true while the shown message is paused at that end. Always true for Left on a message that doesn't scroll.
 
 ### Vertical (multi-line) scrolling
 
 For a message with more than 2 lines (see "Multiline" above and the 240-character text field):
 
 - **Scroll text lines up [1 line/2 lines]** / **Scroll text lines down [1 line/2 lines]** — moves the shown message one or two lines, stopping at the first/last line.
-- **End of text?** — true when nothing is left below to scroll to.
-- **Text scroll cursor [show/hide]** — shows or hides the scroll cursor at runtime; needs the "Show a scroll cursor" switch on.
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_end_icon_visible.png?v=1" width="175" alt="End of text?"><br>**End of text?** — true when nothing is left below to scroll to.
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_cursor_visible.png?v=1" width="282" alt="Text scroll cursor show"><br>**Text scroll cursor [show/hide]** — shows or hides the scroll cursor at runtime; needs the "Show a scroll cursor" switch on.
 
 ## Color and fading
 

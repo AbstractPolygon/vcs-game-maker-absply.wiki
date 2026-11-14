@@ -119,9 +119,9 @@ With the DPC+ kernel a sound card plays on the DPC+ sound chip instead of the TI
 
 On the Actions tab, the Sound category has:
 
-- **Play sound effect [name] on [channel] [loop]** — plays a preset on channel 0 or 1; **loop** repeats it until stopped.
-- <a id="play-sound-type"></a>**Play sound [type] with frequency [n], volume [n] and duration [n] on [channel] [loop]** — plays a one-off sound without a preset.
-- **Stop sound on [channel]** — silences the channel's sound, a loop included.
-- **Set max sound volume to [0-15]** — the loudest volume any sound or note can play at (15 is no limit).
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_play.png?v=2" width="565" alt="Play sound effect Kick on Ch0"><br>**Play sound effect [name] on [channel] [loop]** — plays a preset on channel 0 or 1; **loop** repeats it until stopped.
+- <a id="play-sound-type"></a><img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/simple_sound_set.png?v=2" width="656" alt="Play sound 0/11 No sound (silent). with frequency 31 , volume 15 and duration 20 on Ch0"><br>**Play sound [type] with frequency [n], volume [n] and duration [n] on [channel] [loop]** — plays a one-off sound without a preset.
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_stop.png?v=1" width="299" alt="Stop sound on channel 0"><br>**Stop sound on [channel]** — silences the channel's sound, a loop included.
+- <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/soundfx_max_volume.png?v=1" width="317" alt="Set max sound volume to 15"><br>**Set max sound volume to [0-15]** — the loudest volume any sound or note can play at (15 is no limit).
 
 See the [Actions tab's Sound category](Actions#sound) for every Sound block.
