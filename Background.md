@@ -39,9 +39,9 @@ The Playfield tab (called Background in earlier versions) holds **background gra
 
 ## Tiles
 
-With **Keep backgrounds as tiles** on (Options tab), the Playfield tab has a **Tiles (beta 0.5)** section above the backgrounds. A tile is a piece of a playfield column (8 pixels wide, or 4 with 4-pixel tiles) a number of rows tall; a background kept as tiles is a map of tile numbers, and a tile used many times is in the ROM once.
+With **Keep backgrounds as tiles** on (Options tab), the Playfield tab has a **Tiles (beta 0.5)** section above the backgrounds. A tile is a piece of a playfield column (8 pixels wide) a number of rows tall; a background kept as tiles is a map of tile numbers, and a tile used many times is in the ROM once.
 
-- **Playfield to tiles** — makes the tiles from the backgrounds and converts the backgrounds to them in one step. A popup asks for the **Tile width** (8, 16 or 32 pixels), the **Height** (Best, the height that takes the fewest bytes, or 1 to 32 rows), **Replace existing tiles**, and **Try 4-pixel tiles**: with it ticked the build also tries tiles 4 pixels wide (8 tile numbers a row) and keeps them when they take fewer bytes. On DPC+ a pattern and its mirror image are one tile, flipped. The standard kernel's tall scroll keeps 8-pixel tiles.
+- **Playfield to tiles** — makes the tiles from the backgrounds and converts the backgrounds to them in one step. A popup asks for the **Tile width** (8, 16 or 32 pixels), the **Height** (Best, the height that takes the fewest bytes, or 1 to 32 rows) and **Replace existing tiles**. On DPC+ a pattern and its mirror image are one tile, flipped.
 - **Back to pixels** — keeps the backgrounds as pixels again (they look the same), and asks whether to delete the tiles.
 - **Stamp** (in the toolbar) — select a tile and click a background card to put it in a cell; **Flip** (**X**) stamps it flipped left to right. A background converted to tiles shows each cell's tile number, and drawing in a cell changes its tile everywhere it is used.
 - **Set height** (**H**) on a tile sets the rows of every tile. The tiles have a separate zoom: below 100% they are a sheet with no cards.
