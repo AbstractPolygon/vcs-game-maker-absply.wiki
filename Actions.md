@@ -155,6 +155,8 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 **Missile 0/1 and Ball:**
 
+---
+
 ### Animation
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation.png?v=2" width="709" alt="Player 0 set animation to Paddle true restart true loop">
@@ -181,7 +183,11 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 **When Player 0/1 animation has finished** — runs once when a non-looping animation reaches its last frame.
 
+---
+
 ### Behaviors
+
+---
 
 #### Bounce
 
@@ -194,6 +200,8 @@ Works in all 8 and 16 directions and needs one variable per object.
 **Off screen edges**: bounces the object off the screen edges with no collision needed; put it where it runs every frame.
 
 **Set angle manually**: leaves the surface at the angle you give (0-7, or 0-15 with 16 directions) instead of reflecting; collision bounces only.
+
+---
 
 #### Fade
 
@@ -210,6 +218,8 @@ Works in all 8 and 16 directions and needs one variable per object.
 **Is Player 0/1 color fade active?** — true while a fade is in progress.
 
 **Missile-only:**
+
+---
 
 #### Fire
 
@@ -281,6 +291,8 @@ Velocity-based movement, independent of Fire.
 
 **Fire angle of [Missile 0 / Missile 1 / Ball]** — the direction a fired object is traveling, using the Fire block's angle numbers.
 
+---
+
 #### Inertia
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_inertia_accelerate.png?v=1" width="1013" alt="Start Accelerate Player 0 toward direction 0 by 1 , max speed 10 false 16 directions false Fine">
@@ -299,6 +311,8 @@ Velocity-based movement, independent of Fire.
 
 **Shared across all five:**
 
+---
+
 #### Lock
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_lock.png?v=1" width="653" alt="Lock Player 1 to Player 0 at X offset 8 Y offset 0">
@@ -309,6 +323,8 @@ Velocity-based movement, independent of Fire.
 
 **Unlock [sprite]** — lets a locked sprite move freely again.
 
+---
+
 #### Move
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_seek_to.png?v=4" width="859" alt="Move Player 0 to X 80 Y 50 at speed 1 throttle movement false one axis at a time false">
@@ -318,6 +334,8 @@ Velocity-based movement, independent of Fire.
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_seek_arrived.png?v=1" width="425" alt="Player 0 arrived at its seek target">
 
 **[object] arrived at its seek target** — true from arrival until a new target is given.
+
+---
 
 #### Platform
 
@@ -333,6 +351,8 @@ Velocity-based movement, independent of Fire.
 
 **[sprite] jumps made** — jumps a Platform sprite has made since it last stood on the ground, 0 to 4.
 
+---
+
 #### Scroll
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_scroll_with_playfield_set.png?v=1" width="523" alt="Player 0 set scroll with playfield to true">
@@ -342,6 +362,8 @@ Velocity-based movement, independent of Fire.
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_scroll_with_playfield_get.png?v=1" width="443" alt="Is Player 0 scrolling with playfield?">
 
 **Is [object] scrolling with playfield?** — true while scroll following is on.
+
+---
 
 ### Pooling
 
@@ -376,6 +398,8 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 
 **Sprite pool ID [n] is full** / **Sprite pool ID [n] has a free sprite** — true while every sprite is in use, or while at least one is free.
 
+
+---
 
 ### VFX
 
@@ -447,6 +471,8 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 
 **Display RAM area [1-6] byte [0-127] set to [n]** / **change by [n]** / **Display RAM area [1-6] byte [0-127]** — DPC+ only: six 128-byte display memory areas used as extra variables; unavailable with over 127 playfield rows or a scrolling background.
 
+---
+
 ### Collision
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_get.png?v=3" width="629" alt="Collided Player 0 and Player 0 false use box whole sprite">
@@ -460,6 +486,8 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_check_position.png?v=3" width="1027" alt="Undo last move for Player 0 if it collided with Playfield, going back 1 frame using the whole sprite">
 
 <a id="undo-last-move"></a>**Undo last move for [Player] if it collided with Playfield, going back [1 frame / 2 frames] using the [whole sprite / 8x8 / 8x4 / 8x2]** — puts the player back where it was 1 or 2 frames ago if it hit the playfield; place before the move.
+
+---
 
 ### Joystick
 
@@ -476,6 +504,8 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 <a id="joystick-fire-pattern"></a>**Joystick 0/1 Fire [pattern] [n] frames** — reads the Fire pattern: tapped (one frame on press), held (true after n frames held), released (one frame on release), double-tapped (two releases within n frames).
 
 
+---
+
 ### Keypad
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_keypad_get.png?v=1" width="328" alt="Keypad 0 key 1 is pressed">
@@ -489,6 +519,8 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/input_keypad_id_get.png?v=1" width="316" alt="Key ID pressed on Keypad 0">
 
 **Key ID pressed on Keypad 0/1** — the ID of whichever key is held (1-9, then *=10, 0=11, #=12), or 0 if none.
+
+---
 
 ### Utility
 
@@ -540,6 +572,8 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 
 **Start title screen** — starts the title screen over.
 
+---
+
 ### Animation
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_animate.png?v=2" width="857" alt="Animate title screen graphic VCSGM Logo → 48x2 (ID:6) forward then loop">
@@ -550,13 +584,19 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 
 **When title screen graphic [graphic] animation finishes** — runs once when a play once animation ends.
 
+---
+
 ### Behaviors
+
+---
 
 #### Fade
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_card_color_fade.png?v=2" width="995" alt="Fade title screen graphic VCSGM Logo → 48x2 (ID:3) color to ( Color ) over 60 frames">
 
 **Fade title screen graphic [graphic] color to [color] over [n] frames** — fades a graphic's color.
+
+---
 
 #### Scroll
 
@@ -576,6 +616,8 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 
 **When title screen scroll of [graphic] reaches the [Top/Bottom]** — runs once when a stop-at-edge scroll lands on the top or bottom edge.
 
+
+---
 
 ### Sprites
 
@@ -609,7 +651,11 @@ Parts of the rectangle outside the playfield are ignored. It can't be used insid
 
 <a id="draw-screen"></a>**Draw screen** — batari Basic's "drawscreen."
 
+---
+
 ### Behaviors
+
+---
 
 #### Fade
 
@@ -629,11 +675,15 @@ Parts of the rectangle outside the playfield are ignored. It can't be used insid
 
 **Is [Background/Playfield] color fade active?** — true while a fade is in progress.
 
+---
+
 #### Offset
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_offset.png?v=2" width="660" alt="Playfield offset alternate rows left and right true whole playfield">
 
 **Playfield offset [alternate rows left and right / alternate rows right and left / all left / all right / all up / all down] [whole playfield]** — shifts playfield pixels one pixel per run in the chosen direction, wrapping around; untick whole playfield to limit it to an area. Standard kernel and DPC+.
+
+---
 
 #### Scroll
 
@@ -665,6 +715,8 @@ Parts of the rectangle outside the playfield are ignored. It can't be used insid
 
 **When playfield scroll reaches the [Top/Bottom]** — runs its blocks once each time Up/Down scrolling lands on the top or bottom row.
 
+---
+
 ### Collision
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_collision_pixel_direction.png?v=2" width="719" alt="Find playfield pixel Missile 0 collided with moving in direction 2">
@@ -681,6 +733,8 @@ Combine it with **Playfield [Set/Clear/Flip] pixel** to, for example, shoot hole
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_collision_pixel_row.png?v=2" width="272" alt="Playfield collision row">
 
 **Playfield collision column** / **Playfield collision row** — the pixel found by the last "Find playfield pixel" block that ran. Only meaningful right after it runs in the same frame.
+
+---
 
 ### Utility
 
@@ -720,6 +774,8 @@ Combine it with **Playfield [Set/Clear/Flip] pixel** to, for example, shoot hole
 
 **Sprite priority [Sprites above playfield / Playfield above sprites]** — whether the playfield/ball draw in front of or behind sprites.
 
+---
+
 #### Draw
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_circle.png?v=3" width="875" alt="Playfield Set circle at X 16 Y 5 radius 4 padding the same on all sides 0 left 0 right 0 top 0 bottom 0">
@@ -745,11 +801,15 @@ Combine it with **Playfield [Set/Clear/Flip] pixel** to, for example, shoot hole
 
 **Playfield [Set/Clear/Flip] [Horizontally/Vertically] [n] pixels at X [x] and Y [y]** — draws a horizontal or vertical line of pixels.
 
+---
+
 #### Tile
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_tile_set.png?v=1" width="550" alt="Set playfield tile at column 0 row 0 to tile 0">
 
 **Set playfield tile at column [n] row [n] to tile [n]** — puts a tile in the playfield (column 0 to 3); needs **Keep backgrounds as tiles** on.
+
+---
 
 ### VFX
 
@@ -813,6 +873,8 @@ Use them where a stage or menu starts.
 **Score set font to [primary/secondary]** — switches the score digits to the primary or secondary font; does nothing without a secondary font.
 
 
+---
+
 ### Behaviors
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_fade_to.png?v=1" width="583" alt="Fade Score color to ( Color ) over 30 frames">
@@ -826,6 +888,8 @@ Use them where a stage or menu starts.
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_fade_finished.png?v=1" width="407" alt="When Score color has finished fading ?">
 
 **When Score color has finished fading** — runs once when a score fade reaches its target.
+
+---
 
 ### Utility
 
@@ -1097,6 +1161,8 @@ In the editor the memory lasts until the page is closed.
 
 **When song has stopped playing [name]** / **...[id]** — same, only for the given song.
 
+---
+
 ### Note
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played.png?v=2" width="502" alt="When a note is played by instrument Kick ?">
@@ -1106,6 +1172,8 @@ In the editor the memory lasts until the page is closed.
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played_by_id.png?v=1" width="414" alt="When a note is played by instrument ID 1 ?">
 
 **When a note is played by instrument ID [n]** — same, with the instrument chosen by ID.
+
+---
 
 ### Sequence
 
@@ -1151,6 +1219,8 @@ In the editor the memory lasts until the page is closed.
 
 **[Comment text]** (wrapper) — groups connected blocks under a comment label; everything inside still runs normally.
 
+---
+
 ### Function
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/function_define.png?v=1" width="201" alt="Function myFunction ?">  
@@ -1160,6 +1230,8 @@ In the editor the memory lasts until the page is closed.
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/function_call.png?v=1" width="540" alt="Call function No functions defined 0 ? ? ? ? ?">
 
 <a id="define-function"></a>**Define function** / **function parameter** / **return [value]** / **call function (statement)** / **call function (value)** — defines and calls a reusable block that accepts arguments and can return a value.
+
+---
 
 ### Label
 
@@ -1172,6 +1244,8 @@ In the editor the memory lasts until the page is closed.
 **Go to label [name]** — jumps to a Label block in the same event, subroutine or function.
 
 
+---
+
 ### State
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_block.png?v=1" width="240" alt="On ▶ System start ?">
@@ -1181,6 +1255,8 @@ In the editor the memory lasts until the page is closed.
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_change_state.png?v=1" width="291" alt="Change state to Gameover">
 
 <a id="change-state"></a>**Change state to [Title screen / Gameplay / Gameover]** — changes the game's current state.
+
+---
 
 ### Subroutine
 
