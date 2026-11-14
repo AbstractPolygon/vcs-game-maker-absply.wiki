@@ -27,13 +27,9 @@ VCS Game Maker is a visual environment for building Atari 2600 games. Build your
 
 The same app also runs as a desktop program, built with Electron for Windows, macOS and Linux. The installers are attached to each release on the [Releases page](https://github.com/AbstractPolygon/vcs-game-maker-absply/releases):
 
-- **Windows** — a Setup `.exe` installer.
+- **Windows** — a Setup `.msi` installer, for Intel/AMD and ARM computers.
 - **macOS** — a `.dmg` or a `.zip`, each for Apple Silicon (`arm64`) and Intel (`x64`) Macs.
-- **Linux** — two packages for 64-bit Intel/AMD (x86-64) computers:
-  - `vcs-game-maker_<version>_amd64.deb` for Debian, Ubuntu, Linux Mint and other Debian-based distributions.
-  - `vcs-game-maker-<version>-1.x86_64.rpm` for Fedora, openSUSE, Red Hat and other RPM-based distributions.
-
-  There is no Linux build for ARM computers (such as a Raspberry Pi) and no AppImage or `.zip`; on those, run the web version instead.
+- **Linux** — an AppImage for 64-bit Intel/AMD (`x64`) and for ARM (`arm64`) computers, in a `.tar.gz` (unpack it, then run the file; it needs no install and works on most distributions); a **Flatpak** (`.flatpak`) and a **snap** (`.snap`) for the same two kinds of computer, to install with `flatpak install` or `snap install --dangerous`; and a **VCS portable** folder for the Atari VCS (2021), whose system is based on Debian 10.
 - **Web** — `VCS-Game-Maker-web-<version>.zip`, the whole site to put on any web server.
 
 The installers are not signed, so Windows and macOS show a security warning the first time you open them. The desktop app has no menu bar on Windows and Linux. It adds the **Test in Stella** button and the **Stella installation location** option (see [Emulator](Emulator) and [Options](Options)); it is otherwise the same app.
