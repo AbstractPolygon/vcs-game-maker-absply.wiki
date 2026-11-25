@@ -60,6 +60,8 @@ Tools and other keys on the [Graphic Editor Toolbar](Graphic-Editor-Toolbar). A 
 | **Shift+'** | <img src="https://raw.githubusercontent.com/wiki/AbstractPolygon/vcs-game-maker-absply/images/icon-set/xy-labels.svg?v=3" width="20" height="20" align="absmiddle" alt="X,Y labels icon"> Shows or hides the X,Y labels on the grid (Sprites and Background tabs). |
 | **Esc** | Clears the current selection, and cancels a polygon that is not finished yet. |
 | **Delete** / **Backspace** | Clears the pixels inside the current selection. |
+| **Ctrl+C** / **Ctrl+X** / **Ctrl+V** | Copies, cuts or pastes the pixels of the selection; a paste can go onto another canvas, as a selection you can move. |
+| **Ctrl+click** / **Shift+click** a frame | Outside its pixels: adds the frame to the selection or takes it out (Ctrl, Cmd on a Mac), or selects a run of frames (Shift), on the Sprites and Title tabs. Deleting a selected frame deletes them all. |
 | **Alt+click** on a quick color | Removes that quick color from the bar. |
 
 ## Sound

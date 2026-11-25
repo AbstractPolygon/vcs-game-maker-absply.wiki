@@ -73,6 +73,17 @@ The live emulator display, shown 4:3. Below it are buttons for the 2600's switch
 - **Restart ROM** — the circular arrow beside the power button: restarts the ROM without building.
 - **Test in Stella** — (desktop app only) launches the last-compiled ROM in [Stella](https://stella-emu.github.io/); disabled until a ROM is compiled.
 - <a id="save-rom"></a>**Save ROM** — saves the last-compiled ROM as `.bin` or `.a26` (the same image), named from the Project tab's Title and Version. Disabled until a ROM is compiled.
+- <a id="write-rom"></a>**Write ROM** — shows right of Save ROM once a Harmony Cart is connected over USB: writes the last-compiled ROM into the cart (see Harmony Cart below). Not for PXE.
+
+## Harmony Cart
+
+<a id="harmony-cart"></a>The **Harmony** icon on the emulator toolbar opens the Harmony Cart popup. It has three modes:
+
+- **Developer Mode** — writes the ROM straight into a Harmony Cart connected over USB: DPC+, and standard 2K, 4K, F8, F6 and F4 with or without Superchip. The bankswitch file each kind needs is fetched from the HarmonyCart repository on GitHub the first time and kept. Options: read each part back after writing it, tries per block, connection attempts and a pause after each write.
+- **SD card** — saves the ROM onto the cart's SD card. **Multicart** saves it with the extension the cart menu needs (CU for DPC+, EF/EFS for 64K on the Harmony Encore) and lists the ROMs already on the card; **Single game (Atari 2600+ / 7800+)** saves it as autorom.bin. The desktop app and Chrome or Edge save straight onto the card.
+- **BIOS** — writes the cart's loader over USB, or saves the menu as hbios.bin.
+
+A notice shows when a cart connects, with its chip, flash, RAM and USB chip. In the browser, USB needs Chrome or Edge (Web Serial).
 
 ## ROM capacity
 

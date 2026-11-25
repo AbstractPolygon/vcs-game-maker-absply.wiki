@@ -60,6 +60,22 @@ On the Actions tab, the **Playfield** category has these blocks:
 
 **Playfield [name]** (statement form) — sets the displayed background directly.
 
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set.png?v=3" width="453" alt="Playfield set to ( Playfield Title-Screen)">
+
+**Playfield set to [selection]** — updates the currently displayed background.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set_select.png?v=3" width="255" alt="Playfield Title-Screen">
+
+**Playfield [name]** — looks up a background by name and reports its number, for "Background set to."
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set_color.png?v=2" width="445" alt="Playfield set Background color to 20">
+
+**Playfield set [Background/Playfield] color to [color]** — sets the background or playfield color.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_get_color.png?v=2" width="294" alt="Get Background color">
+
+**Get [Background/Playfield] color** — reads the current background or playfield color.
+
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_area_centered.png?v=1" width="1000" alt="Playfield Set area centered at X 16 Y 10 width 6 height 4 padding 0">
 
 Parts of the rectangle outside the playfield are ignored. It can't be used inside a custom function.
@@ -72,9 +88,9 @@ Parts of the rectangle outside the playfield are ignored. It can't be used insid
 
 **Set playfield row height to [n] scanlines** — DPC+ only: sets how many scanlines tall each playfield row is; run it once at the start.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_clear.png?v=2" width="290" alt="Playfield clear all pixels">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_clear.png?v=3" width="193" alt="Playfield clear">
 
-**Playfield clear all pixels** — turns off every playfield pixel at once.
+**Playfield clear** — turns off every playfield pixel at once.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/draw_screen.png?v=1" width="129" alt="Draw screen">
 
@@ -110,7 +126,19 @@ Parts of the rectangle outside the playfield are ignored. It can't be used insid
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_offset.png?v=2" width="660" alt="Playfield offset alternate rows left and right true whole playfield">
 
-**Playfield offset [alternate rows left and right / alternate rows right and left / all left / all right / all up / all down] [whole playfield]** — shifts playfield pixels one pixel per run in the chosen direction, wrapping around; untick whole playfield to limit it to an area. Standard kernel and DPC+.
+**Playfield offset [alternate rows left and right / alternate rows right and left / all left / all right / wrap left / wrap right / alternate columns up and down / alternate columns down and up / all up / all down / wrap up / wrap down] [whole playfield]** — shifts playfield pixels one pixel per run in the chosen direction. All left / all right carry a pixel leaving a row on into the next row; wrap left / wrap right bring it back at the other end of the same row; up and down bring the row leaving one edge back in at the other; untick whole playfield to limit it to an area. Standard kernel and DPC+.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_gravity.png?v=1" width="644" alt="Playfield gravity whole playfield fall one row every 2 frames">
+
+<a id="playfield-gravity"></a>**Playfield gravity [ ] whole playfield fall one row every [n] frames** — makes floating playfield pixels fall until they land on a lit pixel or the bottom row, on the whole playfield or (unticked) in an area. 0 frames drops them all at once; otherwise they move down one row every n frames. On DPC+ the coprocessor does it.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_gravity_done.png?v=1" width="263" alt="Playfield gravity done">
+
+**Playfield gravity done** — true when no playfield gravity is running or waiting (if-statement only).
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_when_gravity_done.png?v=1" width="325" alt="When playfield gravity is done">
+
+**When playfield gravity is done** — runs the blocks inside once, in the frame after the pixels have landed. Put it in code that runs every frame.
 
 ---
 
@@ -165,51 +193,13 @@ Combine it with **Playfield [Set/Clear/Flip] pixel** to, for example, shoot hole
 
 ---
 
-### Utility
+### Draw
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_area_clear.png?v=2" width="596" alt="Playfield area from X 0 Y 0 to X 3 Y 3 is clear">
+The Draw blocks share one drawing engine: their work waits in a queue and is drawn at the end of the frame while there is time left, so a big shape is spread over several frames and the screen does not roll. On DPC+ the coprocessor draws circles and terrain.
 
-**Playfield area from X [x1] Y [y1] to X [x2] Y [y2] is clear** — true when every playfield pixel in the rectangle is off; slow for big areas, and can't be used inside a custom function.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_circle.png?v=4" width="1329" alt="Playfield Set circle at X 16 Y 5 radius 4 padding the same on all sides 0 over several frames keep it round on short rows">
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set.png?v=3" width="453" alt="Playfield set to ( Playfield Title-Screen)">
-
-**Playfield set to [selection]** — updates the currently displayed background.
-
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set_select.png?v=3" width="255" alt="Playfield Title-Screen">
-
-**Playfield [name]** — looks up a background by name and reports its number, for "Background set to."
-
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_set_color.png?v=2" width="445" alt="Playfield set Background color to 20">
-
-**Playfield set [Background/Playfield] color to [color]** — sets the background or playfield color.
-
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_get_color.png?v=2" width="294" alt="Get Background color">
-
-**Get [Background/Playfield] color** — reads the current background or playfield color.
-
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_get_pixel.png?v=2" width="424" alt="Playfield get pixel at X 0 and Y 1">
-
-**Playfield get pixel at X [x] and Y [y]** — reads a single playfield pixel (if-statement only).
-
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_pixel_to_sprite.png?v=3" width="607" alt="Convert playfield X 0 to single-wide sprite">
-
-**Convert playfield [X/Y] [n] to [single-wide sprite/double/quad-wide sprite]** — converts a playfield column/row to the matching sprite coordinate; the optional column socket (0-31) picks the column for DPC+ Y conversions.
-
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_sprite_to_pixel.png?v=3" width="605" alt="Convert single-wide sprite X 0 to playfield">
-
-**Convert [single-wide sprite/double/quad-wide sprite] [X/Y] [n] to playfield** — converts a sprite coordinate to the matching playfield column/row.
-
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_priority_set.png?v=1" width="510" alt="Sprite priority Sprites above playfield (default)">
-
-**Sprite priority [Sprites above playfield / Playfield above sprites]** — whether the playfield/ball draw in front of or behind sprites.
-
----
-
-#### Draw
-
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_circle.png?v=3" width="875" alt="Playfield Set circle at X 16 Y 5 radius 4 padding the same on all sides 0 left 0 right 0 top 0 bottom 0">
-
-**Playfield [Set / Clear / Flip] circle at X [x] Y [y] radius [r] padding [the same on all sides / separate for each side]** — sets, clears or flips playfield pixels within the radius (up to 15) of the center; padding leaves edge columns and rows alone.
+**Playfield [Set / Clear / Flip] circle at X [x] Y [y] radius [r] padding [the same on all sides / separate for each side] [ ] over several frames [ ] keep it round on short rows** — sets, clears or flips playfield pixels within the radius (up to 15) of the center; padding leaves edge columns and rows alone (top and bottom up to 255 rows, left and right up to 15). Keep it round adds rows on playfields with short rows so the circle looks round.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_fill_area.png?v=4" width="603" alt="Playfield Set area from X 0 Y 0 to X 3 Y 3">
 
@@ -230,9 +220,61 @@ Combine it with **Playfield [Set/Clear/Flip] pixel** to, for example, shoot hole
 
 **Playfield [Set/Clear/Flip] [Horizontally/Vertically] [n] pixels at X [x] and Y [y]** — draws a horizontal or vertical line of pixels.
 
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_flood_fill.png?v=1" width="404" alt="Playfield Fill from X 0 Y 0">
+
+**Playfield [Fill / Erase] from X [x] Y [y]** — Fill sets every off pixel joined to that pixel (up, down, left or right) up to the lit pixels; Erase clears every lit pixel joined to it.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_flood_fill_stop.png?v=1" width="229" alt="Stop playfield fill">
+
+**Stop playfield fill** — stops the fill being drawn and drops the fills waiting in the queue.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_flood_fill_done.png?v=1" width="237" alt="Playfield fill done">
+
+**Playfield fill done** — true when no fill is being drawn or waiting (if-statement only).
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_generate_terrain.png?v=1" width="1047" alt="Playfield generate terrain on bottom height min 3 max 6 roughness 2 overhangs 0 caves 0 tile">
+
+**Playfield generate terrain on [bottom / top / left / right] height min [n] max [n] roughness [0-8] overhangs [0-4] caves [0-4] [ ] tile** — random ground along an edge, between the two heights. Overhangs are ledges with a gap below; tile makes the end of the edge come back to the height of its start.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_generate_terrain_done.png?v=1" width="317" alt="Playfield all terrain done">
+
+**Playfield [side] terrain done** — true for one frame, the one after the terrain of that side is finished (if-statement only).
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_when_terrain_done.png?v=1" width="380" alt="When playfield all terrain is done">
+
+**When playfield [side] terrain is done** — runs the blocks inside once, in the frame after that terrain is finished. Put it in code that runs every frame.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_draw_speed.png?v=1" width="486" alt="Set playfield draw speed to 0 steps per frame">
+
+**Set playfield draw speed to [n] steps per frame** — how many steps (a pixel or a row) of drawing each frame may take, 1 to 15; 0 draws as fast as the frame allows. Lower is slower, so the picture builds up over more frames.
+
 ---
 
-#### Tile
+### Utility
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_area_clear.png?v=2" width="596" alt="Playfield area from X 0 Y 0 to X 3 Y 3 is clear">
+
+**Playfield area from X [x1] Y [y1] to X [x2] Y [y2] is clear** — true when every playfield pixel in the rectangle is off; slow for big areas, and can't be used inside a custom function.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_get_pixel.png?v=2" width="424" alt="Playfield get pixel at X 0 and Y 1">
+
+**Playfield get pixel at X [x] and Y [y]** — reads a single playfield pixel (if-statement only).
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_pixel_to_sprite.png?v=4" width="299" alt="Convert playfield X 0 to single-wide sprite">
+
+**Convert playfield [X/Y] [n] to [single-wide sprite/double/quad-wide sprite]** — converts a playfield column/row to the matching sprite coordinate; the optional column socket (0-31) picks the column for DPC+ Y conversions.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_sprite_to_pixel.png?v=4" width="398" alt="Convert single-wide sprite X 0 to playfield">
+
+**Convert [single-wide sprite/double/quad-wide sprite] [X/Y] [n] to playfield** — converts a sprite coordinate to the matching playfield column/row.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_priority_set.png?v=1" width="510" alt="Sprite priority Sprites above playfield (default)">
+
+**Sprite priority [Sprites above playfield / Playfield above sprites]** — whether the playfield/ball draw in front of or behind sprites.
+
+---
+
+### Tile
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_tile_set.png?v=1" width="550" alt="Set playfield tile at column 0 row 0 to tile 0">
 
@@ -246,7 +288,6 @@ Combine it with **Playfield [Set/Clear/Flip] pixel** to, for example, shoot hole
 
 **Shake screen for [n] frames** — shakes the screen up and down by one scanline for n frames (at most 127); trigger once.
 
-
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_rainbow_colors.png?v=3" width="649" alt="Playfield rainbow colors, offset 0">
 
 **Playfield rainbow colors, offset [n]** — gives every playfield row a different color; needs **Playfield row colors** on in Options.
@@ -254,3 +295,7 @@ Combine it with **Playfield [Set/Clear/Flip] pixel** to, for example, shoot hole
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_rainbow_colors_stop.png?v=2" width="317" alt="Stop playfield rainbow colors">
 
 **Stop playfield rainbow colors** — stops the rainbow and restores the background's row colors.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_change_row_colors.png?v=1" width="427" alt="Change Playfield row colors by 16">
+
+<a id="change-row-colors"></a>**Change [Playfield / Background] row colors by [n]** — DPC+ only: adds a number to the color of every row. 16 is the next hue at the same brightness, so inside an Every x frames block the rows cycle through the hues (palette cycling). Needs per-row colors on in the Options tab.

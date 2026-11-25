@@ -17,7 +17,7 @@ Sits at the left end of the row. What is in it depends on the tab, but every tab
 ## History
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/undo.svg?v=3" width="24" height="34" align="top" alt="undo icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/redo.svg?v=3" width="24" height="34" align="top" alt="redo icon">  
-**Undo** (**Ctrl+Z**) / **Redo** (**Ctrl+Y**) — step through this graphic's edit history, saved to the project at once. The steps remembered are set by the [Undo steps](Options#undo-steps) option (default 99).
+**Undo** (**Ctrl+Z**) / **Redo** (**Ctrl+Y**) — step through the edits of the tab, saved to the project at once. One list holds the strokes of every canvas of the tab in order, including strokes made before a card was collapsed or the tab was left. The steps remembered are set by the [Undo steps](Options#undo-steps) option (default 99).
 
 ## Drawing tools
 
@@ -60,6 +60,7 @@ Working with a selection:
 - Switching from a selection tool or Move to a drawing tool clears the selection.
 - **Escape** — clears the current selection (and cancels an in-progress, not-yet-closed polygon).
 - **Delete** / **Backspace** — clears the pixels inside the selection (the selection stays).
+- **Ctrl+C** / **Ctrl+X** / **Ctrl+V** — copies, cuts or pastes the selected pixels. A paste can go onto another canvas, and arrives as a selection you can move.
 - Clicking outside the canvas (not on this toolbar) deselects.
 
 ## Mirror and flip

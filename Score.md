@@ -19,6 +19,7 @@ Every font can be redrawn below; edits are kept per font (marked "(edited)") and
 - **Score background color** — the score row's background color; "Use background color" makes it track the live background. On the standard kernel it only takes effect when the Text Minikernel is in use; on DPC+ it always does.
 - **Add score padding** (Custom/Squish Custom only) — 0, 1 or 2 extra scanlines of background color after the digits.
 - <a id="five-score-digits"></a>**5 score digits** — shows five digits instead of six (scores up to 99999), centered. Applies to the standard kernel, DPC+ and the Text Minikernel.
+- <a id="score-layout"></a>**Score layout** — one score, or two scores side by side: 3 + 3, 4 + 2 or 5 + 1 digits (batari Basic's score minikernels, standard kernel only). It is still one number, so 123456 shows as 123 456 with 3 + 3. The **Set score layout** block switches layouts while the game runs, and **Score left** / **Score right** read and change one side. Only the layouts the project uses go in the ROM.
 
 ## Drawing custom digits
 
@@ -41,6 +42,19 @@ On the Actions tab, the **Score** category has these blocks:
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_change.png?v=1" width="230" alt="Score change by 1">
 
 **Score** / **Score set to [n]** / **Score change by [n]** — reads, sets, or adds to the six-digit score.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_layout_set.png?v=1" width="335" alt="Set score layout to 3 + 3">
+
+<a id="score-layout"></a>**Set score layout to [one score / 3 + 3 / 4 + 2 / 5 + 1]** — switches how the score shows while the game runs: one six-digit score or two scores. The Score tab's layout shows first. Standard kernel only.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_left_get.png?v=1" width="157" alt="Score left">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_left_set.png?v=1" width="248" alt="Score left set to 0">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_left_change.png?v=1" width="274" alt="Score left change by 1">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_right_get.png?v=1" width="166" alt="Score right">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_right_set.png?v=1" width="257" alt="Score right set to 0">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_right_change.png?v=1" width="283" alt="Score right change by 1">
+
+**Score left** / **Score right** and their **set to [n]** / **change by [n]** — read, set or add to one side of a two-score layout, 0 to 255 (a larger side reads 255). They follow the layout showing, and a change never carries into the other side.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_color_get.png?v=1" width="195" alt="Score color">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_color_set.png?v=1" width="404" alt="Score set color to ( Color )">  
@@ -65,7 +79,6 @@ On the Actions tab, the **Score** category has these blocks:
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_font_set.png?v=1" width="299" alt="Score set font to primary">
 
 **Score set font to [primary/secondary]** — switches the score digits to the primary or secondary font; does nothing without a secondary font.
-
 
 ---
 

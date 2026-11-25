@@ -16,6 +16,7 @@ The Sprites tab defines a shared pool of **animations**: named sequences of draw
 - **Animation name** — shown in the "Animation" dropdown wherever you select it in your blocks.
 - **ID** — a permanent number, separate from the name or list position.
 - **Preview scale (1x/2x/4x)** — stretches the frame previews on this tab to show a wider player. Display only; the game is unchanged.
+- <a id="single-height"></a>**1 LINE / 2 LINE** — DPC+ and PXE: with 1 LINE each row of the animation is one scanline tall, so it has twice the rows in the same height (the grid shows each row half as tall). 2 LINE is the standard kernel's height.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
 **Delete this animation** (or select it and press **Delete**) — asks for confirmation. Only available with more than one animation.
@@ -37,6 +38,8 @@ Each animation holds one or more frames, each 8 pixels wide:
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=3" width="24" height="34" align="top" alt="delete icon">  
 **Delete this frame** (or select it and press **Delete**) — only available with more than one frame.
+
+<a id="select-frames"></a>To select several frames, **Ctrl+click** (**Cmd+click** on a Mac) frames outside their pixels to add or remove them, or **Shift+click** to select a run of frames; a plain click selects one. The delete button of a selected frame then deletes them all (one frame is always kept). This works on the Title tab too.
 
 ### Previewing an animation
 
@@ -185,7 +188,7 @@ Works in all 8 and 16 directions and needs one variable per object.
 
 **Speed** is 0 to 7 pixels per frame (higher values are held at 7). **Throttle movement** paces the movement.
 
-The **angle** runs clockwise from Up; an out-of-range value uses the **default** direction. **16 directions** doubles the angle resolution.
+The **angle** runs clockwise from Up; an out-of-range value uses the **default** direction. **16 directions** doubles the angle resolution, and **any direction** takes an angle of 0-255 for a full turn (0 up, 64 right, 128 down, 192 left; no default, and every angle moves at the same speed).
 
 **8 directions** (the default):
 
@@ -249,11 +252,11 @@ Velocity-based movement, independent of Fire.
 
 ---
 
-#### Inertia
+#### Gravity
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_inertia_accelerate.png?v=1" width="1013" alt="Start Accelerate Player 0 toward direction 0 by 1 , max speed 10 false 16 directions false Fine">
 
-**Accelerate [object] toward direction [dir] by [rate], max speed [n]** — accelerates the object toward a direction each frame, up to max speed.
+**Accelerate [object] toward direction [dir] by [rate], max speed [n] [8 directions / 16 directions / any direction]** — accelerates the object toward a direction each frame, up to max speed. With **any direction** the direction is 0-255, a full turn (0 up, 64 right, 128 down, 192 left).
 
 **Stop accelerating [object]** — stops accelerating; existing velocity keeps moving the object.
 
@@ -261,9 +264,13 @@ Velocity-based movement, independent of Fire.
 
 **Decelerate [object] by [rate]: [Start/Stop]** — Start applies friction toward 0 each frame until Stop.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_gravity.png?v=1" width="944" alt="Start Gravity Player 0 speed up every 4 frames, max fall speed 4 bounce keeps 100%">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_gravity.png?v=2" width="1395" alt="Start Player 0 gravity 3 max fall speed 4 bounce keeps 100% pull toward direction 128 stop at playfield use pixel width">
 
-**[Start/Stop] Gravity [object] speed up every [n] frames, max fall speed [n] bounce keeps [%]** — pulls the object down, with fall speed growing up to the maximum; Stop turns it off.
+**[Start/Stop] [object] gravity [n] max fall speed [n] bounce keeps [%] pull toward direction [n] stop at playfield [ ] use pixel width [ ]** — pulls the object, its fall speed growing by n eighths of a pixel each frame up to the maximum (pixels a frame). Pull toward direction turns the pull (a full turn is 256, 128 is down). Stop at playfield (pulling down only) lands the object flush on lit playfield pixels; use pixel width makes its box as wide as the sprite's drawn columns.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/object_gravity_control.png?v=1" width="321" alt="Start gravity Player 0">
+
+**[Start / Stop] gravity [object]** — turns the gravity a Gravity block gave the object on again (from a fall speed of 0) or off. Inside a When collision block it can take the **Colliding sprite**.
 
 **Shared across all five:**
 
@@ -353,7 +360,6 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_pool_free.png?v=1" width="397" alt="Sprite pool ID 1 has a free sprite">
 
 **Sprite pool ID [n] is full** / **Sprite pool ID [n] has a free sprite** — true while every sprite is in use, or while at least one is free.
-
 
 ---
 

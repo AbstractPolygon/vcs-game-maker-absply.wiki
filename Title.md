@@ -100,6 +100,14 @@ A 48x1 or 48x2 graphic can have a colored area behind its picture, drawn with th
 
 Frames can differ in picture background, so it changes as the animation advances. Block settings last until the next frame starts.
 
+### Ball behind the picture (48x2 graphics)
+
+<a id="ball"></a>The ball can add another color behind a 48x2 graphic. Click the **Ball mode** button on the card and paint the cells where the ball shows: each row can have the ball on or off, where you paint it, with a ball color for the row (a color per two rows on graphics with row colors). Out of Ball mode the canvas shows the ball as the kernel draws it. The Eraser makes a ball line shorter, and the marquee and Move take the ball cells and their colors along.
+
+### Two colors, left and right (DPC+)
+
+<a id="two-tone"></a>A 48x2 graphic with **Two colors, left and right (DPC+)** ticked has a second color strip: the left 24 pixels of each row take the left color and the right 24 the right color, drawn the way the AtariAge logo is. Only its first frame is used (no animation, scrolling, window height, ball or picture background). On the other kernels the graphic is drawn as usual.
+
 ## Player sprites
 
 A "Player sprites" card draws up to 2 hardware sprites. Pick **Player 0 animation** and/or **Player 1 animation** from your Sprite animations.
@@ -169,6 +177,10 @@ On the Actions tab, the **Title** category has these blocks:
 
 **Start title screen** — starts the title screen over.
 
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_while_showing.png?v=1" width="317" alt="While title screen is showing">
+
+<a id="while-title-screen-is-showing"></a>**While title screen is showing** — runs the blocks inside every frame while the title screen is drawn. In Title screen start, after Start title screen, the blocks after it wait until End title screen. Draw title screen, When animation finishes and End title screen work inside it.
+
 ---
 
 ### Animation
@@ -212,7 +224,6 @@ On the Actions tab, the **Title** category has these blocks:
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_edge_reached.png?v=1" width="767" alt="When title screen scroll of No scrolling graphics configured reaches the Top ?">
 
 **When title screen scroll of [graphic] reaches the [Top/Bottom]** — runs once when a stop-at-edge scroll lands on the top or bottom edge.
-
 
 ---
 
