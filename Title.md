@@ -51,7 +51,7 @@ Each bitmap graphic holds one or more **frames** of animation:
 - **Duration** — available once a card has more than one frame: how many game frames this frame is displayed. Minimum 1.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg?v=3" width="24" height="34" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg?v=3" width="24" height="34" align="top" alt="content paste icon">  
-**Copy this frame's image** / **Paste copied image onto this frame** — copies or pastes the pixels, row colors and picture background.
+**Copy this frame's image** / **Paste copied image onto this frame** — copies or pastes the pixels, row colors, picture background and ball.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-copy.svg?v=3" width="24" height="34" align="top" alt="content copy icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-paste.svg?v=3" width="24" height="34" align="top" alt="content paste icon">  
 **Copy this frame's row colors only** / **Paste copied row colors only onto this frame** — copies or pastes just the row colors.
@@ -102,7 +102,7 @@ Frames can differ in picture background, so it changes as the animation advances
 
 ### Ball behind the picture (48x2 graphics)
 
-<a id="ball"></a>The ball can add another color behind a 48x2 graphic. Click the **Ball mode** button on the card and paint the cells where the ball shows: each row can have the ball on or off, where you paint it, with a ball color for the row (a color per two rows on graphics with row colors). Out of Ball mode the canvas shows the ball as the kernel draws it. The Eraser makes a ball line shorter, and the marquee and Move take the ball cells and their colors along.
+<a id="ball"></a>The ball can add another color behind a 48x2 graphic. Click the **Ball mode** button on the card and paint the cells where the ball shows: each row can have the ball on or off, where you paint it, with a ball color for the row (a color per two rows on graphics with row colors). Out of Ball mode the canvas shows the ball as the kernel draws it. The Eraser makes a ball line shorter, and the marquee and Move take the ball cells and their colors along, as do Copy, Cut, Paste and Delete of a selection (Ctrl+C, X, V, Delete), Flip, and the frame Copy, Paste and Add frame buttons.
 
 ### Two colors, left and right (DPC+)
 

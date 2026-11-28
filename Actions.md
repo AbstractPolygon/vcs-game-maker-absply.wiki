@@ -482,11 +482,11 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_get.png?v=3" width="629" alt="Collided Player 0 and Player 0 false use box whole sprite">
 
-**Collided [object] and [object] [ ] use box [whole sprite / 8x8 / 8x4 / 8x2]** — true if two objects collided; use box tests the sprite's whole box, or only its lowest 8, 4 or 2 lines. DPC+ adds Players 2 to 9.
+**Collided [object] and [object] [ ] use box [whole sprite / 8x8 / 8x4 / 8x2]** — true if two objects collided; use box tests the sprite's whole box, or only its lowest 8, 4 or 2 lines. DPC+ adds Players 2 to 9. The first dropdown also has **Any sprite** and **Player sprites** (the players only).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/collision_when.png?v=1" width="647" alt="When Player 0 and Player 1 collide use box whole sprite">
 
-<a id="when-collision"></a>**When [object] and [object] collide [ ] use box [...]** — runs the blocks inside once, in the frame the two objects start to collide, and again only after they were apart. **Any sprite** in the first dropdown takes any sprite, and Start / Stop gravity can then name the **Colliding sprite**. Put it in code that runs every frame.
+<a id="when-collision"></a>**When [object] and [object] collide [ ] use box [...]** — runs the blocks inside once, in the frame the two objects start to collide, and again only after they were apart. **Any sprite** in the first dropdown takes any sprite, and **Player sprites** only the players (Player 0 and Player 1, on DPC+ also Players 2 to 9). With several sprites the blocks inside run once for each sprite that collided. The blocks inside can name the **Colliding sprite** in place of a sprite: Player get, set and change, size, mask, animation playback, ROM noise and rainbow colors; Missile get, set, change and size; Seek to, Gravity, Start / Stop gravity, Bounce, Stop fire, Accelerate, Decelerate and Scroll with playfield. Put it in code that runs every frame.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_overlap_event.png?v=1" width="533" alt="Sprite Player 0 and Player 1 overlap starts">
 

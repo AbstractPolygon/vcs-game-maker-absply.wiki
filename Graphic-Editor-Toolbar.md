@@ -69,7 +69,7 @@ Working with a selection:
 **Mirror draw horizontally** / **Mirror draw vertically** — on/off buttons that mirror each stroke to the other side (both on: all four corners), for Pencil, Eraser, Line, Rectangle, Oval and Fill. The setting is shared by all editors and resets on reload.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/flip-horizontal.svg?v=3" width="24" height="34" align="top" alt="flip horizontal icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/flip-vertical.svg?v=3" width="24" height="34" align="top" alt="flip vertical icon">  
-**Flip horizontally** (**Shift+H**) / **Flip vertically** (**Shift+V**) — mirrors the whole graphic, or the selection; a vertical flip also flips row colors.
+**Flip horizontally** (**Shift+H**) / **Flip vertically** (**Shift+V**) — mirrors the whole graphic, or the selection; a vertical flip also flips row colors. On the Title tab the ball goes along.
 
 ## Image files
 
