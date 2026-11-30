@@ -43,7 +43,7 @@ Click the icon button next to a value to pick its entry format; the stored byte 
 7. **Background** — a dropdown of backgrounds, storing the ID. Dropdown formats update when IDs change.
 8. **Sound effect** — a dropdown of your Sound tab entries.
 9. **Song** — a dropdown of your Music tab's songs.
-10. **Text string** — a dropdown of your Text tab's entries.
+10. **Text string** — a dropdown of your Text tab's entries: the ones in no folder first, then each folder's under a heading with its name (a folder in a folder as "Outer / Inner").
 11. **Data table** — a dropdown of tables, storing the ID so a cell can point at another table.
 
 The dropdown formats build tables that reference other parts of the project.

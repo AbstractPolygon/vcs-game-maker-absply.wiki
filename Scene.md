@@ -15,18 +15,21 @@ Each scene is kept as a card on the [Data](Data) tab. A "Set scene" block builds
 
 Under the card's name fields is the scene view with the sprites on it, and a panel of settings beside it.
 
-- **Add sprite** — lists the sprites the scene can still take: Player 0, Missile 0, Missile 1 and the Ball, plus enabled virtual players on DPC+. Each sprite appears once.
+- **Add sprite** (the icon buttons above the scene view: add sprite, add trigger, add offset area, add point) — lists the sprites the scene can still take: Player 0, Missile 0, Missile 1 and the Ball, plus enabled virtual players on DPC+. Each sprite appears once.
 - Click a sprite's name chip or the sprite to select it, then drag it or use the arrow keys; the **X** and **Y** fields can be typed in.
 - **Height** — for a missile or the ball, how many lines tall it is.
 - **Color** — a color for the sprite, or clear it to use the picture's colors.
 - **Animation** (players) — the [Sprites](Sprites) tab animation shown; **Leave as it is** keeps the current one.
 - **Width** — **Leave as it is**, 1, 2, 4 or 8 pixels for a missile or the ball, or a width and copies choice for a player.
 - **Facing left** (players) and **Hidden** — flip the picture, or keep the sprite off the screen.
+- **Shown only when a variable passes a test** — pick a **Variable**, the whole variable or one **Bit** of it, and the **Test** (=, not =, <, <=, >, >=) and **Value**, or whether the bit **Is** 1 or 0. It is tested when the scene is set: when the variable fails, the sprite is hidden and moved off the picture.
 - **Remove sprite** takes the selected sprite out; the Delete key also removes a selected sprite, trigger or area.
 
 ## Triggers
 
 **Add trigger** puts a draggable, resizable rectangle on the scene. Give it a **name** and tick the sprites under **Triggered by**; it fires when one comes in, and not again until it leaves.
+
+**When a sprite touches it** — **Nothing by itself** (the On trigger blocks act), or **Set up a scene**: pick the **Scene to set up**, and with **Put a sprite at a point** put sprites at points of that scene (**Put sprite** / **At point**) instead of where the scene puts them.
 
 **Trigger function/subroutine** — tick it to pick a Subroutine or Function to call when the trigger fires; a Function shows a field per argument.
 
@@ -34,13 +37,17 @@ Under the card's name fields is the scene view with the sprites on it, and a pan
 
 **Add offset area** marks a playfield rectangle whose pixels move, like the Playfield offset block (see [Actions](Actions)). Choose the direction, size, **How often** and **+ frames**; **Remove offset area** deletes it.
 
+## Points
+
+**Add point** puts a named place on the scene, dragged like a sprite. Give it a **Point name** (the Scene point blocks pick it by name, so scenes can reuse names), set its **X** and **Y**, and pick a sprite under **Move to it when the scene is set** to put that sprite there. **Remove point** deletes it.
+
 A scene only sets what it holds: a sprite that is not in the scene is left as it was.
 
 ## Blocks
 
 On the Actions tab, the **Scene** category has these blocks:
 
-Scenes are made on the [Scene tab](Scene); these two blocks put one on the screen.
+Scenes are made on the [Scene tab](Scene); the first two blocks put one on the screen.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set.png?v=1" width="299" alt="Set scene">
 
@@ -55,6 +62,10 @@ Scenes are made on the [Scene tab](Scene); these two blocks put one on the scree
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_on_by_number.png?v=3" width="407" alt="On trigger number 1 of scene ID 0"><br>**On trigger number [n] of scene ID [id]** — the same by trigger number (from 1) and scene ID, which can be variables; scene ID 0 means the showing scene.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_fired.png?v=4" width="460" alt="Trigger any trigger fired"><br>**Trigger [name] fired** — true for one frame when a sprite entered the trigger.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_point_move.png?v=1" width="398" alt="Move Player 0 to scene point Spawn"><br>**Move [sprite] to scene point [name]** — puts the sprite at that point of the showing scene (its X and Y set to the point's). Points are picked by name, so each scene can have the point in a different place.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_point_get.png?v=1" width="283" alt="Scene point Spawn X"><br>**Scene point [name] [X / Y]** — the X or Y of that point of the showing scene, in the numbers the X and Y blocks take; 0 when no scene has the point.
 
 Use the scene blocks where a stage or menu starts.
 

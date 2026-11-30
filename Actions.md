@@ -896,6 +896,14 @@ Scenes are made on the [Scene tab](Scene); these two blocks put one on the scree
 
 Use them where a stage or menu starts.
 
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_point_move.png?v=1" width="398" alt="Move Player 0 to scene point Spawn">
+
+**Move [sprite] to scene point [name]** — puts the sprite at that point of the showing scene (see Points on the [Scene](Scene) page).
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_point_get.png?v=1" width="283" alt="Scene point Spawn X">
+
+**Scene point [name] [X / Y]** — the X or Y of that point of the showing scene; 0 when no scene has the point.
+
 ## Score
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_get.png?v=1" width="113" alt="Score">  

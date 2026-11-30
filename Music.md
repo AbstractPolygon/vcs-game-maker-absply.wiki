@@ -1,6 +1,6 @@
-*This feature is in early alpha - things may change or break.*
+*This feature is in beta (1.5) - things may change.*
 
-The Music tab builds **songs**: a sequence of reusable **patterns**, each holding one or more **instrument tracks** of notes, played back using Sound tab presets as instruments.
+The Music tab builds **songs**: a playlist of reusable **patterns**, each holding one or more **instrument tracks** of notes, played back using Sound tab presets as instruments.
 
 <img width="893" height="629" alt="image" src="https://github.com/user-attachments/assets/5223a1b0-2637-4829-976f-7926acc8d6fd" />
 
@@ -42,29 +42,38 @@ Click the **+** button in the bottom-right corner to add a new song. Each card h
 **Auto-switch to whichever pattern is playing** (target icon) — the visible pattern follows playback.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/repeat.svg?v=2" width="24" height="34" align="top" alt="repeat icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg?v=2" width="24" height="34" align="top" alt="stop icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg?v=2" width="24" height="34" align="top" alt="play icon">  
-**Loop** / **Stop** (**Space**) / **Play the full pattern sequence** (**Space**) — preview this song in the browser. **Loop** repeats it until stopped; Space toggles Stop and Play.
+**Loop** / **Stop** (**Space**) / **Play the song: the clips of every lane** (**Space**) — preview this song in the browser. **Loop** repeats it until stopped; Space toggles Stop and Play.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/delete.svg?v=2" width="24" height="34" align="top" alt="delete icon">  
 **Delete this song** — asks for confirmation; only shown when there is more than one song.
 
 The chevron collapses a song; drag the strip at the top of a card to reorder songs.
 
-## Sequence
+## Sequencer
 
-The order patterns play in for this song - a row of chips, each referencing one pattern:
+The song's playlist: a **lane** for each music channel of the kernel (2 on the standard kernel and PXE, 4 on DPC+), with **clips** of the song's patterns along it. The clips of every lane play together, each lane on its channel. An instrument row set to **Any (lane)** plays on the channel of the lane its pattern's clip is on.
 
-&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/plus.svg?v=2" width="24" height="34" align="top" alt="plus icon">  
-**Add pattern** — appends a chip for one of this song's patterns to the sequence.
+The Sequencer's toolbar, left to right:
 
-- Click a chip to make it the active pattern shown/edited below.
-- **×N** on a chip / dragging its right-edge handle — repeats that pattern N times in a row.
-- The **×** on a chip removes it from the sequence.
-- Each chip's "ID: N" badge is its position in the sequence (1 = first), used by the "When sequence chip has finished playing" block.
-- Drag a chip's body to reorder the sequence.
+- **Undo** / **Redo** — the playlist's changes.
+- **Move** — drag a clip along its lane or to another lane; drag its right edge to repeat it.
+- **Clip snap (slices per step)** — where clips and their edges land.
+- **Add pattern** and the lane beside it — puts a clip of a pattern at the end of that lane.
+- **Fit zoom to this song's clips**, **Zoom out**, the zoom slider and **Zoom in**.
+- **Loop** / **Stop** / **Play the song: the clips of every lane** (**Space**).
+
+On the playlist:
+
+- Click a clip to show and edit its pattern below. The pattern's ID and name are in the clip's top left corner.
+- Drag a clip's right edge to make it longer (the pattern repeats) or shorter (it is cut on the snap, also shorter than the pattern).
+- The **×** on a clip removes it.
+- Drag the bar under the lanes to make them taller or shorter: tall lanes show the notes of each clip's pattern. Double-click a lane's label to collapse or expand it.
+- A playhead shows where the song is while it plays.
+- A "sequence chip" of the Music blocks below is a clip of the playlist.
 
 ## Patterns
 
-The active pattern (picked via the Sequence chips, or the name field below) shows:
+The active pattern (picked by clicking a clip of the Sequencer, or by the name field below) shows:
 
 - **Pattern name** — a combobox: pick an existing pattern from this song, or type a new name to create one.
 

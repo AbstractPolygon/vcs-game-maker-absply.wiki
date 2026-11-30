@@ -22,6 +22,8 @@ Click the **+** button in the bottom-right corner to add a new message. Each car
 - **ID** (the badge in the card's top-left) — the message's number, its position in the list (1 = first), used by the "Show text ID"/"Scroll text ID" blocks. Reordering, deleting or copying renumbers messages and references follow.
 - <a id="message-text"></a>**Text** — the message, up to 240 characters; Enter starts a new line. Use the "Scroll text" blocks to scroll a message longer than the display.
 
+A project's messages together can be more than 256 characters: the game then keeps them in pages of 256 bytes, 15 one-line messages a page, up to 12 pages (about 180 one-line messages). No variable is added and every page draws in the same time. A message never crosses a page, so with the text in pages a scrolling message can be up to 181 characters. A project past 12 pages stops the build with a message saying so.
+
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-align-left.svg?v=3" width="24" height="34" align="top" alt="format align left icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-align-center.svg?v=3" width="24" height="34" align="top" alt="format align center icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/format-align-right.svg?v=3" width="24" height="34" align="top" alt="format align right icon">  
 **Justify** — left, center, or right. Only affects static text, not scrolling.
 
