@@ -27,7 +27,7 @@ The digit editors (Custom and Squish Custom show them at once; the other fonts s
 
 <img alt="image" src="images/646384f2-c775-4fbf-93d4-4884b44dd521.png" width="800" />
 
-- <a id="extra-glyphs"></a>**Use extra glyphs (10-15)** — adds 6 drawable glyph slots beyond the ten digits, costing 48 bytes of ROM.
+- <a id="extra-glyphs"></a>**Use extra glyphs (10-15)** — adds 6 drawable glyph slots beyond the ten digits, costing 48 bytes of ROM (none while all six are blank). A score digit set to 10 to 15 with the **Score digit set to** block shows glyph 10 to 15: symbols such as a heart, an arrow or a colon. The blocks that set or change the whole score make only digits 0 to 9, and adding to a score that has a digit of 10 to 15 gives wrong digits, so keep glyphs in digits the score does not count in. With **5 score digits** the leftmost digit is not drawn.
 - Each digit has an 8-pixel-wide pixel grid; the tools are described on the [Graphic Editor Toolbar](https://github.com/NickR-Git/vcs-game-maker-absply/wiki/Graphic-Editor-Toolbar) page.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/restore.svg?v=3" width="24" height="34" align="top" alt="restore icon">  
@@ -74,7 +74,7 @@ On the Actions tab, the **Score** category has these blocks:
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_digit_set.png?v=1" width="293" alt="Score digit 1 set to 0">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_digit_change.png?v=1" width="320" alt="Score digit 1 change by 1">
 
-**Score digit [1-6]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes one digit (0-9), left to right.
+**Score digit [1-6]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes one digit (0-9), left to right. 10 to 15 show the [extra glyphs](#extra-glyphs) of the score font; change by does not carry into the next digit.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_font_set.png?v=1" width="299" alt="Score set font to primary">
 
