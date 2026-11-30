@@ -914,7 +914,7 @@ Use them where a stage or menu starts.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_layout_set.png?v=1" width="335" alt="Set score layout to 3 + 3">
 
-<a id="score-layout"></a>**Set score layout to [one score / 3 + 3 / 4 + 2 / 5 + 1]** — switches how the score shows while the game runs: one six-digit score or two scores. The Score tab's layout shows first. Standard kernel only.
+<a id="score-layout"></a>**Set score layout to [one score / 3 + 3 / 4 + 2 / 5 + 1]** — switches how the score shows while the game runs: one six-digit score or two scores. The Score tab's layout shows first. Standard and DPC+ kernels.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_left_get.png?v=1" width="157" alt="Score left">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_left_set.png?v=1" width="248" alt="Score left set to 0">  

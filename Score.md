@@ -14,12 +14,12 @@ Every font can be redrawn below; edits are kept per font (marked "(edited)") and
 - <a id="secondary-score-font"></a>**Secondary score font** — a second font the **Score set font to [primary/secondary]** block can switch to at runtime. **None** is the default.
   - The secondary font has the ten digits only and costs very little ROM.
   - With one chosen, **Edit primary / Edit secondary** buttons pick which font you draw, and **Use extra glyphs (10-15)** is turned off.
-  - Not available with the Squish fonts or the DPC+ kernel (the dropdown is disabled).
+  - Not available with the Squish fonts (the dropdown is disabled).
 
 - **Score background color** — the score row's background color; "Use background color" makes it track the live background. On the standard kernel it only takes effect when the Text Minikernel is in use; on DPC+ it always does.
 - **Add score padding** (Custom/Squish Custom only) — 0, 1 or 2 extra scanlines of background color after the digits.
 - <a id="five-score-digits"></a>**5 score digits** — shows five digits instead of six (scores up to 99999), centered. Applies to the standard kernel, DPC+ and the Text Minikernel.
-- <a id="score-layout"></a>**Score layout** — one score, or two scores side by side: 3 + 3, 4 + 2 or 5 + 1 digits (batari Basic's score minikernels, standard kernel only). It is still one number, so 123456 shows as 123 456 with 3 + 3. The **Set score layout** block switches layouts while the game runs, and **Score left** / **Score right** read and change one side. Only the layouts the project uses go in the ROM.
+- <a id="score-layout"></a>**Score layout** — one score, or two scores side by side: 3 + 3, 4 + 2 or 5 + 1 digits (batari Basic's score minikernels on the standard kernel, drawn the same way by the DPC+ kernel; not on PXE). It is still one number, so 123456 shows as 123 456 with 3 + 3. The **Set score layout** block switches layouts while the game runs, and **Score left** / **Score right** read and change one side. Only the layouts the project uses go in the ROM.
 
 ## Drawing custom digits
 
@@ -45,7 +45,7 @@ On the Actions tab, the **Score** category has these blocks:
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_layout_set.png?v=1" width="335" alt="Set score layout to 3 + 3">
 
-<a id="score-layout"></a>**Set score layout to [one score / 3 + 3 / 4 + 2 / 5 + 1]** — switches how the score shows while the game runs: one six-digit score or two scores. The Score tab's layout shows first. Standard kernel only.
+<a id="score-layout"></a>**Set score layout to [one score / 3 + 3 / 4 + 2 / 5 + 1]** — switches how the score shows while the game runs: one six-digit score or two scores. The Score tab's layout shows first. Standard and DPC+ kernels.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_left_get.png?v=1" width="157" alt="Score left">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_left_set.png?v=1" width="248" alt="Score left set to 0">  
