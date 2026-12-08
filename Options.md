@@ -38,6 +38,10 @@ Setting the kernel to **DPC+** (an ARM coprocessor cartridge, run in the 6502.ts
 - **Keep backgrounds as runs** — keeps each playfield column as runs of rows. Used only when it takes fewer bytes than the rows (or the tiles); not with the Set playfield tile block.
 - **Not available:** custom score fonts are skipped on DPC+. Player rainbow colors and ROM noise only work on Player 0.
 
+## PXE kernel
+
+**Kernel** → **PXE (alpha 0.1)** runs the game on the ARM coprocessor: up to 17 players and wider playfields, but not every block works on it yet. It is saved as DPC+ with PXE on; its ROM size is fixed, and the ROM panel counts its room from the PXE code space. Leaving PXE puts the playfield back to 32 columns; Reset to Defaults goes back to Standard.
+
 ## Kernel Options
 
 **Use 16-bit random number generator** — Lengthens the random sequence before it repeats. Costs one extra variable.
@@ -50,11 +54,13 @@ Setting the kernel to **DPC+** (an ARM coprocessor cartridge, run in the 6502.ts
 
 **Enable per-row playfield colors** — Lets backgrounds show a different color on every playfield row. Row colors set while it is off are kept but not compiled.
 
+<a id="spread-music-pattern-changes"></a>**Spread music pattern changes over frames** — Off by default, every kernel. When music channels go to their next pattern in the same frame (about 600 cycles each), the later ones wait a frame, so no frame has more than one; their next note is a frame shorter to keep time. Costs 8 cycles a frame, about 45 bytes for each channel after the first and a flag bit a channel.
+
 ## Compiler Options
 
 **Inline random number calls** — Places random number calls inline instead of in a shared subroutine, trading code size for speed. Needs a bankswitched ROM (8k or larger).
 
-**Optimize for speed** — May speed up multiplication and division, at the cost of a larger compiled size.
+**Optimize for speed** — Writes each multiply or divide by a number out in place (shifts and adds, 7 to 61 cycles) instead of calling the shared multiply and divide routines: faster, at the cost of a larger compiled size. Works on the standard kernel, DPC+ and PXE.
 
 **Harmony cart fix (DPC+)** — On by default. Adds `temp1=temp1` after each bank declaration so bank switching works on a Harmony cartridge. Only shown on DPC+.
 

@@ -119,7 +119,7 @@ The chevron collapses the section to instrument chips; click a chip to select th
 
 ## Piano roll
 
-The grid where you place notes: pitch down the rows, one column per step. All visible tracks show, but only the active track can be edited.
+The grid where you place notes: pitch down the rows, one column per step. All visible tracks show, but only the active track can be edited. It opens with C4 (middle C) in the middle of its view.
 
 - <a id="piano-roll-notes"></a>Click a cell to place or remove a note for the active track at that pitch/step.
 - Drag a note's right-edge handle to change its duration.
@@ -151,6 +151,8 @@ The piano roll's toolbar, left to right:
 **Note duration snap** (magnet icon) — toggles snapping of notes to the slice count below.
 
 - **Slices per step** (dropdown) — how many equal slices each step is divided into for snapping.
+
+**MIDI** / **Record** / **Step by step** — a MIDI keyboard plugged in plays the instrument being edited for as long as a key is held (**MIDI**, remembered); a key the instrument cannot play is silent and its row label flashes red, and a drum plays its Hit on every key. **Record** plays the pattern and writes each key's note at the playhead, snapped, as long as it was held. **Step by step** writes each key's note at the cursor and moves it on by the note length; **Left** / **Right** move the cursor a step.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/backup-restore.svg?v=2" width="24" height="34" align="top" alt="backup restore icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/magnify-minus-outline.svg?v=2" width="24" height="34" align="top" alt="magnify minus outline icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/magnify-plus-outline.svg?v=2" width="24" height="34" align="top" alt="magnify plus outline icon">  
 **Zoom** — **Fit**, **Zoom out**, a slider (25% to 1600%) and **Zoom in** change the step width.

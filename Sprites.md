@@ -14,7 +14,7 @@ The Sprites tab defines a shared pool of **animations**: named sequences of draw
 <a id="add-animation"></a>Click the **+** button in the bottom-right corner to add a new animation. Each card has:
 
 - **Animation name** — shown in the "Animation" dropdown wherever you select it in your blocks.
-- **ID** — a permanent number, separate from the name or list position.
+- **ID** — a permanent number, separate from the name or list position. Beside it, the graphic's size in ROM: "≈N bytes" worked out from the picture while you draw, the bytes the last build used until you change it again, or "not in ROM" when the build left it out.
 - **Preview scale (1x/2x/4x)** — stretches the frame previews on this tab to show a wider player. Display only; the game is unchanged.
 - <a id="single-height"></a>**1 LINE / 2 LINE** — DPC+ and PXE: with 1 LINE each row of the animation is one scanline tall, so it has twice the rows in the same height (the grid shows each row half as tall). 2 LINE is the standard kernel's height.
 

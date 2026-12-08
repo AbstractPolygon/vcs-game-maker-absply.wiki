@@ -18,6 +18,7 @@ Click **Add a new title screen page** at the bottom to add a page. Each page has
 
 - **Page name** — shown in the "Draw title screen" block's dropdown.
 - **ID** — the page's number (1 = first). Reordering, deleting or copying pages renumbers them, and blocks, graphic references and Data table cells that name a page follow it.
+- **Graphic size** — the 48x1, 48x2 and 96x2 graphics show their size in ROM beside their ID: "≈N bytes" worked out from the picture while you draw, the bytes the last build used until you change it again, or "not in ROM" when the build left it out.
 - **Background color** — the page's background/playfield color, set via the swatch next to its name.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-duplicate.svg?v=3" width="24" height="34" align="top" alt="content duplicate icon">  

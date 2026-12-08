@@ -16,7 +16,7 @@ The Playfield tab (called Background in earlier versions) holds **background gra
 ## Each background
 
 - **Background name** — shown in the "Background" dropdown wherever you select it in your blocks.
-- **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
+- **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position. Beside it, the graphic's size in ROM: "≈N bytes" worked out from the picture while you draw, the bytes the last build used until you change it again, or "not in ROM" when the build left it out.
 - The pixel grid itself — 32 pixels wide, and as many rows tall as the playfield's current resolution (12 by default, 11 visible).
 - **pfres** (DPC+ kernel only, in the same row as the background name) — how many rows this background has on screen, 1 to 192. Left empty it uses the project's pfres from the Options tab.
 - **pf color rows** and **bg color rows** (DPC+ kernel only, shown when per-row playfield and background colors are on) — how many rows of colors the strips have, spread over the picture. Left empty it matches the picture's rows.
@@ -146,7 +146,7 @@ Parts of the rectangle outside the playfield are ignored. It can't be used insid
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_transition.png?v=1" width="512" alt="Playfield transition to background scrolling Up">
 
-**Playfield transition to [background] scrolling [Up/Down]** — starts scrolling another background in over the current one; Playfield scroll blocks moving the same way bring it in row by row. Standard kernel only.
+**Playfield transition to [background] scrolling [Up/Down]** — starts scrolling another background in over the current one; Playfield scroll blocks moving the same way bring it in row by row. Works on the standard kernel, DPC+ and PXE.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll.png?v=2" width="1011" alt="Playfield scroll ↑ Up false stop at top/bottom edge false scroll playfield colors false scroll background colors">
 

@@ -20,6 +20,7 @@ Every font can be redrawn below; edits are kept per font (marked "(edited)") and
 - **Add score padding** (Custom/Squish Custom only) — 0, 1 or 2 extra scanlines of background color after the digits.
 - <a id="five-score-digits"></a>**5 score digits** — shows five digits instead of six (scores up to 99999), centered. Applies to the standard kernel, DPC+ and the Text Minikernel.
 - <a id="score-layout"></a>**Score layout** — one score, or two scores side by side: 3 + 3, 4 + 2 or 5 + 1 digits (batari Basic's score minikernels on the standard kernel, drawn the same way by the DPC+ kernel; not on PXE). It is still one number, so 123456 shows as 123 456 with 3 + 3. The **Set score layout** block switches layouts while the game runs, and **Score left** / **Score right** read and change one side. Only the layouts the project uses go in the ROM.
+- <a id="score-bars-line"></a>**Score bars line** — with a two score layout, the score bars and lives (the Score bar blocks) are drawn on a separate line below the scores, after a blank line: 2, 4 or 8 scanlines tall (4 by default). The lines come out of the game's time each frame. Not used with the one score layout, whose bars are beside the digits.
 
 ## Drawing custom digits
 
@@ -75,6 +76,10 @@ On the Actions tab, the **Score** category has these blocks:
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_digit_change.png?v=1" width="320" alt="Score digit 1 change by 1">
 
 **Score digit [1-6]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes one digit (0-9), left to right. 10 to 15 show the [extra glyphs](#extra-glyphs) of the score font; change by does not carry into the next digit.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_digits_decimal_set.png?v=1" width="530" alt="Score digits 1 and 2 show decimal counter counter">
+
+<a id="score-digits-decimal"></a>**Score digits [1 and 2 / 3 and 4 / 5 and 6] show decimal counter [variable]** — shows a [decimal counter](Actions#decimal-counter) (00 to 99) in two score digits.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_font_set.png?v=1" width="299" alt="Score set font to primary">
 

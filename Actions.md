@@ -100,6 +100,29 @@ The block descriptions below follow the same order: each category, then its draw
 
 Get, set and change blocks for your named variables, made with the "Create variable" button; the count is limited by RAM.
 
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/carry_add.png?v=1" width="238" alt="add 1 to speed, if it wraps past 255">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/carry_subtract.png?v=1" width="293" alt="subtract 1 from speed, if it wraps below 0">
+
+<a id="carry"></a>**add [n] to [variable], if it wraps past 255** / **subtract [n] from [variable], if it wraps below 0** — adds or subtracts 0 to 255, and runs the blocks inside when the variable wraps around (250 + 10 is 4, 3 - 5 is 254): the 6502's carry. For counters, timers and coins that count on in another variable.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/overflow_add.png?v=1" width="231" alt="add 1 to speed, if it goes past 127">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/overflow_subtract.png?v=1" width="293" alt="subtract 1 from speed, if it goes below -128">
+
+<a id="overflow"></a>**add [n] to [variable], if it goes past 127** / **subtract [n] from [variable], if it goes below -128** — the same for a variable read as -128 to 127 (128 to 255 are -128 to -1), for speeds and offsets that go either way: adds or subtracts 0 to 127 and runs the blocks inside when it overflows (120 + 10 comes out -126): the 6502's overflow flag. A number from another block is read as -128 to 127 too, so adding a negative one runs the blocks when it goes below -128.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/variable_negative.png?v=1" width="238" alt="speed is negative">
+
+<a id="negative"></a>**[variable] is negative** — true when the variable, read as -128 to 127, is below 0 (128 to 255): its bit 7, the 6502's negative flag.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/decimal_set.png?v=1" width="363" alt="set decimal counter counter to 0">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/decimal_add.png?v=1" width="363" alt="add 1 to decimal counter counter, if it goes past 99">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/decimal_subtract.png?v=1" width="425" alt="subtract 1 from decimal counter counter, if it goes below 00">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/decimal_get.png?v=1" width="397" alt="decimal counter counter as a number">
+
+<a id="decimal-counter"></a>**Decimal counter** blocks — a variable that counts 00 to 99 in two digits, as the score does (42 is kept as the digits 4 and 2), so it can be shown in two score digits with [Score digits show decimal counter](Score#score-digits-decimal). **set decimal counter [variable] to [0-99]**; **add [0-99] to decimal counter [variable], if it goes past 99** and **subtract ... if it goes below 00** wrap around (95 + 10 is 05, 03 - 5 is 98) and run the blocks inside when they do; **decimal counter [variable] as a number** gives it as an ordinary number 0 to 99, to compare or do math with.
+
+These blocks are in the Variables category after **change by**, set to the variable it shows. They work on every kernel and use no extra variables.
+
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/variables_push.png?v=1" width="263" alt="push item onto the stack">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/variables_pull.png?v=1" width="263" alt="pull item from the stack">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/variables_stack_position.png?v=1" width="289" alt="set the stack position to 255">
@@ -466,6 +489,14 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 
 **set [first / last] 4 bits of [variable] to [number]** — sets one half of a variable to 0-15, leaving the other half alone.
 
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/bitpair_get.png?v=1" width="310" alt="bits 0-1 of player0size">
+
+**bits [0-1 / 2-3 / 4-5 / 6-7] of [variable]** — a number 0 to 3 from two bits side by side.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/bitpair_set.png?v=1" width="402" alt="set bits 0-1 of player0size to 0">
+
+**set bits [0-1 / 2-3 / 4-5 / 6-7] of [variable] to [number]** — sets two bits of a variable to 0-3, leaving the other bits alone. Two 0s and 1s (like 10) are read as the bits; above 3 is 3.
+
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/system_variable_get.png?v=2" width="184" alt="player0size">
 
 **[built-in variable]** — reads a built-in batari Basic variable, or one made by the project's blocks.
@@ -728,7 +759,7 @@ Parts of the rectangle outside the playfield are ignored. It can't be used insid
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_transition.png?v=1" width="512" alt="Playfield transition to background scrolling Up">
 
-**Playfield transition to [background] scrolling [Up/Down]** — starts scrolling another background in over the current one; Playfield scroll blocks moving the same way bring it in row by row. Standard kernel only.
+**Playfield transition to [background] scrolling [Up/Down]** — starts scrolling another background in over the current one; Playfield scroll blocks moving the same way bring it in row by row. Works on the standard kernel, DPC+ and PXE.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_scroll.png?v=2" width="1011" alt="Playfield scroll ↑ Up false stop at top/bottom edge false scroll playfield colors false scroll background colors">
 
@@ -944,6 +975,10 @@ Use them where a stage or menu starts.
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_digit_change.png?v=1" width="320" alt="Score digit 1 change by 1">
 
 **Score digit [1-6]** / **...set to [n]** / **...change by [n]** — reads, sets, or changes one digit (0-9), left to right.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_digits_decimal_set.png?v=1" width="530" alt="Score digits 1 and 2 show decimal counter counter">
+
+<a id="score-digits-decimal"></a>**Score digits [1 and 2 / 3 and 4 / 5 and 6] show decimal counter [variable]** — shows a [decimal counter](#decimal-counter) (00 to 99) in two score digits.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/score_font_set.png?v=1" width="299" alt="Score set font to primary">
 

@@ -18,7 +18,9 @@ VCS Game Maker is a visual environment for building Atari 2600 games. Build your
   [github.com/batari-Basic/batari-Basic](https://github.com/batari-Basic/batari-Basic)
 - **DPC+ Kernel (Experimental)** — batari Basic's DPC+ kernel, for the Harmony/Melody cartridge format  
   [github.com/batari-Basic/batari-Basic](https://github.com/batari-Basic/batari-Basic)
-- **Titlescreen Kernel** — By RevEng  
+- **PXE Kernel (Alpha)** — Adapted from ZackAttack's PXE kernel (Phantom Logic), part of batari Basic 1.9  
+  [forums.atariage.com](https://forums.atariage.com/topic/381582-pxe-pronounced-pixie-new-elf-based-bb-kernel/)
+- **Titlescreen Kernel** — Adapted from RevEng's Titlescreen Kernel  
   [forums.atariage.com](https://forums.atariage.com/topic/169819-the-titlescreen-kernel/)
 - **Text Minikernel** — Adapted from Karl G's Text Minikernel  
   [forums.atariage.com](https://forums.atariage.com/topic/287652-text-minikernel/)
