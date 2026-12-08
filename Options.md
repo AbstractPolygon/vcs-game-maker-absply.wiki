@@ -85,15 +85,15 @@ These are standing preferences for the app itself — unlike everything above, t
 <a id="dark-mode"></a>**Dark Mode** — Dark theme, which combines with Subdued Palette below. Pixel editors, color swatches and the emulator screen keep their true colors.
 
 **Dark Mode UI**
-<img alt="Desktop 2026-10-03 6-20-25 PM-254" src="https://github.com/user-attachments/assets/aaeb7de5-c2b3-4909-84e8-4d39c77f3e60" width="800" />
+<img alt="The Options tab in Dark Mode" src="images/ui-options-dark.png" width="800" />
 
 **Dark Mode & Subdued Palette UI**
-<img alt="Desktop 2026-10-03 6-20-33 PM-536" src="https://github.com/user-attachments/assets/835450e5-a37d-4a9b-b319-0ef7dfe05e69" width="800" />
+<img alt="The Options tab in Dark Mode with Subdued Palette" src="images/ui-options-dark-subdued.png" width="800" />
 
 **Subdued Palette** — Mutes colors for a calmer, less colorful look.
 
 **Subdued Palette UI**
-<img alt="Desktop 2026-10-03 6-20-30 PM-26" src="https://github.com/user-attachments/assets/72d27125-b335-4989-9654-6cca84decf52" width="800" />
+<img alt="The Options tab with Subdued Palette" src="images/ui-options-subdued.png" width="800" />
 
 <a id="high-contrast"></a><a id="greyscale"></a><a id="colorblind-mode"></a>**High Contrast** — Makes the toolbar icons and names black (white in Dark Mode) instead of a different color for each.
 

@@ -1,6 +1,6 @@
 The Score tab controls the standard six-digit score display: which font it uses and its background color. Drawing custom digits also happens here, when a custom font is selected.
 
-<img alt="Desktop 2026-08-27 11-05-04 PM-785" src="images/ff844b5e-e927-4249-96f1-45f6739b3664.png" width="800" />
+<img alt="The Score tab" src="images/ui-score.png" width="800" />
 
 ## Score font
 

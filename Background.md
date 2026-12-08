@@ -1,6 +1,6 @@
 The Playfield tab (called Background in earlier versions) holds **background graphics** — playfields your game displays with the "Playfield set to" block.
 
-<img alt="Desktop 2026-10-03 5-09-54 PM-565" src="https://github.com/user-attachments/assets/512e367a-e79c-42f7-8eea-d2b0b8987d50" width="800" />
+<img alt="The Playfield tab" src="images/ui-playfield.png" width="800" />
 
 <a id="add-background"></a>Click the **+** button in the bottom-right corner to add a new background graphic. A new project starts with one background: a border of lit pixels along all four edges, across every row.
 

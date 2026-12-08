@@ -1,6 +1,6 @@
 The Data tab holds **data tables**: fixed lists of byte values (0-255) that your blocks read by index at runtime. Tables are read-only from blocks.
 
-<img alt="Desktop 2026-10-03 5-10-54 PM-104" src="https://github.com/user-attachments/assets/7329e7ae-4571-42ab-88f3-e6555c8b493e" width="800" />
+<img alt="The Data tab" src="images/ui-data.png" width="800" />
 
 Use them for lookup data such as level layouts, dialogue, spawn patterns, animation timing or packed flags.
 

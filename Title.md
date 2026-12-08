@@ -1,6 +1,6 @@
 The Title tab holds one or more **title screen pages**: full-screen bitmap graphics drawn with the Titlescreen Kernel, used for a title or menu screen. A page fits up to about 85 double-line or 170 single-line rows.
 
-<img alt="image" src="https://github.com/user-attachments/assets/f0bb87ec-1ca0-480d-9096-db258099ba4b" width="800" />
+<img alt="The Title tab" src="images/ui-title.png" width="800" />
 
 ## Toolbar
 

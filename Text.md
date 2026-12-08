@@ -2,7 +2,7 @@ The Text tab defines named **text messages** your game can show in place of the 
 
 With the score hidden on the standard kernel, text sits closer to the playfield. The standard kernel can also show text on [Title](Title) screen pages; DPC+ has no title screen kernel.
 
-<img alt="Desktop 2026-08-27 11-03-18 PM-630" src="images/7e217289-cff0-4f81-bb98-ff79ba8ae214.png" width="800" />
+<img alt="The Text tab" src="images/ui-text.png" width="800" />
 
 A-Z, 0-9, and basic punctuation only. Unsupported characters and shorter text are padded with spaces.
 
