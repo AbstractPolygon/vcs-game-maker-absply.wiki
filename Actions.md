@@ -791,7 +791,9 @@ Parts of the rectangle outside the playfield are ignored. It can't be used insid
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_collision_pixel_direction.png?v=2" width="719" alt="Find playfield pixel Missile 0 collided with moving in direction 2">
 
-**Find playfield pixel [Player 0/1, Missile 0/1, Ball] collided with, moving in direction [n]** — finds which playfield pixel a sprite just hit; use it right after a collision check, then read the column (0-31) and row blocks.
+**Find playfield pixel [Player 0/1, Missile 0/1, Ball] collided with, moving in direction [n]** — finds which playfield pixel a sprite just hit; use it right after a collision check, then read the column (0-31; 0-39, 0-63 or 0-119 with a wider PXE playfield) and row blocks.
+
+The column and row read 255 when nothing new was hit: when the sprite has a **Bounce** block, from the second frame of the same collision on, so a hit counts once. Leave 255 out of a check such as "column > 20" (column > 20 and column < 255).
 
 The direction is 0-7 clockwise from Up (0 Up, 2 Right, 4 Down, 6 Left); 255 means no direction.
 
@@ -1332,7 +1334,7 @@ In the editor the memory lasts until the page is closed.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_run_once.png?v=1" width="132" alt="▶ Run once ?">
 
-<a id="run-once"></a>**Run once** — runs the connected blocks only the first time reached; skipped every time after.
+<a id="run-once"></a>**Run once** — runs the connected blocks only the first time reached; skipped every time after. It can hold **wait [n] frames** blocks, and a project can have several of them.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_comment.png?v=1" width="159" alt="Add Comment">
 

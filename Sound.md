@@ -12,7 +12,7 @@ Two icons sit under the "Sound" title, same spot as the Project tab's Save/Open 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/database-import.svg?v=3" width="24" height="34" align="top" alt="database import icon">  
 **Import bank** — loads a sound bank and lets you pick which sounds to bring in. **Replace existing** overwrites sounds with a matching name; the rest become new cards. Also used by the Project tab's [Sound Banks](Project#sound-banks) screen.
 
-**Import audio files** (DPC+) — turns recordings (WAV, OGG, MP3...) into custom DPC+ waveforms. Set each file's **Sound name**, **Sound is**, **Fit as**, **Bars** (24 or 32) and **Fit quality**.
+**Import audio files** — turns recordings (WAV, OGG, MP3...) into sounds, keeping their length. On DPC+ each is fitted to the DPC+ chip (a custom waveform), the TIA (one of its sound types with a divider) or both; on the standard kernel and PXE to the TIA only. Set each file's **Sound name**, **Sound is**, **Fit as**, **Bars** (24 or 32) and **Fit quality**.
 
 ## DIM
 
@@ -39,7 +39,7 @@ Click the **+** button in the bottom-right corner to add a new sound. Each card 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/piano.svg?v=3" width="24" height="34" align="top" alt="piano icon">  
 <a id="instrument-tag"></a>**Instrument tag** (piano icon) — a tag for the Show filter above; changes nothing else.
 
-- **ID** (the badge in the card's top-left) — the sound's position in the list (1 = first). Blocks and tracks that use a sound follow it when the list is reordered; IDs held in variables are not followed.
+- **ID** (the badge in the card's top-left) — the sound's position in the list (1 = first). Blocks and tracks that use a sound follow it when the list is reordered; IDs held in variables are not followed. Beside it, the sound's size in ROM: "≈N bytes", about what the code of one **Play sound effect** block takes for this sound (each block that plays it has its code), or the bytes the last build measured for every block that plays it, until you change the sound again.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/play.svg?v=3" width="24" height="34" align="top" alt="play icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/stop.svg?v=3" width="24" height="34" align="top" alt="stop icon">  
 <a id="sound-preview"></a>**Play** (**Space**) / **Stop** — preview the selected sound in the browser. **Loop** repeats it until you press Stop.
@@ -114,6 +114,8 @@ With the DPC+ kernel a sound card plays on the DPC+ sound chip instead of the TI
 - **Preview** — plays the sound as the chip does, at 4-bit quality.
 - **Sweep, frequency envelope and arpeggio** — work in semitones here; the sweep goes from the card's **Note** to an **End note**, with no Wrap.
 - **Converting** — switching kernels converts sounds as closely as possible, with a message when one cannot be converted.
+
+PXE has no DPC+ sound chip and plays every sound on the TIA, so with PXE on the cards are TIA cards (a **Sound type**, no waveform and no TIA / ARM switch), and previews play the TIA. Turning PXE on converts the sounds as switching to the standard kernel does; turning it off makes them DPC+ sounds again from their TIA settings.
 
 ## Using sounds from your blocks
 

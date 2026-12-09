@@ -18,6 +18,9 @@ The toolbar above the songs has these tools, left to right:
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg?v=2" width="24" height="34" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg?v=2" width="24" height="34" align="top" alt="import icon">  
 **Export song** / **Import song** — save or load the current song as a single `.vcsmus` file (older `.json` files still import).
 
+&#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/file-music-outline.svg?v=2" width="24" height="34" align="top" alt="file music outline icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/file-music.svg?v=2" width="24" height="34" align="top" alt="file music icon">  
+**Export song to a .MID file** / **Import a .MID file** — save the current song as a standard MIDI file, or make a song from one (see [MIDI files](#midi-files) below). The export has a MIDI track for each channel at the song's tempo; notes in an instrument's Hit row go on the drum channel as a snare, and each note's volume becomes its velocity.
+
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/target.svg?v=2" width="24" height="34" align="top" alt="target icon">  
 <a id="auto-switch-pattern"></a>**Auto-switch to whichever pattern is playing** (target icon) — the visible pattern follows playback.
 
@@ -33,7 +36,7 @@ Sits in the toolbar to the right of the Play button. Same switch and slider as o
 Click the **+** button in the bottom-right corner to add a new song. Each card has:
 
 - **Song name** / **Tempo (BPM)** — the song's name and default tempo.
-- **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position.
+- **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position. Beside it, the size of the song's note data in ROM: "≈N bytes" worked out from its patterns (made into pages for each channel, a pattern played again counted once), the bytes the last build used until you change the song again, or "not in ROM" when the build left it out.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/export.svg?v=2" width="24" height="34" align="top" alt="export icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/import.svg?v=2" width="24" height="34" align="top" alt="import icon">  
 **Export** / **Import** — save or load a song as a `.vcsmus` file (older `.json` files still import).
@@ -98,7 +101,7 @@ Each pattern holds one or more instrument tracks - one row of notes per track, a
 - A radio button — selects the track edited in the piano roll.
 - A color dot — this instrument's note color, set on its Sound tab card.
 - **Instrument** — which Sound tab preset this track plays; only sounds tagged as instruments are listed.
-- **Channel** — sound channel 0 or 1; the DPC+ kernel adds channels 2 and 3 (see [DPC+ music](#dpc-music) below).
+- **Channel** — sound channel 0 or 1; the DPC+ kernel adds channels 2 and 3 (see [DPC+ music](#dpc-music) below). With PXE only 0 and 1 are offered: a row stored on channel 2 or 3 shows **Ch0** and keeps its channel, so the project plays the same again under DPC+.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eye.svg?v=2" width="24" height="34" align="top" alt="eye icon"> <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/eye-off.svg?v=2" width="24" height="34" align="top" alt="eye off icon">  
 **Show/Hide in piano roll** (eye icon) — hides this track's notes in the piano roll.
@@ -167,6 +170,23 @@ With the AtariVox on (Options tab), an **AtariVox** Sound card can play a **Vox 
 ## DPC+ music
 
 With the DPC+ kernel, notes play on the chip's three voices (channels 0, 2 and 3) plus the TIA's channel 1. Percussion goes in the Hit row.
+
+PXE has no DPC+ sound chip: its songs play on the TIA's two channels, as on the standard kernel. The Sequencer shows two lanes (a clip stored on lane 2 or 3 shows on the Ch0 lane and keeps its lane), and the piano roll's notes and previews are the TIA's.
+
+## MIDI files
+
+**Import a .MID file** (on the toolbar) reads a standard MIDI file (format 0 or 1). After the file is picked, a window shows its tempo and a row for each MIDI track and channel with notes (its name, MIDI channel and note count). Choose:
+
+- **New song** or **Replace the current song** — a new song takes the file's name; replacing keeps the song's name and ID and replaces its tempo, patterns and clips.
+- **Channel** for each row — **None** leaves it out, or one of the channels the build plays (0 and 1; 0 to 3 on DPC+). The rows with the most notes get the channels first.
+- **Instrument** for each row — which Sound tab instrument plays it. A drum track (MIDI channel 10) starts on the first percussion sound.
+
+What happens to the notes:
+
+- A channel plays one note at a time: where notes sound together on a channel, the highest is kept, and a lower note is cut where a higher one starts.
+- Notes go on the note duration snap. The song takes the file's tempo; tempo changes later in the file keep the notes' times at the first tempo, so the song sounds the same.
+- A note the instrument cannot play is moved up or down by octaves to the nearest one it can play, else to its nearest note; an instrument with no notes (a drum) plays its Hit.
+- The song is cut into 64-step patterns placed one after another on the lanes. A part with no notes is left out, and a part that repeats plays its pattern again (a repeat of its clip when it follows itself). The last pattern runs to the end of its bar.
 
 ## Using music from your blocks
 

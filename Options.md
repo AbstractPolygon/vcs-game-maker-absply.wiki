@@ -40,7 +40,7 @@ Setting the kernel to **DPC+** (an ARM coprocessor cartridge, run in the 6502.ts
 
 ## PXE kernel
 
-**Kernel** → **PXE (alpha 0.1)** runs the game on the ARM coprocessor: up to 17 players and wider playfields, but not every block works on it yet. It is saved as DPC+ with PXE on; its ROM size is fixed, and the ROM panel counts its room from the PXE code space. Leaving PXE puts the playfield back to 32 columns; Reset to Defaults goes back to Standard.
+**Kernel** → **PXE (alpha 0.1)** runs the game on the ARM coprocessor: up to 17 players and wider playfields, but not every block works on it yet. It is saved as DPC+ with PXE on; its ROM size is fixed, and the ROM panel counts its room from the PXE code space. Leaving PXE puts the playfield back to 32 columns; Reset to Defaults goes back to Standard. PXE has no DPC+ sound chip: sounds and songs play on the TIA's channels 0 and 1, so turning PXE on converts the sounds to TIA sounds (see [Sound](Sound#dpc-sound)) and the channel lists offer only 0 and 1.
 
 ## Kernel Options
 

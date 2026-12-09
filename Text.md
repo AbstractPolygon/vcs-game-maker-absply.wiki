@@ -19,7 +19,7 @@ A-Z, 0-9, and basic punctuation only. Unsupported characters and shorter text ar
 Click the **+** button in the bottom-right corner to add a new message. Each card has:
 
 - **Name** — shown in the "Show text"/"Scroll text" dropdowns wherever you display it in your blocks.
-- **ID** (the badge in the card's top-left) — the message's number, its position in the list (1 = first), used by the "Show text ID"/"Scroll text ID" blocks. Reordering, deleting or copying renumbers messages and references follow.
+- **ID** (the badge in the card's top-left) — the message's number, its position in the list (1 = first), used by the "Show text ID"/"Scroll text ID" blocks. Reordering, deleting or copying renumbers messages and references follow. Beside it, the message's size in ROM: "≈N bytes", about what it takes in the text table (a row of 12 characters for each line, and its characters again for the scrolling blocks when it is longer than the text shows), or the bytes the last build measured, until you change the message again.
 - <a id="message-text"></a>**Text** — the message, up to 240 characters; Enter starts a new line. Use the "Scroll text" blocks to scroll a message longer than the display.
 
 A project's messages together can be more than 256 characters: the game then keeps them in pages of 256 bytes, 15 one-line messages a page, up to 12 pages (about 180 one-line messages). No variable is added and every page draws in the same time. A message never crosses a page, so with the text in pages a scrolling message can be up to 181 characters. A project past 12 pages stops the build with a message saying so.

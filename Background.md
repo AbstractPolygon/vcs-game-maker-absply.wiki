@@ -19,7 +19,7 @@ The Playfield tab (called Background in earlier versions) holds **background gra
 - **ID** (the badge in the card's top-left) — a permanent number, separate from the name or list position. Beside it, the graphic's size in ROM: "≈N bytes" worked out from the picture while you draw, the bytes the last build used until you change it again, or "not in ROM" when the build left it out.
 - The pixel grid itself — 32 pixels wide, and as many rows tall as the playfield's current resolution (12 by default, 11 visible).
 - **pfres** (DPC+ kernel only, in the same row as the background name) — how many rows this background has on screen, 1 to 192. Left empty it uses the project's pfres from the Options tab.
-- **pf color rows** and **bg color rows** (DPC+ kernel only, shown when per-row playfield and background colors are on) — how many rows of colors the strips have, spread over the picture. Left empty it matches the picture's rows.
+- **pf color rows** and **bg color rows** (DPC+ kernel only, shown when per-row playfield and background colors are on) — how many rows of colors the strips have, spread over the picture. Left empty it matches the picture's rows. DPC+ changes the colors only every 2 scanlines (PXE once a scanline), so a warning icon shows beside a number whose rows are not a whole number of those: the color bands would come out uneven. Its tooltip lists numbers of rows that give even bands.
 - **Columns toggle** (DPC+ kernel only, in the card's top-right corner) — gives each of the four playfield columns (8 pixels wide) a separate number of rows. Turning it off gives all four the same rows again.
 
 <a id="reorder-backgrounds"></a>Click the chevron in the top-left corner to collapse a background card. Drag the strip at the top of a card to reorder backgrounds; they are renumbered and blocks that use their IDs are updated, except background numbers held in a variable or calculation.
@@ -178,7 +178,9 @@ Parts of the rectangle outside the playfield are ignored. It can't be used insid
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/background_collision_pixel_direction.png?v=2" width="719" alt="Find playfield pixel Missile 0 collided with moving in direction 2">
 
-**Find playfield pixel [Player 0/1, Missile 0/1, Ball] collided with, moving in direction [n]** — finds which playfield pixel a sprite just hit; use it right after a collision check, then read the column (0-31) and row blocks.
+**Find playfield pixel [Player 0/1, Missile 0/1, Ball] collided with, moving in direction [n]** — finds which playfield pixel a sprite just hit; use it right after a collision check, then read the column (0-31; 0-39, 0-63 or 0-119 with a wider PXE playfield) and row blocks.
+
+The column and row read 255 when nothing new was hit: when the sprite has a **Bounce** block, from the second frame of the same collision on, so a hit counts once. Leave 255 out of a check such as "column > 20" (column > 20 and column < 255).
 
 The direction is 0-7 clockwise from Up (0 Up, 2 Right, 4 Down, 6 Left); 255 means no direction.
 

@@ -5,7 +5,7 @@ Each scene is kept as a card on the [Data](Data) tab. A "Set scene" block builds
 ## The scene cards
 
 - **Scene name** and **Playfield** — the name shown in the "Set scene" list, and the [Playfield](Background) card the scene shows.
-- **ID** — the card's number on the Data tab, used by "Set scene by ID".
+- **ID** — the card's number on the Data tab, used by "Set scene by ID". Beside it, the scene table's size in ROM: "≈N bytes", about what its values and the jump over them take in one bank that reads it (each bank that reads it has a copy), the bytes the last build measured until you change the table again, or "not in ROM" when no block uses it.
 - **Collapse**, **Duplicate this scene**, **Delete** — a deleted scene can be brought back with Undo, like a card on any other tab.
 - **Test this scene in the emulator** (the play button) — loads a preview ROM of the scene without touching the project's ROM.
 - Drag the left handle to reorder cards; the Columns toggle shows one or several columns. The toolbar has zoom, the pixel grid with XY coordinates, Undo and Redo.

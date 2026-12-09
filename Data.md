@@ -11,7 +11,7 @@ Click the **+** button in the bottom-right corner to add a new table.
 Every table has:
 
 - <a id="unused-tables"></a>**Table name** — shown in the "Data table" dropdown. A table no block reads is left out of the ROM.
-- **ID** (the badge in the card's top-left) — the table's number, its position in the list (1 = first), used by the "Data table ID" block. Reordering, deleting or copying renumbers tables and references follow.
+- **ID** (the badge in the card's top-left) — the table's number, its position in the list (1 = first), used by the "Data table ID" block. Reordering, deleting or copying renumbers tables and references follow. Beside it, the table's size in ROM: "≈N bytes", about what its values and the jump over them take in one bank that reads it (each bank that reads it has a copy), the bytes the last build measured until you change the table again, or "not in ROM" when no block uses it.
 - **Columns** — how many value fields show per row; display only.
 - **Notes** — a free-text box for the table, or for the selected value cell. Notes never reach the game.
 

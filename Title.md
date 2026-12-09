@@ -1,5 +1,7 @@
 The Title tab holds one or more **title screen pages**: full-screen bitmap graphics drawn with the Titlescreen Kernel, used for a title or menu screen. A page fits up to about 85 double-line or 170 single-line rows.
 
+Beside the tab's heading, the whole title screen's size in ROM (its kernel code and every page) of the 3956 bytes its bank holds: "≈N of 3956 bytes" worked out from the pages, the bytes the last build measured while no page has changed since, or "not in ROM" when no **Draw title screen** block shows it.
+
 <img alt="The Title tab" src="images/ui-title.png" width="800" />
 
 ## Toolbar
@@ -18,7 +20,7 @@ Click **Add a new title screen page** at the bottom to add a page. Each page has
 
 - **Page name** — shown in the "Draw title screen" block's dropdown.
 - **ID** — the page's number (1 = first). Reordering, deleting or copying pages renumbers them, and blocks, graphic references and Data table cells that name a page follow it.
-- **Graphic size** — the 48x1, 48x2 and 96x2 graphics show their size in ROM beside their ID: "≈N bytes" worked out from the picture while you draw, the bytes the last build used until you change it again, or "not in ROM" when the build left it out.
+- **Graphic size** — the 48x1, 48x2 and 96x2 graphics show their size in ROM beside their ID: "≈N bytes" worked out from the picture while you draw, the bytes the last build used until you change it again, or "not in ROM" when the build left it out. Graphics are counted in the order the build lays them out, so a picture, row color list or ball loop shared with an earlier graphic is counted with that one. When the title screen only fits its bank in the compact layout (or the last build used it), the sizes follow that layout.
 - **Background color** — the page's background/playfield color, set via the swatch next to its name.
 
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/content-duplicate.svg?v=3" width="24" height="34" align="top" alt="content duplicate icon">  
