@@ -19,7 +19,7 @@ A-Z, 0-9, and basic punctuation only. Unsupported characters and shorter text ar
 Click the **+** button in the bottom-right corner to add a new message. Each card has:
 
 - **Name** — shown in the "Show text"/"Scroll text" dropdowns wherever you display it in your blocks.
-- **ID** (the badge in the card's top-left) — the message's number, its position in the list (1 = first), used by the "Show text ID"/"Scroll text ID" blocks. Reordering, deleting or copying renumbers messages and references follow. Beside it, the message's size in ROM: "≈N bytes", about what it takes in the text table (a row of 12 characters for each line, and its characters again for the scrolling blocks when it is longer than the text shows), or the bytes the last build measured, until you change the message again.
+- **ID** (the badge in the card's top-left) — the message's number, its position in the list (1 = first), used by the "Show text"/"Scroll text" blocks set to ID. Reordering, deleting or copying renumbers messages and references follow. Beside it, the message's size in ROM: "≈N bytes", about what it takes in the text table (a row of 12 characters for each line, and its characters again for the scrolling blocks when it is longer than the text shows), or the bytes the last build measured, until you change the message again.
 - <a id="message-text"></a>**Text** — the message, up to 240 characters; Enter starts a new line. Use the "Scroll text" blocks to scroll a message longer than the display.
 
 A project's messages together can be more than 256 characters: the game then keeps them in pages of 256 bytes, 15 one-line messages a page, up to 12 pages (about 180 one-line messages). No variable is added and every page draws in the same time. A message never crosses a page, so with the text in pages a scrolling message can be up to 181 characters. A project past 12 pages stops the build with a message saying so.
@@ -38,23 +38,23 @@ Click the chevron in the top-left corner to collapse a card; drag the strip at t
 
 On the Actions tab, the **Text** category has these blocks:
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named.png?v=2" width="299" alt="Show text Default">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named.png?v=3" width="371" alt="Show text name Example message">
 
-**Show text [name]** — displays a Text tab message in place of the score, scrolling if too long.
+**Show text [name / ID] [message]** — displays a Text tab message in place of the score, scrolling if too long.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id.png?v=1" width="204" alt="Show text ID 1">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id.png?v=2" width="230" alt="Show text ID 1">
 
-**Show text ID [n]** — same, with the message chosen by its position on the Text tab (1 = first).
+**Show text [ID] [n]** — the same block set to ID, with the message chosen by its position on the Text tab (1 = first).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show.png?v=1" width="256" alt="Show text HELLO WORLD!">
 
 **Show text [free-typed text]** — same, with text typed directly.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_row.png?v=1" width="337" alt="Show text row 1 HELLO WORLD!">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_row.png?v=2" width="380" alt="Show text row 1 Default">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_row.png?v=1" width="276" alt="Show text row 1 ID 1">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_row.png?v=3" width="452" alt="Show text row 1 name Example message">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_row.png?v=2" width="311" alt="Show text row 1 ID 1">
 
-**Show text row [1/2] [name]** / **...ID [n]** / **...[free-typed text]** — writes only one row, using the first line of the message.
+**Show text row [1/2] [name / ID] [message]** / **...[free-typed text]** — writes only one row, using the first line of the message.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_clear.png?v=1" width="149" alt="Clear text">
 
@@ -73,10 +73,10 @@ On the Actions tab, the **Text** category has these blocks:
 **When text blinking is done** — runs the blocks inside once, in the frame after a Blink text block with a number of times has finished. Put it in code that runs every frame.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_scroll.png?v=1" width="771" alt="Scroll text HELLO WORLD! every 20 frames, wait 30 at limits false start at end">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_scroll.png?v=2" width="815" alt="Scroll text Default every 20 frames, wait 30 at limits false start at end">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_scroll.png?v=1" width="727" alt="Scroll text ID 1 every 20 frames, wait 30 at limits false start at end">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_scroll.png?v=3" width="887" alt="Scroll text name Example message every 20 frames, wait 30 at limits false start at end">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_scroll.png?v=2" width="745" alt="Scroll text ID 1 every 20 frames, wait 30 at limits false start at end">
 
-**Scroll text [name]** / **...ID [n]** / **...[free-typed text]** — like Show, with fields for scroll speed and pause at the ends.
+**Scroll text [name / ID] [message]** / **...[free-typed text]** — like Show, with fields for scroll speed and pause at the ends.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_control.png?v=1" width="229" alt="Text scroll Start">
 

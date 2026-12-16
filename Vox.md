@@ -29,13 +29,13 @@ The [AtariVox](https://store.atariage.com/products/atarivox-speech-synthesizer) 
 
 Each saying block can speak **now** or **after the current phrase** (a queue of two); a project can have at most 254 phrases.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_text.png?v=3" width="666" alt="AtariVox say text Example message now">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_text.png?v=4" width="738" alt="AtariVox say text name Example message now">
 
-**AtariVox say text [message]** — speaks a message from the [Text](Text) tab.
+**AtariVox say text [name / ID] [message]** — speaks a message from the [Text](Text) tab.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_card.png?v=3" width="400" alt="AtariVox say text card ID 1 now">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_card.png?v=4" width="374" alt="AtariVox say text ID 1 now">
 
-**AtariVox say text card ID [number]** — speaks the Text card with that ID, chosen at runtime.
+**AtariVox say text [ID] [number]** — the same block set to ID: speaks the Text card with that ID, chosen at runtime.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_number.png?v=3" width="330" alt="AtariVox say number 10 now">
 
@@ -58,10 +58,10 @@ Each saying block can speak **now** or **after the current phrase** (a queue of 
 
 **AtariVox set [volume / speed / pitch / bend] to [number]** — changes the voice for later phrases (volume 0-127, speed 0-127, pitch 0-255, bend 0-15).
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_use_voice.png?v=1" width="303" alt="AtariVox use voice">
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_use_voice_id.png?v=1" width="285" alt="AtariVox use voice ID 1">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_use_voice.png?v=2" width="375" alt="AtariVox use voice name Default">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_use_voice_id.png?v=2" width="304" alt="AtariVox use voice ID 1">
 
-**AtariVox use voice [voice]** / **AtariVox use voice ID [n]** — switches to a voice from the [Vox](Vox) tab for later phrases.
+**AtariVox use voice [name / ID] [voice]** — switches to a voice from the [Vox](Vox) tab for later phrases.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_stop.png?v=3" width="302" alt="AtariVox stop sending speech">
 

@@ -41,6 +41,8 @@ Some categories have drawers inside them that group their blocks. A category wit
 
 The block descriptions below follow the same order: each category, then its drawers.
 
+<a id="name-or-id"></a>**name / ID** — the blocks that pick a card (a data table, song, instrument, scene, trigger, animation, voice or Text message) have a **name / ID** dropdown after their label. **name** picks the card from a list; **ID** takes its ID number instead, which can be a number, a variable or a calculation. Projects saved with the older "by ID" blocks open with them turned into these blocks, set to ID.
+
 ## Search
 
 - <a id="block-search"></a>**Search** (the first category in the toolbox) — a search field for the block library. Type part of a block's name and the matching blocks appear in the flyout, ready to drag onto the workspace. **Ctrl+B** jumps straight to it.
@@ -123,6 +125,19 @@ Get, set and change blocks for your named variables, made with the "Create varia
 
 These blocks are in the Variables category after **change by**, set to the variable it shows. They work on every kernel and use no extra variables.
 
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/list_define.png?v=1" width="240" alt="List enemies with 8 items">
+
+<a id="lists"></a>**List [name] with [n] items** — a block that sits loose on the canvas (not inside an event) and makes a list of 1 to 128 numbers (0 to 255), all 0 at the start. Its items are numbered from 0.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/list_set.png?v=1" width="310" alt="set enemies item 0 to 0">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/list_change.png?v=1" width="336" alt="change enemies item 0 by 1">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/list_get.png?v=1" width="209" alt="enemies item 0">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/list_length.png?v=1" width="208" alt="length of enemies">
+
+**set [list] item [index] to [value]** / **change [list] item [index] by [value]** / **[list] item [index]** / **length of [list]** — read and change one item, picked by an index that can be a number, a variable or a calculation, and the number of items. The list is picked from a dropdown of the List blocks on the canvas. The index is not checked: an index past the end reads or changes the byte after the list.
+
+On DPC+ (127 playfield rows or fewer, no scrolling background) and PXE the items are in Display RAM; on the standard kernel, and on DPC+ otherwise, they take variable letters next to each other (a list of 8 takes 8 letters), and the build says when there is no room for a list.
+
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/variables_push.png?v=1" width="263" alt="push item onto the stack">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/variables_pull.png?v=1" width="263" alt="pull item from the stack">  
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/variables_stack_position.png?v=1" width="289" alt="set the stack position to 255">
@@ -184,13 +199,13 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 ### Animation
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation.png?v=2" width="709" alt="Player 0 set animation to Paddle true restart true loop">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation.png?v=3" width="782" alt="Player 0 set animation to name Example1 true restart at frame 1 true loop">
 
-**Player 0/1 set animation to [name]** — switches the player to the named animation; "restart" starts it from **at frame [n]**, and "loop" repeats it.
+**Player 0/1 set animation to [name / ID] [animation]** — switches the player to an animation, picked by name or (set to ID) by its 0-based list position, which can be a variable; "restart" starts it from **at frame [n]**, and "loop" repeats it.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation_id.png?v=1" width="585" alt="Player 0 set animation to ID 0 true restart true loop">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation_id.png?v=2" width="613" alt="Player 0 set animation to ID 0 true restart at frame 1 true loop">
 
-**Player 0/1 set animation to ID [n]** — switches the player to an animation by its 0-based list position, with "restart" and "loop" options.
+**Player 0/1 set animation to [ID] [n]** — the same block set to ID, with "restart" and "loop" options.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_animation_id_get.png?v=1" width="373" alt="Player 0 current animation ID">
 
@@ -919,13 +934,13 @@ The Draw blocks share one drawing engine: their work waits in a queue and is dra
 
 Scenes are made on the [Scene tab](Scene); these two blocks put one on the screen.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set.png?v=1" width="299" alt="Set scene">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set.png?v=2" width="371" alt="Set scene name">
 
-**Set scene [scene]** — shows the chosen scene: its playfield and sprites.
+**Set scene [name / ID] [scene]** — shows the chosen scene: its playfield and sprites.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set_by_id.png?v=1" width="230" alt="Set scene by ID 1">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set_by_id.png?v=2" width="230" alt="Set scene ID 1">
 
-**Set scene by ID [n]** — same, for the scene with ID n (listed on its card on the [Data](Data) tab).
+**Set scene [ID] [n]** — the same block set to ID: the scene with ID n (listed on its card on the [Data](Data) tab).
 
 Use them where a stage or menu starts.
 
@@ -1038,46 +1053,46 @@ Use them where a stage or menu starts.
 
 ## Data
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_element.png?v=2" width="416" alt="Data table BG1 at index 0">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_element.png?v=3" width="408" alt="Data table name BG1 at index 0">
 
-**Data table [name] at index [n]** — reads a value from a Data tab table.
+**Data table [name / ID] [table] at index [n]** — reads a value from a Data tab table, picked by name or (set to ID) by its ID number, which can be a variable or a calculation.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_element_by_id.png?v=1" width="354" alt="Data table ID 1 at index 0">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_element_by_id.png?v=2" width="372" alt="Data table ID 1 at index 0">
 
-**Data table ID [n] at index [n]** — same lookup, by table ID.
+**Data table [ID] [n] at index [n]** — the same block set to ID.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_bit.png?v=2" width="517" alt="Data table BG1 bit 0 at index 0">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_bit.png?v=3" width="509" alt="Data table name BG1 bit 0 at index 0">
 
-**Data table [name] bit [0-7] at index [n]** — checks one bit of a table value.
+**Data table [name / ID] [table] bit [0-7] at index [n]** — checks one bit of a table value.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_bit_by_id.png?v=1" width="455" alt="Data table ID 1 bit 0 at index 0">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_get_bit_by_id.png?v=2" width="473" alt="Data table ID 1 bit 0 at index 0">
 
-**Data table ID [n] bit [0-7] at index [n]** — same bit check, by table ID.
+**Data table [ID] [n] bit [0-7] at index [n]** — the same block set to ID.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_table_size.png?v=2" width="369" alt="Size of data table BG1">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_table_size_by_id.png?v=1" width="299" alt="Size of data table ID 1">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_table_size.png?v=3" width="353" alt="Size of data table name BG1">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/data_table_size_by_id.png?v=2" width="317" alt="Size of data table ID 1">
 
-**Size of data table [name]** / **Size of data table ID [n]** — number of values in the table.
+**Size of data table [name / ID] [table]** — number of values in the table (set to name, then to ID).
 
 ## Text
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named.png?v=2" width="299" alt="Show text Default">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named.png?v=3" width="371" alt="Show text name Example message">
 
-**Show text [name]** — displays a Text tab message in place of the score, scrolling if too long.
+**Show text [name / ID] [message]** — displays a Text tab message in place of the score, scrolling if too long.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id.png?v=1" width="204" alt="Show text ID 1">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id.png?v=2" width="230" alt="Show text ID 1">
 
-**Show text ID [n]** — same, with the message chosen by its position on the Text tab (1 = first).
+**Show text [ID] [n]** — the same block set to ID, with the message chosen by its position on the Text tab (1 = first).
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show.png?v=1" width="256" alt="Show text HELLO WORLD!">
 
 **Show text [free-typed text]** — same, with text typed directly.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_row.png?v=1" width="337" alt="Show text row 1 HELLO WORLD!">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_row.png?v=2" width="380" alt="Show text row 1 Default">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_row.png?v=1" width="276" alt="Show text row 1 ID 1">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_row.png?v=3" width="452" alt="Show text row 1 name Example message">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_row.png?v=2" width="311" alt="Show text row 1 ID 1">
 
-**Show text row [1/2] [name]** / **...ID [n]** / **...[free-typed text]** — writes only one row, using the first line of the message.
+**Show text row [1/2] [name / ID] [message]** / **...[free-typed text]** — writes only one row, using the first line of the message.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_clear.png?v=1" width="149" alt="Clear text">
 
@@ -1096,10 +1111,10 @@ Use them where a stage or menu starts.
 **When text blinking is done** — runs the blocks inside once, in the frame after a Blink text block with a number of times has finished. Put it in code that runs every frame.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_scroll.png?v=1" width="771" alt="Scroll text HELLO WORLD! every 20 frames, wait 30 at limits false start at end">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_scroll.png?v=2" width="815" alt="Scroll text Default every 20 frames, wait 30 at limits false start at end">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_scroll.png?v=1" width="727" alt="Scroll text ID 1 every 20 frames, wait 30 at limits false start at end">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_named_scroll.png?v=3" width="887" alt="Scroll text name Example message every 20 frames, wait 30 at limits false start at end">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_show_by_id_scroll.png?v=2" width="745" alt="Scroll text ID 1 every 20 frames, wait 30 at limits false start at end">
 
-**Scroll text [name]** / **...ID [n]** / **...[free-typed text]** — like Show, with fields for scroll speed and pause at the ends.
+**Scroll text [name / ID] [message]** / **...[free-typed text]** — like Show, with fields for scroll speed and pause at the ends.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/text_minikernel_scroll_control.png?v=1" width="229" alt="Text scroll Start">
 
@@ -1171,13 +1186,13 @@ The [AtariVox](https://store.atariage.com/products/atarivox-speech-synthesizer) 
 
 Each saying block can speak **now** or **after the current phrase** (a queue of two); a project can have at most 254 phrases.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_text.png?v=3" width="666" alt="AtariVox say text Example message now">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_text.png?v=4" width="738" alt="AtariVox say text name Example message now">
 
-**AtariVox say text [message]** — speaks a message from the [Text](Text) tab.
+**AtariVox say text [name / ID] [message]** — speaks a message from the [Text](Text) tab.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_card.png?v=3" width="400" alt="AtariVox say text card ID 1 now">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_card.png?v=4" width="374" alt="AtariVox say text ID 1 now">
 
-**AtariVox say text card ID [number]** — speaks the Text card with that ID, chosen at runtime.
+**AtariVox say text [ID] [number]** — the same block set to ID: speaks the Text card with that ID, chosen at runtime.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_say_number.png?v=3" width="330" alt="AtariVox say number 10 now">
 
@@ -1200,10 +1215,10 @@ Each saying block can speak **now** or **after the current phrase** (a queue of 
 
 **AtariVox set [volume / speed / pitch / bend] to [number]** — changes the voice for later phrases (volume 0-127, speed 0-127, pitch 0-255, bend 0-15).
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_use_voice.png?v=1" width="303" alt="AtariVox use voice">
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_use_voice_id.png?v=1" width="285" alt="AtariVox use voice ID 1">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_use_voice.png?v=2" width="375" alt="AtariVox use voice name Default">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_use_voice_id.png?v=2" width="304" alt="AtariVox use voice ID 1">
 
-**AtariVox use voice [voice]** / **AtariVox use voice ID [n]** — switches to a voice from the [Vox](Vox) tab for later phrases.
+**AtariVox use voice [name / ID] [voice]** — switches to a voice from the [Vox](Vox) tab for later phrases.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/speech_stop.png?v=3" width="302" alt="AtariVox stop sending speech">
 
@@ -1245,21 +1260,21 @@ In the editor the memory lasts until the page is closed.
 
 ## Music
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song.png?v=2" width="280" alt="Play song Title Screen Loop true">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song.png?v=3" width="405" alt="Play song name Title Screen Loop true">
 
-**Play song [name]** — starts a Music tab song; plays once if Loop is off.
+**Play song [name / ID] [song]** — starts a Music tab song; plays once if Loop is off.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song_by_id.png?v=1" width="246" alt="Play song 1 Loop true">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song_by_id.png?v=2" width="290" alt="Play song ID 1 Loop true">
 
-**Play song [id]** — same, with the song chosen by ID at runtime.
+**Play song [ID] [n]** — the same block set to ID, with the song chosen by ID at runtime.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing.png?v=2" width="282" alt="Song Title Screen is playing">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing.png?v=3" width="407" alt="Song name Title Screen is playing">
 
-**Song [name] is playing** — true while that song is current, including paused.
+**Song [name / ID] [song] is playing** — true while that song is current, including paused.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing_by_number.png?v=1" width="274" alt="Song ID 1 is playing">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing_by_number.png?v=2" width="292" alt="Song ID 1 is playing">
 
-**Song ID [n] is playing** — same, with the song chosen by ID.
+**Song [ID] [n] is playing** — the same block set to ID.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_stop_song.png?v=1" width="178" alt="⏹ Stop music">
 
@@ -1277,22 +1292,22 @@ In the editor the memory lasts until the page is closed.
 
 **When song has stopped playing** — runs once when a non-looping song ends.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_id.png?v=2" width="425" alt="⏹ When song has stopped playing Title Screen ?">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_number.png?v=1" width="390" alt="⏹ When song has stopped playing 1 ?">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_id.png?v=3" width="550" alt="⏹ When song has stopped playing name Title Screen ?">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_number.png?v=2" width="435" alt="⏹ When song has stopped playing ID 1 ?">
 
-**When song has stopped playing [name]** / **...[id]** — same, only for the given song.
+**When song has stopped playing [name / ID] [song]** — same, only for the given song (set to name, then to ID).
 
 ---
 
 ### Note
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played.png?v=2" width="502" alt="When a note is played by instrument Kick ?">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played.png?v=3" width="574" alt="When a note is played by instrument name Kick ?">
 
-**When a note is played by instrument [name]** — runs when any channel starts a note with this instrument.
+**When a note is played by instrument [name / ID] [instrument]** — runs when any channel starts a note with this instrument.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played_by_id.png?v=1" width="414" alt="When a note is played by instrument ID 1 ?">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played_by_id.png?v=2" width="443" alt="When a note is played by instrument ID 1 ?">
 
-**When a note is played by instrument ID [n]** — same, with the instrument chosen by ID.
+**When a note is played by instrument [ID] [n]** — the same block set to ID.
 
 ---
 

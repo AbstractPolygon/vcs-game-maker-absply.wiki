@@ -114,13 +114,13 @@ Player 0/1, Missile 0/1, and the Ball each get a getter, setter, and "change by"
 
 ### Animation
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation.png?v=2" width="709" alt="Player 0 set animation to Paddle true restart true loop">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation.png?v=3" width="782" alt="Player 0 set animation to name Example1 true restart at frame 1 true loop">
 
-**Player 0/1 set animation to [name]** — switches the player to the named animation; "restart" starts it from **at frame [n]**, and "loop" repeats it.
+**Player 0/1 set animation to [name / ID] [animation]** — switches the player to an animation, picked by name or (set to ID) by its 0-based list position, which can be a variable; "restart" starts it from **at frame [n]**, and "loop" repeats it.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation_id.png?v=1" width="585" alt="Player 0 set animation to ID 0 true restart true loop">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_set_animation_id.png?v=2" width="613" alt="Player 0 set animation to ID 0 true restart at frame 1 true loop">
 
-**Player 0/1 set animation to ID [n]** — switches the player to an animation by its 0-based list position, with "restart" and "loop" options.
+**Player 0/1 set animation to [ID] [n]** — the same block set to ID, with "restart" and "loop" options.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/sprite_player_animation_id_get.png?v=1" width="373" alt="Player 0 current animation ID">
 

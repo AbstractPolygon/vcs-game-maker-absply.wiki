@@ -192,21 +192,21 @@ What happens to the notes:
 
 On the Actions tab, the **Music** category has these blocks:
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song.png?v=2" width="280" alt="Play song Title Screen Loop true">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song.png?v=3" width="405" alt="Play song name Title Screen Loop true">
 
-**Play song [name]** — starts a Music tab song; plays once if Loop is off.
+**Play song [name / ID] [song]** — starts a Music tab song; plays once if Loop is off.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song_by_id.png?v=1" width="246" alt="Play song 1 Loop true">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_play_song_by_id.png?v=2" width="290" alt="Play song ID 1 Loop true">
 
-**Play song [id]** — same, with the song chosen by ID at runtime.
+**Play song [ID] [n]** — the same block set to ID, with the song chosen by ID at runtime.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing.png?v=2" width="282" alt="Song Title Screen is playing">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing.png?v=3" width="407" alt="Song name Title Screen is playing">
 
-**Song [name] is playing** — true while that song is current, including paused.
+**Song [name / ID] [song] is playing** — true while that song is current, including paused.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing_by_number.png?v=1" width="274" alt="Song ID 1 is playing">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_playing_by_number.png?v=2" width="292" alt="Song ID 1 is playing">
 
-**Song ID [n] is playing** — same, with the song chosen by ID.
+**Song [ID] [n] is playing** — the same block set to ID.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_stop_song.png?v=1" width="178" alt="⏹ Stop music">
 
@@ -224,22 +224,22 @@ On the Actions tab, the **Music** category has these blocks:
 
 **When song has stopped playing** — runs once when a non-looping song ends.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_id.png?v=2" width="425" alt="⏹ When song has stopped playing Title Screen ?">  
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_number.png?v=1" width="390" alt="⏹ When song has stopped playing 1 ?">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_id.png?v=3" width="550" alt="⏹ When song has stopped playing name Title Screen ?">  
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_song_stopped_by_number.png?v=2" width="435" alt="⏹ When song has stopped playing ID 1 ?">
 
-**When song has stopped playing [name]** / **...[id]** — same, only for the given song.
+**When song has stopped playing [name / ID] [song]** — same, only for the given song (set to name, then to ID).
 
 ---
 
 ### Note
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played.png?v=2" width="502" alt="When a note is played by instrument Kick ?">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played.png?v=3" width="574" alt="When a note is played by instrument name Kick ?">
 
-**When a note is played by instrument [name]** — runs when any channel starts a note with this instrument.
+**When a note is played by instrument [name / ID] [instrument]** — runs when any channel starts a note with this instrument.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played_by_id.png?v=1" width="414" alt="When a note is played by instrument ID 1 ?">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/music_note_played_by_id.png?v=2" width="443" alt="When a note is played by instrument ID 1 ?">
 
-**When a note is played by instrument ID [n]** — same, with the instrument chosen by ID.
+**When a note is played by instrument [ID] [n]** — the same block set to ID.
 
 ---
 

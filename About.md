@@ -9,7 +9,7 @@ VCS Game Maker is a visual environment for building Atari 2600 games. Build your
 
 - **Haroldo de Oliveira Pinheiro** — Creator of VCS Game Maker  
   [github.com/haroldo-ok](https://github.com/haroldo-ok)
-- **Nick R. / AbstractPolygon** — Designer/Developer
+- **Nick R. / AbstractPolygon** — Lead Designer/Developer
 [abstractpolygon.com](https://abstractpolygon.com)
 
 ## Supported Kernels/Minikernels
@@ -29,7 +29,7 @@ VCS Game Maker is a visual environment for building Atari 2600 games. Build your
 
 The same app also runs as a desktop program, built with Electron for Windows, macOS and Linux. The installers are attached to each release on the [Releases page](https://github.com/AbstractPolygon/vcs-game-maker-absply/releases):
 
-- **Windows** — a Setup `.msi` installer, for Intel/AMD and ARM computers.
+- **Windows** — a Setup `.exe` (a wizard: for all users or just you, the folder, the shortcuts) and a Setup `.msi` (Windows Installer), for Intel/AMD and ARM computers; both install the 64-bit app. If the `.msi` stops with error 2502 or 2503, use the `.exe`.
 - **macOS** — a `.dmg` or a `.zip`, each for Apple Silicon (`arm64`) and Intel (`x64`) Macs.
 - **Linux** — an AppImage for 64-bit Intel/AMD (`x64`) and for ARM (`arm64`) computers, in a `.tar.gz` (unpack it, then run the file; it needs no install and works on most distributions); a **Flatpak** (`.flatpak`) and a **snap** (`.snap`) for the same two kinds of computer, to install with `flatpak install` or `snap install --dangerous`; and a **VCS portable** folder for the Atari VCS (2021), whose system is based on Debian 10.
 - **Web** — `VCS-Game-Maker-web-<version>.zip`, the whole site to put on any web server.

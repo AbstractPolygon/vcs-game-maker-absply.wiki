@@ -5,7 +5,7 @@ Each scene is kept as a card on the [Data](Data) tab. A "Set scene" block builds
 ## The scene cards
 
 - **Scene name** and **Playfield** — the name shown in the "Set scene" list, and the [Playfield](Background) card the scene shows.
-- **ID** — the card's number on the Data tab, used by "Set scene by ID". Beside it, the scene table's size in ROM: "≈N bytes", about what its values and the jump over them take in one bank that reads it (each bank that reads it has a copy), the bytes the last build measured until you change the table again, or "not in ROM" when no block uses it.
+- **ID** — the card's number on the Data tab, used by "Set scene" set to ID. Beside it, the scene table's size in ROM: "≈N bytes", about what its values and the jump over them take in one bank that reads it (each bank that reads it has a copy), the bytes the last build measured until you change the table again, or "not in ROM" when no block uses it.
 - **Collapse**, **Duplicate this scene**, **Delete** — a deleted scene can be brought back with Undo, like a card on any other tab.
 - **Test this scene in the emulator** (the play button) — loads a preview ROM of the scene without touching the project's ROM.
 - Drag the left handle to reorder cards; the Columns toggle shows one or several columns. The toolbar has zoom, the pixel grid with XY coordinates, Undo and Redo.
@@ -49,17 +49,17 @@ On the Actions tab, the **Scene** category has these blocks:
 
 Scenes are made on the [Scene tab](Scene); the first two blocks put one on the screen.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set.png?v=1" width="299" alt="Set scene">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set.png?v=2" width="371" alt="Set scene name">
 
-**Set scene [scene]** — shows the chosen scene: its playfield and sprites.
+**Set scene [name / ID] [scene]** — shows the chosen scene: its playfield and sprites.
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set_by_id.png?v=1" width="230" alt="Set scene by ID 1">
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/scene_set_by_id.png?v=2" width="230" alt="Set scene ID 1">
 
-**Set scene by ID [n]** — same, for the scene with ID n (listed on its card on the [Data](Data) tab).
+**Set scene [ID] [n]** — the same block set to ID: the scene with ID n (listed on its card on the [Data](Data) tab).
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_on.png?v=4" width="424" alt="On trigger any trigger"><br>**On trigger [name]** — runs the blocks inside once when a sprite touches that trigger of the showing scene ("any trigger" runs for each).
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_on.png?v=5" width="496" alt="On trigger name any trigger by any sprite"><br>**On trigger [name / ID] [trigger]** — runs the blocks inside once when a sprite touches that trigger of the showing scene ("any trigger" runs for each).
 
-<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_on_by_number.png?v=3" width="407" alt="On trigger number 1 of scene ID 0"><br>**On trigger number [n] of scene ID [id]** — the same by trigger number (from 1) and scene ID, which can be variables; scene ID 0 means the showing scene.
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_on_by_number.png?v=4" width="390" alt="On trigger ID 1 of scene ID 0"><br>**On trigger [ID] [n] of scene ID [id]** — the same block set to ID: by trigger number (from 1) and scene ID, which can be variables; scene ID 0 means the showing scene.
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/trigger_fired.png?v=4" width="460" alt="Trigger any trigger fired"><br>**Trigger [name] fired** — true for one frame when a sprite entered the trigger.
 
