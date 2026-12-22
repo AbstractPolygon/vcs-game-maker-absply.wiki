@@ -54,7 +54,7 @@ Setting the kernel to **DPC+** (an ARM coprocessor cartridge, run in the 6502.ts
 
 **Enable per-row playfield colors** — Lets backgrounds show a different color on every playfield row. Row colors set while it is off are kept but not compiled.
 
-<a id="spread-music-pattern-changes"></a>**Spread music pattern changes over frames** — Off by default, every kernel. When music channels go to their next pattern in the same frame (about 600 cycles each), the later ones wait a frame, so no frame has more than one; their next note is a frame shorter to keep time. Costs 8 cycles a frame, about 45 bytes for each channel after the first and a flag bit a channel.
+<a id="spread-music-pattern-changes"></a>**Spread music pattern changes over frames** — On by default (turn it off to save its cycles and bytes), every kernel. When music channels go to their next pattern in the same frame (about 600 cycles each), the later ones wait a frame, so no frame has more than one; their next note is a frame shorter to keep time. Costs 8 cycles a frame, about 45 bytes for each channel after the first and a flag bit a channel.
 
 ## Compiler Options
 

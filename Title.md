@@ -43,9 +43,10 @@ Each page holds stacked graphic cards, drawn top to bottom. Click **Add graphic*
 - **96x2** — 96 pixels wide, 2 scanlines per row, a separate color per row.
 - **Player sprites** — draws up to 2 Player 0/1 hardware sprites.
 - **Score** — draws the game's 6-digit score. See "Score" below.
+- **Game select** — "GAME" and the game number. See "Game select" below.
 - **Space** — a blank spacer row with no image, for laying out gaps between graphics.
 
-The kernel has 8 copies of each bitmap type (48x1/48x2/96x2), shared across all pages. **Player sprites** and **Score** are limited to one card each in the whole project.
+The kernel has 8 copies of each bitmap type (48x1/48x2/96x2), shared across all pages. **Player sprites**, **Score** and **Game select** are limited to one card each in the whole project.
 
 Each bitmap graphic holds one or more **frames** of animation:
 
@@ -125,12 +126,23 @@ Each player also has:
 - **Start X** and **Start Y** — where the sprite starts. Start Y counts from the top of the card's window. Leave a field empty to keep the sprite's current position.
 - **Width** — 1x, 2x or 4x (the TIA can only stretch a sprite to these).
 - **Fallback color** — used only when the chosen animation doesn't have per-row sprite colors turned on (Options tab).
+- **Mirrored** — draws the player flipped left to right.
 
 An animation with several frames plays by itself using each frame's duration. Move the sprites with the **Player 0/1 set X/Y** blocks, and change frames with **Set title screen player sprite frame to**.
 
 ## Score
 
-A "Score" card draws the game's 6-digit score in the font chosen on the Score tab, colored by the **Score set color to** block. Nothing is set on the card; "Show remaining CPU cycles as the score" has no effect here.
+A "Score" card draws the game's 6-digit score in the font chosen on the Score tab, colored by the **Score set color to** block. Nothing is set on the card; "Show remaining CPU cycles as the score" has no effect here. The **Set** and **Fade title screen graphic color** blocks change its color on the title screen; the game's score color comes back after it.
+
+## Game select
+
+A "Game select" card shows "GAME" and the game number, for a game with several variations. The card has:
+
+- **Font** — the Title Screen Kernel's font (5 rows) or a Score tab font (8 rows).
+- **Number of games** — 1 to 99; the Change game number block goes round at it.
+- **Color** — the Color swatch beside the fields. The Set and Fade title screen graphic color blocks change it too.
+
+The game number starts at 1. Change it with the Game select blocks (for example on a joystick move or the Select switch) and read it with **Game number** once the game starts. Standard and DPC+ kernels; on PXE the blocks work but the card is not drawn.
 
 ## Scrolling
 
@@ -227,6 +239,22 @@ On the Actions tab, the **Title** category has these blocks:
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_scroll_edge_reached.png?v=1" width="767" alt="When title screen scroll of No scrolling graphics configured reaches the Top ?">
 
 **When title screen scroll of [graphic] reaches the [Top/Bottom]** — runs once when a stop-at-edge scroll lands on the top or bottom edge.
+
+---
+
+### Game select
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/gamenumber_set.png?v=1" width="265" alt="Set game number to 1">
+
+**Set game number to [n]** — sets the game number the Game select card shows.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/gamenumber_change.png?v=1" width="291" alt="Change game number by 1">
+
+**Change game number by [n]** — adds to the game number; past the number of games it goes back to 1, below 1 to the number of games.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/gamenumber_get.png?v=1" width="166" alt="Game number">
+
+**Game number** — the game number (1 at the start). The game can read it after the title screen.
 
 ---
 

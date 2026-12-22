@@ -12,6 +12,8 @@ Sits at the left end of the row. What is in it depends on the tab, but every tab
 &#8203;<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/icon-set/grid.svg?v=3" width="24" height="34" align="top" alt="grid icon">  
 **Grid toggle** (**'**) — shows/hides the pixel grid overlay.
 
+**Checkerboard toggle** (left of the grid button, on the Playfield, Sprites and Title tabs and in the Score and Text font editors) — on, the pixels that are off show a checkerboard; off, they show the background color behind them. On by default; one setting for every tab.
+
 **Columns toggle** (right end of the toolbar on Sprites, Playfield and Title) — shows cards in one column or several; the choice is kept.
 
 ## History

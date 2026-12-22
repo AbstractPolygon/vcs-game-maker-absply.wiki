@@ -676,6 +676,22 @@ A sprite pool is a group of players 2 to 9 handed out as needed, for shots, enem
 
 ---
 
+### Game select
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/gamenumber_set.png?v=1" width="265" alt="Set game number to 1">
+
+**Set game number to [n]** — sets the game number the Game select card shows.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/gamenumber_change.png?v=1" width="291" alt="Change game number by 1">
+
+**Change game number by [n]** — adds to the game number; past the number of games it goes back to 1, below 1 to the number of games.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/gamenumber_get.png?v=1" width="166" alt="Game number">
+
+**Game number** — the game number (1 at the start). The game can read it after the title screen.
+
+---
+
 ### Sprites
 
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/titlescreen_player_frame_set.png?v=1" width="593" alt="Set title screen player 0 sprite frame to 0 then loop">
@@ -1394,6 +1410,10 @@ In the editor the memory lasts until the page is closed.
 <img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_change_state.png?v=1" width="291" alt="Change state to Gameover">
 
 <a id="change-state"></a>**Change state to [Title screen / Gameplay / Gameover]** — changes the game's current state.
+
+<img src="https://raw.githubusercontent.com/wiki/NickR-Git/vcs-game-maker-absply/images/blocks/event_restart.png?v=1" width="164" alt="Restart console">
+
+<a id="restart-console"></a>**Restart console** — starts the game again as if the console was just switched on: the variables are cleared and the frame count starts over. No block goes after it.
 
 ---
 

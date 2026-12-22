@@ -45,6 +45,9 @@ With **Keep backgrounds as tiles** on (Options tab), the Playfield tab has a **T
 - **Back to pixels** — keeps the backgrounds as pixels again, and asks whether to delete the tiles.
 - **Stamp** (in the toolbar) — select a tile and click a background card to put it in a cell; **Flip** (**X**) stamps it flipped left to right.
 - **Set height** (**H**) on a tile sets the rows of every tile.
+- **Drawing on a background kept as tiles** — every drawing tool places tiles: the Pencil, Fill, Line, Rectangle and Oval the selected tile (flipped with Flip), the Eraser the empty tile. One Undo step for each stroke. The tile cards themselves draw pixels.
+- **Selecting tiles** — on a background kept as tiles, the selection tools select whole cells, and the Move tool drags the tiles in them.
+- **Reordering tiles** — drag a tile card's top strip, or, with the Move tool picked and no pixels selected, drag a tile by its picture (also in the tile sheet, below 100% zoom).
 
 The tiles are numbered in the order shown, for the **Set playfield tile** block. Tiles nothing can place are left out of the ROM. On DPC+ the build keeps tiles only when they take fewer bytes than the rows.
 
